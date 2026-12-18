@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Koppi Konjectures</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Primary">
+        <a href="index.html">Back to Home</a>
+      </nav>
+    </header>
+
+    <p class="konj-intro">
+      Time-stamped computational hypotheses, genomic leads, and verified mechanisms across genetic-code evolution, alternative-frame dual coding, and human structural biology.
+    </p>
+
+    <section class="ladder-box" aria-label="Evidence levels">
+      <p class="ladder-title">Verification Levels</p>
+      <div class="ladder-grid">
+        <div class="ladder-item"><span class="lvl-badge lvl-1">Level 1</span><span>Hypothesis (named idea)</span></div>
+        <div class="ladder-item"><span class="lvl-badge lvl-2">Level 2</span><span>Lead (initial computational evidence)</span></div>
+        <div class="ladder-item"><span class="lvl-badge lvl-3">Level 3</span><span>Computationally verified (repo / preprint)</span></div>
+        <div class="ladder-item"><span class="lvl-badge lvl-4">Level 4</span><span>Experimental validation in progress</span></div>
+        <div class="ladder-item"><span class="lvl-badge lvl-5">Level 5</span><span>Experimentally verified (final work)</span></div>
+      </div>
+    </section>
+
+    <div class="filter-bar" role="group" aria-label="Filter konjectures by verification level">
+      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All (15)</button>
+      <button type="button" class="filter-btn" data-filter="5" aria-pressed="false">Level 5 (2)</button>
+      <button type="button" class="filter-btn" data-filter="3" aria-pressed="false">Level 3 (3)</button>
+      <button type="button" class="filter-btn" data-filter="2" aria-pressed="false">Level 2 (10)</button>
+      <span class="filter-count" id="filter-count">Showing 15 of 15</span>
+    </div>
+
+    <ol class="konj-list" id="konj-list">
+      <li class="konj-item" data-level="5">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture I</span>
+          <span class="lvl-badge lvl-5">Level 5 · Experimentally verified</span>
+          <span class="konj-cat">Genetic codes &amp; archaea</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/I.html">Thermoacidophilic archaea (Tardisphaeraceae) reassign arginine codon CGA to a fourth translation stop coupled to concerted aRF1 remodeling</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Cellular life with a single omnipotent release factor can cleanly convert a sense amino-acid codon into a primary stop codon, while preserving one autoregulatory CGA inside its own release factor.</p>
+      </li>
+      <li class="konj-item" data-level="5">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture II</span>
+          <span class="lvl-badge lvl-5">Level 5 · Experimentally verified</span>
+          <span class="konj-cat">Overprinted genes &amp; microbiology</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/II.html">A pan-prokaryotic and viral +1 overprinted gene family inside C5-cytosine DNA methyltransferases explains split-subunit MTases</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> An ancient alternative-frame small protein embedded inside full-length prokaryotic and phage C5-MTases forms the evolutionary precursor of heterodimeric split-subunit restriction methyltransferases.</p>
+      </li>
+      <li class="konj-item" data-level="3">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture III</span>
+          <span class="lvl-badge lvl-3">Level 3 · Computationally verified</span>
+          <span class="konj-cat">Human dual-coding genes</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/III.html">Human leaky-scanning regulators PRRC2A and PRRC2B embed a 600-million-year-old +2 dual-coding gene family</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Two master regulators of human translation initiation themselves carry an ancient alternative-frame protein that has been conserved under purifying selection for over 600 million years.</p>
+      </li>
+      <li class="konj-item" data-level="3">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture IV</span>
+          <span class="lvl-badge lvl-3">Level 3 · Computationally verified</span>
+          <span class="konj-cat">Human protein mechanisms &amp; MD</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/IV.html">Human actin-remodeling kinases TESK1 and TESK2 are autoinhibited by a &gt;550-Myr C-terminal pseudosubstrate plug</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Both human TESK kinases share a conserved 19-residue substrate-cleft lock that physically explains Toshima et al.&#x27;s classical C-terminal activation switch and is targeted by somatic cancer mutations.</p>
+      </li>
+      <li class="konj-item" data-level="3">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture V</span>
+          <span class="lvl-badge lvl-3">Level 3 · Computationally verified</span>
+          <span class="konj-cat">Human structural biology &amp; disease</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/V.html">Human TMEM168 is a 12-TM cytosolic Clan CD pseudoprotease assembling with FAM174A whose C-clasp breaks in Brugada syndrome</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Uncharacterized cardiac sudden-death protein TMEM168 is an ancient caspase/legumain/PIGK-fold pseudoprotease whose membrane topology is inverted relative to UniProt and whose Brugada variant p.Arg539Gln unhooks its C-terminal beta-clasp.</p>
+      </li>
+      <li class="konj-item" data-level="2">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture VI</span>
+          <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+          <span class="konj-cat">Programmed frameshifting &amp; bacteria</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/VI.html">Conserved +1:TGA programmed ribosomal frameshifting rescues split genes in two bacterial lineages</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Unrelated Alphaproteobacteria (o__UBA8317) and Bacillales (f__CAVSKA01) systematically bypass internal UGA stop codons via conserved +1 ribosomal frameshifts across core cellular genes.</p>
+      </li>
+      <li class="konj-item" data-level="2">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture VII</span>
+          <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+          <span class="konj-cat">Genetic codes &amp; bacteria</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/VII.html">Desulfobacterota class c__JAJRXV01 may reassign stop codon UAG to glutamate</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> TAG-to-glutamate stop recoding extends outside gut Clostridia into phylum Desulfobacterota.</p>
+      </li>
+      <li class="konj-item" data-level="2">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture VIII</span>
+          <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+          <span class="konj-cat">Genetic codes &amp; selenocysteine</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/VIII.html">Localized TGA-&gt;Cys / selenocysteine recoding clusters emerge in Chloroflexota, Desulfobacterota, and Planctomycetota</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Three unrelated deep-branching bacterial classes harbor concentrated multi-TGA redox protein clusters where UGA decodes as cysteine or selenocysteine despite standard housekeeping termination.</p>
+      </li>
+      <li class="konj-item" data-level="2">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture IX</span>
+          <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+          <span class="konj-cat">Overprinted genes &amp; phages</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/IX.html">Cyanophage photosystem II D2 (psbD) genes embed a conserved 114-aa +1 overprinted protein</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Marine cyanophages encode an unannotated +1 accessory protein inside their host-acquired core photosynthesis reaction-center gene psbD.</p>
+      </li>
+      <li class="konj-item" data-level="2">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture X</span>
+          <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+          <span class="konj-cat">Overprinted genes &amp; phages</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/X.html">Mycobacteriophage L5 gp58 encodes a deeply constrained 58-aa +1 overprinted protein</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> One of the best-studied temperate mycobacteriophage clusters carries a hidden C-terminal +1 overlapping gene with strong fourfold-degenerate synonymous purifying selection.</p>
+      </li>
+      <li class="konj-item" data-level="2">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture XI</span>
+          <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+          <span class="konj-cat">Overprinted genes &amp; phages</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/XI.html">Five conserved alternative-frame phage candidates span T4 head scaffolding and phage-encoded metabolic genes</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Unannotated overlapping microproteins hide inside structural and auxiliary metabolic genes (including T4 prohead/capsid and host-like oxidoreductase/dehydrogenase cassettes) across diverse tailed phages.</p>
+      </li>
+      <li class="konj-item" data-level="2">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture XII</span>
+          <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+          <span class="konj-cat">Overprinted genes &amp; bacteria</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/XII.html">Bacterial core metabolic loci ODB2, MOEA, and NIT1 harbor conserved +1 sense-frame overlapping candidates</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Same-strand (+1) dual coding occurs inside conserved housekeeping metabolic enzymes of Bacillus, Escherichia, and Synechocystis free of antisense transcription confounding.</p>
+      </li>
+      <li class="konj-item" data-level="2">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture XIII</span>
+          <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+          <span class="konj-cat">Human exploratory catalog</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/XIII.html">23 vertebrate-conserved human sense-frame overlaps (HTR3D, C1orf167, CARMIL2, ASXL1, FRMPD3, and 18 others)</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> A subset of 23 vertebrate-conserved human sense-frame regions lacking Swiss-Prot homologs translates lineage-specific or weakly constrained microproteins testable via silent base editing.</p>
+      </li>
+      <li class="konj-item" data-level="2">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture XIV</span>
+          <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+          <span class="konj-cat">Human structural biology</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/XIV.html">Human uncharacterized protein C4orf33 is a CBM9-like beta-sandwich subunit of the PIKfyve-VAC14-FIG4 complex</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> UPF0462 protein C4orf33 functions as an ancient carbohydrate/scaffold-binding beta-sandwich adaptor within the human endosomal PI(3,5)P2 signaling complex.</p>
+      </li>
+      <li class="konj-item" data-level="2">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture XV</span>
+          <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+          <span class="konj-cat">Human structural biology &amp; disease</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/XV.html">The lumenal domain of human cardiomyopathy gene TMEM43 adopts a MUL1-like beta-sandwich fold</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Arrhythmogenic right ventricular cardiomyopathy (ARVC5) protein TMEM43 (LUMA) shares a hidden structural fold with the intermembrane-space domain of mitochondrial E3 ligase MUL1.</p>
+      </li>
+    </ol>
+  </main>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('.filter-btn');
+      const items = document.querySelectorAll('.konj-item');
+      const counter = document.getElementById('filter-count');
+      const total = items.length;
+      buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-filter');
+          buttons.forEach(b => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+          let visible = 0;
+          items.forEach(item => {
+            const match = target === 'all' || item.getAttribute('data-level') === target;
+            item.hidden = !match;
+            if (match) visible += 1;
+          });
+          counter.textContent = 'Showing ' + visible + ' of ' + total;
+        });
+      });
+    })();
+  </script>
+  <script src="assets/js/bg.js"></script>
+</body>
+</html>

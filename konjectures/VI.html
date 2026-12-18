@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture VI · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture VI</span>
+        <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+        <span class="konj-cat">Programmed frameshifting &amp; bacteria · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Conserved +1:TGA programmed ribosomal frameshifting rescues split genes in two bacterial lineages</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Unrelated Alphaproteobacteria (o__UBA8317) and Bacillales (f__CAVSKA01) systematically bypass internal UGA stop codons via conserved +1 ribosomal frameshifts across core cellular genes.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://github.com/koppikarp/rescode" target="_blank" rel="noopener noreferrer">RESCODE Audit Suite (GitHub)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/konjecture_VI.gif" alt="Schematic animation for Konjecture VI" decoding="async"><figcaption>RESCODE Layer 1 schematic: homopolymer-masked +1 slips across internal TGA in o__UBA8317 (8/8 genes) and f__CAVSKA01 (7/7 genes).</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>Across 708 representative prokaryotes audited by RESCODE Layer 1, two lineages with unannotated NCBI translation tables (tbl=none) show 100% conserved +1 frameshift jumps specifically at internal TGA codons after masking &gt;=4-nt homopolymer runs.</p><p>GCA_038131935.1 (Alphaproteobacteria, o__UBA8317) scores 79.78 bits across 8/8 distinct Swiss-Prot gene families, and GCA_963728315.1 (Bacillota, f__CAVSKA01) scores 75.97 bits across 7/7 gene families.</p><p>Both score 0 bits in Codetta by design and returned 0 hits on Claude Conjectures; next steps require clade expansion in GTDB, raw-read indel checks, and prfB (RF2) / suppressor-tRNA inspection.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Accession</th><th>GTDB Lineage</th><th>RESCODE Layer 1</th><th>Signal</th></tr></thead><tbody><tr><td>GCA_038131935.1</td><td>Alphaproteobacteria; o__UBA8317</td><td>79.78 bits</td><td>+1:TGA across 8/8 occurrences (8 distinct genes)</td></tr><tr><td>GCA_963728315.1</td><td>Bacilli; f__CAVSKA01</td><td>75.97 bits</td><td>+1:TGA across 7/7 occurrences (7 distinct genes)</td></tr></tbody></table></div>
+      </section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="V.html">&larr; Konjecture V</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="VII.html">Konjecture VII &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

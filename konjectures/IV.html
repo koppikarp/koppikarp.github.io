@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture IV · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture IV</span>
+        <span class="lvl-badge lvl-3">Level 3 · Computationally verified</span>
+        <span class="konj-cat">Human protein mechanisms &amp; MD · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Human actin-remodeling kinases TESK1 and TESK2 are autoinhibited by a &gt;550-Myr C-terminal pseudosubstrate plug</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Both human TESK kinases share a conserved 19-residue substrate-cleft lock that physically explains Toshima et al.&#x27;s classical C-terminal activation switch and is targeted by somatic cancer mutations.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://github.com/koppikarp/tesk-autoinhibition-plug" target="_blank" rel="noopener noreferrer">GitHub Repository &amp; Preprint (tesk-autoinhibition-plug)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/konjecture_IV_abstract.png" alt="Evolutionary conservation and steric clash of the TESK1/TESK2 C-terminal VNPFSxREDLGGKIKFFD pseudosubstrate plug against LIMK1-bound cofilin." decoding="async"><figcaption>Conserved chordate pseudosubstrate plug occluding the phosphorylated cofilin-1 substrate cradle (0.65 A rigid C-lobe RMSD).</figcaption></figure><figure class="konj-figure"><img src="../assets/img/konjectures/konjecture_IV.gif" alt="Schematic animation for Konjecture IV" decoding="async"><figcaption>Animated mechanism showing TESK2 WT locking (92.9% bound in explicit-solvent MD) versus plug release in NFR-&gt;AAA (11.5% bound).</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>Across 2,924 UniProt metazoan homologs, TESK1 (378-396) and TESK2 (399-417) conserve an unannotated 19-residue motif (VNPFSxR[E/Q]DLxGGKIK[FF/LL]D) originating in chordates (&gt;550 Myr, absent from all 1,664 LIMK1/2 sequences) roughly 40 residues upstream of the 14-3-3beta site.</p><p>Zero-MSA ESMFold docks the wild-type plug inside the cofilin cleft (7.09 A human / 6.41 A frog TESK2) and releases upon N400A/F402A/R405A mutation (12.51 A), sterically clashing with 31 residues of cofilin-1 (0.36 A minimum heavy-atom distance).</p><p>Across 4.5 us (18 x 250 ns) explicit-solvent AMBER GPU MD trajectories, TESK2 WT (92.9% bound) and benign gnomAD control A404V (99.6% bound) stay locked whereas N400A/F402A/R405A unbinds (11.5% bound, Welch P = 3.18e-4); gnomAD v4 shows regional missense depletion (P = 1.50e-2 TESK1, 9.50e-3 TESK2) alongside TCGA plug mutations and truncations.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Construct / Evidence</th><th>Measurement</th><th>Interpretation</th></tr></thead><tbody><tr><td>ESMFold (zero-MSA) docking</td><td>WT 7.09 A vs NFR-&gt;AAA 12.51 A; LIMK1 chimera 19.93 A</td><td>Sequence-intrinsic cleft engagement</td></tr><tr><td>4.5 us AMBER GPU MD</td><td>TESK2 WT 92.9% bound vs NFR-&gt;AAA 11.5% (P = 3.18e-4)</td><td>Dynamic bipartite lock; TESK1 C-half mobile</td></tr><tr><td>gnomAD v4 &amp; VEP / TCGA</td><td>Plug depletion P = 1.50e-2 / 9.50e-3; TCGA R384W, R405H</td><td>Purifying selection &amp; somatic disruption</td></tr></tbody></table></div>
+      </section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="III.html">&larr; Konjecture III</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="V.html">Konjecture V &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

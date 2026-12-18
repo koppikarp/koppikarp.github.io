@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XII · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XII</span>
+        <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+        <span class="konj-cat">Overprinted genes &amp; bacteria · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Bacterial core metabolic loci ODB2, MOEA, and NIT1 harbor conserved +1 sense-frame overlapping candidates</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Same-strand (+1) dual coding occurs inside conserved housekeeping metabolic enzymes of Bacillus, Escherichia, and Synechocystis free of antisense transcription confounding.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://github.com/koppikarp/rescode" target="_blank" rel="noopener noreferrer">RESCODE Audit Suite (GitHub)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/konjecture_XII.gif" alt="Schematic animation for Konjecture XII" decoding="async"><figcaption>RESCODE Layer 2 sense-only prokaryotic candidates led by ODB2_BACSU (20.66 b), MOEA_ECOLI (16.58 b), and NIT1_SYNY3 (15.10 b).</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>Across 27 prokaryotic Star-MSAs clearing 10 bits in RESCODE Layer 2, 22 sit on antisense frames (-0/-1). Filtering strictly to sense frame (+1/+2) isolates five bacterial leads free of antisense ambiguity, three of which maintain clean positive fourfold-degenerate synonymous constraint: B. subtilis ODB2 (20.66 bits, +1, 74 aa, Delta_4D = +0.016), E. coli MOEA (16.58 bits, +1, 35 aa, Delta_4D = +0.093), and Synechocystis NIT1 (15.10 bits, +1, 77 aa, Delta_4D = +0.102).</p><p>Two additional sense hits (PEPD 15.58 bits and YNEN 13.87 bits) exhibit negative Delta_4D (-0.072 and -0.078) and are flagged transparently as weaker outliers requiring retapamulin Ribo-seq confirmation in E. coli and B. subtilis.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Gene Family</th><th>Representative</th><th>Genomes</th><th>Frame (aa)</th><th>Lambda*</th><th>Delta_4D</th></tr></thead><tbody><tr><td>ODB2</td><td>sp|P37942|ODB2_BACSU</td><td>11</td><td>+1 (74 aa)</td><td>20.66 b</td><td>+0.016</td></tr><tr><td>MOEA</td><td>sp|P12281|MOEA_ECOLI</td><td>19</td><td>+1 (35 aa)</td><td>16.58 b</td><td>+0.093</td></tr><tr><td>NIT1</td><td>sp|P55175|NIT1_SYNY3</td><td>14</td><td>+1 (77 aa)</td><td>15.10 b</td><td>+0.102</td></tr><tr><td>PEPD*</td><td>sp|P15288|PEPD_ECOLI</td><td>13</td><td>+1 (54 aa)</td><td>15.58 b</td><td>-0.072</td></tr><tr><td>YNEN*</td><td>sp|O31820|YNEN_BACSU</td><td>22</td><td>+1 (36 aa)</td><td>13.87 b</td><td>-0.078</td></tr></tbody></table></div>
+      </section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XI.html">&larr; Konjecture XI</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XIII.html">Konjecture XIII &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture I · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture I</span>
+        <span class="lvl-badge lvl-5">Level 5 · Experimentally verified</span>
+        <span class="konj-cat">Genetic codes &amp; archaea · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Thermoacidophilic archaea (Tardisphaeraceae) reassign arginine codon CGA to a fourth translation stop coupled to concerted aRF1 remodeling</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Cellular life with a single omnipotent release factor can cleanly convert a sense amino-acid codon into a primary stop codon, while preserving one autoregulatory CGA inside its own release factor.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://doi.org/10.64898/2026.12.01.769425" target="_blank" rel="noopener noreferrer">bioRxiv Preprint (DOI: 10.64898/2026.12.01.769425)</a><a class="resource-pill" href="https://github.com/koppikarp/tardisphaera-cga-stop" target="_blank" rel="noopener noreferrer">GitHub Repository (tardisphaera-cga-stop)</a><a class="resource-pill" href="https://github.com/koppikarp/rescode" target="_blank" rel="noopener noreferrer">RESCODE Detection Suite</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/konjecture_I_abstract.png" alt="Graphical overview of CGA-to-stop reassignment, triple-loop aRF1 remodeling, G37-&gt;A37 tRNA attenuation, and negative-feedback autoregulation in Tardisphaera." decoding="async"><figcaption>Graphical overview: genome-wide CGA depletion and C-terminal spike, concerted remodeling of all three aRF1 decoding loops, and the sole conserved internal CGA at aRF1 Arg123.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>Across all 13/13 high-quality genomes of thermoacidophilic archaeal family Tardisphaeraceae (f__UBA168, including pure-culture type strains T. miroshnichenkoae MP-3918 and T. saccharovorans AK-3817) versus 0/19 sister Marsarchaeaceae controls, internal coding CGA collapses ~100-fold (down to 0.020%-0.140% of arginine codons) while C-terminal CGA surges to 11.6%-33.5% of conserved stops (the #2 stop codon on chromosome CP117708.1 at 22.7%).</p><p>Re-annotating CGA as a fourth stop increases median ORF length on CP117708.1 from 174 to 226 aa, eliminates 676 out-of-frame shadow ORFs, matches canonical archaeal poly-T terminators downstream of 23.9% of conserved CGA stops (Fisher P = 8.3e-4), and resolves overlapping CGATG operon junctions.</p><p>All 13/13 genomes carry an archaeon-unique concerted triple-loop remodeling of single-copy archaeal release factor aRF1 (GTS L34F/I35V, TASNIKS S60N/G + K65R, YxCxxxF V129Y; paired F34 + N60/G60 seen in 1/463 archaea) alongside G37-&gt;A37 attenuation in tRNA-Arg(UCG), while the single remaining deeply conserved internal CGA sits at Arg123 inside aRF1 itself.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Metric</th><th>Value</th><th>Control / Scope</th></tr></thead><tbody><tr><td>Internal coding CGA</td><td>0.020%-0.140% of Arg (1/88,147 strict codons)</td><td>4.10%-10.57% in Marsarchaeaceae sisters</td></tr><tr><td>C-terminal CGA stops</td><td>11.6%-33.5% (#2 stop on CP117708.1)</td><td>Up to 6,737x enrichment over coding interiors</td></tr><tr><td>aRF1 loop remodeling</td><td>13/13 Tardisphaeraceae (1/463 Archaea)</td><td>0/19 sisters (genome P = 2.9e-9)</td></tr><tr><td>RESCODE Layer 1 signal</td><td>35.46-185.68 bits across 13/13 genomes</td><td>Codetta blind by design (2.89 bits)</td></tr></tbody></table></div>
+      </section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <span></span>
+        <a href="../konjectures.html">Index</a>
+        <a href="II.html">Konjecture II &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

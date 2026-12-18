@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture VII · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture VII</span>
+        <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+        <span class="konj-cat">Genetic codes &amp; bacteria · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Desulfobacterota class c__JAJRXV01 may reassign stop codon UAG to glutamate</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> TAG-to-glutamate stop recoding extends outside gut Clostridia into phylum Desulfobacterota.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://github.com/koppikarp/rescode" target="_blank" rel="noopener noreferrer">RESCODE Audit Suite (GitHub)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/konjecture_VII.gif" alt="Schematic animation for Konjecture VII" decoding="async"><figcaption>Conserved internal TAG codons in GCA_024275075.1 aligning to glutamate across 32 Swiss-Prot genes, distinct from the Clostridia/Victivallales lineages in Claude Conjecture #291.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>Desulfobacterota MAG GCA_024275075.1 (c__JAJRXV01; g__JAJRZU01; NCBI table none) scores 29.41 bits in RESCODE Layer 1 with 19/35 internal TAG codons aligning specifically to glutamate across 32 distinct Swiss-Prot gene families.</p><p>Unmodified published Codetta (HMMER 3.4 against Pfam) independently calls TAG-&gt;E at 40.16 bits.</p><p>While Claude Conjecture #291 describes UAG-&gt;Glu in four gut Clostridia Aristaeellaceae genera and a Victivallales bin (citing Ryan Xu&#x27;s tag-bacteria repository), Desulfobacterota / JAJRXV01 has zero overlap on Claude Conjectures. Needs prfA (RF1) deletion and tRNA(CUA) verification.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Metric</th><th>GCA_024275075.1 Value</th><th>Notes</th></tr></thead><tbody><tr><td>GTDB Taxonomy</td><td>p__Desulfobacterota; c__JAJRXV01; g__JAJRZU01</td><td>Unannotated NCBI tbl=none; GC3 = 0.647</td></tr><tr><td>RESCODE Layer 1</td><td>29.41 bits (TAG-&gt;E, 19/35, 32 genes)</td><td>Confirmed independently by Codetta (40.16 bits)</td></tr></tbody></table></div>
+      </section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="VI.html">&larr; Konjecture VI</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="VIII.html">Konjecture VIII &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

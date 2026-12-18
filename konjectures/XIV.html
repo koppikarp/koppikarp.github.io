@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XIV · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XIV</span>
+        <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+        <span class="konj-cat">Human structural biology · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Human uncharacterized protein C4orf33 is a CBM9-like beta-sandwich subunit of the PIKfyve-VAC14-FIG4 complex</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> UPF0462 protein C4orf33 functions as an ancient carbohydrate/scaffold-binding beta-sandwich adaptor within the human endosomal PI(3,5)P2 signaling complex.
+      </div>
+
+      
+      <figure class="konj-figure"><img src="../assets/img/konjectures/konjecture_XIV.gif" alt="Schematic animation for Konjecture XIV" decoding="async"><figcaption>Summary of C4orf33 Foldseek homology to CBM9 (4JPQ E = 9.40e-7), ESMFold validation (0.85 A), and three-way GTEx co-expression with PIKfyve, VAC14, and FIG4.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>Surfaced by an unpublished human dark-domain Foldseek screen over proteins with zero PDB structures: 199-aa C4orf33 (Q8N1A6, UPF0462) hits bacterial CBM9 beta-sandwich structures (PDB 4JPQ: coverage 87.9%, prob = 1.000, E = 9.40e-7; 1I8U: E = 9.83e-5).</p><p>Single-sequence zero-MSA ESMFold reproduces the full-length fold at pLDDT = 86.4 and 0.85 A C-alpha RMSD vs. AlphaFold DB, and 57/199 residues are 100%-invariant across non-mammal vertebrates down to lamprey (53.3% overall identity).</p><p>Across 54 GTEx human tissues, C4orf33 exhibits coordinated positive co-expression with all three subunits of the PIKfyve-VAC14-FIG4 complex (PIKFYVE r = +0.606, FIG4 r = +0.562, VAC14 r = +0.494) paired with STRING experimental interaction support to VAC14 (exp = 0.790). Next steps: AF3 complex modeling and Co-IP.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Scope</th></tr></thead><tbody><tr><td>Foldseek (pdb100)</td><td>4JPQ CBM9 (cov 87.9%, prob 1.000, E = 9.40e-7)</td><td>0 PDB structures for C4orf33</td></tr><tr><td>Zero-MSA ESMFold</td><td>pLDDT = 86.4, 0.85 A C-alpha RMSD vs AFDB</td><td>Sequence-intrinsic fold</td></tr><tr><td>GTEx &amp; STRING</td><td>PIKFYVE r=0.606, FIG4 r=0.562, VAC14 r=0.494; STRING 0.790</td><td>54 human tissues</td></tr></tbody></table></div>
+      </section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XIII.html">&larr; Konjecture XIII</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XV.html">Konjecture XV &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

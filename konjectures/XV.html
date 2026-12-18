@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XV · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XV</span>
+        <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+        <span class="konj-cat">Human structural biology &amp; disease · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">The lumenal domain of human cardiomyopathy gene TMEM43 adopts a MUL1-like beta-sandwich fold</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Arrhythmogenic right ventricular cardiomyopathy (ARVC5) protein TMEM43 (LUMA) shares a hidden structural fold with the intermembrane-space domain of mitochondrial E3 ligase MUL1.
+      </div>
+
+      
+      <figure class="konj-figure"><img src="../assets/img/konjectures/konjecture_XV.gif" alt="Schematic animation for Konjecture XV" decoding="async"><figcaption>TMEM43 (53-313) Foldseek match to MUL1 IMS domain (prob 1.000, E = 4.82e-5) with ESMFold 0.88 A validation and ClinVar disease mutations.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>Surfaced alongside C4orf33 and TMEM168 in an unpublished InterPro/CATH-dark human foldome screen: TMEM43 (Q9BTV4, residues 53-313; 0 PDBs, unassigned in CATH-TED) matches the intermembrane-space beta-sandwich domain of mitochondrial E3 ligase MUL1 (coverage 96.2%, Foldseek prob = 1.000, E = 4.82e-5 despite 11.3% sequence identity).</p><p>Single-sequence ESMFold independently folds residues 53-313 at pLDDT = 90.1 and 0.88 A C-alpha RMSD relative to AlphaFold DB, with 64.2% non-mammal vertebrate amino-acid identity and pathogenic/likely-pathogenic ClinVar missense variants (p.Phe161Val, p.Ser279Cys, p.Glu300Asp) mapping inside the sandwich.</p><p>Important caveat: bulk gnomAD v4 missense constraint over 53-313 is neutral (mis_z = -0.29), so localized pocket constraint, ER-lumenal partner screening (AF3), and explicit-solvent MD of ARVC5/EDMD7 variants are required.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Foldseek (afdb-swissprot)</td><td>MUL1 IMS domain (cov 96.2%, prob 1.000, E = 4.82e-5)</td><td>Unassigned in CATH-TED (&#x27;-&#x27;)</td></tr><tr><td>Zero-MSA ESMFold</td><td>pLDDT = 90.1, 0.88 A C-alpha RMSD vs AFDB</td><td>64.2% non-mammal vertebrate identity</td></tr><tr><td>Human Genetics</td><td>ClinVar P/LP p.F161V, p.S279C, p.E300D</td><td>Bulk gnomAD mis_z = -0.29</td></tr></tbody></table></div>
+      </section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XIV.html">&larr; Konjecture XIV</a>
+        <a href="../konjectures.html">Index</a>
+        <span></span>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

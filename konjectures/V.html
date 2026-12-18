@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture V · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture V</span>
+        <span class="lvl-badge lvl-3">Level 3 · Computationally verified</span>
+        <span class="konj-cat">Human structural biology &amp; disease · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Human TMEM168 is a 12-TM cytosolic Clan CD pseudoprotease assembling with FAM174A whose C-clasp breaks in Brugada syndrome</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Uncharacterized cardiac sudden-death protein TMEM168 is an ancient caspase/legumain/PIGK-fold pseudoprotease whose membrane topology is inverted relative to UniProt and whose Brugada variant p.Arg539Gln unhooks its C-terminal beta-clasp.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://github.com/koppikarp/tmem168-clancd-pseudoprotease" target="_blank" rel="noopener noreferrer">GitHub Repository &amp; Preprint (tmem168-clancd-pseudoprotease)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/konjecture_V_abstract.png" alt="Graphical abstract of human TMEM168 Clan CD pseudoprotease domain, revised 12-TM cytosolic topology, FAM174A complex, and Brugada p.Arg539Gln MD unlatching." decoding="async"><figcaption>Graphical abstract: zero-Pfam Clan CD pseudoprotease fold (ESMFold 0.81 A), N_in-C_in 12-TM topology with re-entrant C-clasp, and p.Arg539Gln clasp failure in 3.0 us MD.</figcaption></figure><figure class="konj-figure"><img src="../assets/img/konjectures/konjecture_V.gif" alt="Schematic animation for Konjecture V" decoding="async"><figcaption>Animated mechanism of TMEM168 Clan CD fold, Arg539-Thr688 latch rupture in Brugada syndrome, and FAM174A complex.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>Screening 187 dark human proteins lacking Pfam/PDB annotations reveals a Clan CD domain in TMEM168 (430-635; Foldseek prob 0.933-1.000 against legumain/PIGK/paracaspase). Zero-MSA ESMFold reproduces the fold (TM = 0.864, 0.81 A RMSD), mapping Glu547 onto catalytic Cys189/Cys206 (0/732 metazoan orthologs retain Cys547).</p><p>Biophysical Z-profiling and positive-inside charge asymmetry across 732 species revise TMEM168 to a 12-TM N_in-C_in cytosolic/nucleoplasmic topology where annotated TM11 (646-666) acts as an amphipathic re-entrant anchor returning the conserved C-clasp (680-697) onto the beta-sheet.</p><p>In 3.0 us (12 x 250 ns) explicit-solvent AMBER MD, Brugada variant p.Arg539Gln collapses the Arg539-Thr688.O C-clasp contact from 87.3% (WT) and 91.8% (control p.Pro582Leu) to 28.3% (Welch P = 0.020) and drives a +1.07 A core drift (P = 0.0048); AlphaFold 3 independently predicts a conserved 350-Myr complex with cardiac-expressed FAM174A.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Assay / Axis</th><th>Result</th><th>Comparison / P-value</th></tr></thead><tbody><tr><td>Foldseek &amp; ESMFold</td><td>4AWB legumain beta3-beta4 RMSD 0.75 A; ESMFold 0.81 A</td><td>0/732 orthologs retain catalytic Cys547</td></tr><tr><td>3.0 us AMBER GPU MD</td><td>p.Arg539Gln 539-Thr688 latch 28.3% vs 87.3% WT</td><td>Welch P = 0.020; core drift +1.07 A (P = 0.0048)</td></tr><tr><td>gnomAD v4 &amp; AF3 screen</td><td>Invariant O/E = 0.54 (P = 0.0031); FAM174A BSA 803-840 A^2</td><td>Non-CpG P = 0.0087; 350-Myr conserved to Xenopus</td></tr></tbody></table></div>
+      </section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="IV.html">&larr; Konjecture IV</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="VI.html">Konjecture VI &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

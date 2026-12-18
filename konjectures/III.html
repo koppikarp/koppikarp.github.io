@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture III · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture III</span>
+        <span class="lvl-badge lvl-3">Level 3 · Computationally verified</span>
+        <span class="konj-cat">Human dual-coding genes · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Human leaky-scanning regulators PRRC2A and PRRC2B embed a 600-million-year-old +2 dual-coding gene family</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Two master regulators of human translation initiation themselves carry an ancient alternative-frame protein that has been conserved under purifying selection for over 600 million years.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://doi.org/10.64898/2026.12.09.772624" target="_blank" rel="noopener noreferrer">bioRxiv Preprint (DOI: 10.64898/2026.12.09.772624)</a><a class="resource-pill" href="https://github.com/koppikarp/prrc2-plus2-dualcoding" target="_blank" rel="noopener noreferrer">GitHub Repository (prrc2-plus2-dualcoding)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/konjecture_III_abstract.png" alt="Graphical abstract of the +2 dual-coding region inside human PRRC2A and PRRC2B with gnomAD v4.1 nonsense depletion and base-editing switches." decoding="async"><figcaption>Graphical abstract: deep deuterostome conservation, +2 overprinted domain inside PRRC2A/PRRC2B, and gnomAD v4.1 purifying selection against alt-frame stop variants.</figcaption></figure><figure class="konj-figure"><img src="../assets/img/konjectures/konjecture_III.gif" alt="Schematic animation for Konjecture III" decoding="async"><figcaption>Twitter announcement animation summarizing the PRRC2A/B +2 dual-coding family and gnomAD selection.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>Across 100-vertebrate alignments, PRRC2A (+2 [72-214], 142 aa) and paralog PRRC2B (+2 [68-226], 158 aa) both initiate with strong Kozak ATG starts and span 5 exons with exceptional RESCODE scores (64.03 and 57.44 bits; Delta_4D = +0.218 and +0.269).</p><p>Unlike exploratory conservation hits, Theorem 4 exact 3-stratum CMH testing across 807,162 gnomAD v4.1 individuals demonstrates strong selective purging of alt-frame nonsense variants in living humans for both PRRC2A (1/24 alt-stop vs 55/301 control; psi_MLE = 0.056, P = 0.0019) and PRRC2B (1/25 vs 67/318; psi_MLE = 0.053, P = 0.0020).</p><p>24 (PRRC2A) and 25 (PRRC2B) bystander-free Frame-0-silent / alt-stop CBE genetic switches are pre-mapped for perturbation testing (e.g., PRRC2A c.540C&gt;T D180D -&gt; Q108*; PRRC2B c.546C&gt;T D182D -&gt; Q114*).</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Gene</th><th>Coordinates / Size</th><th>RESCODE Lambda*</th><th>gnomAD v4.1 Alt-Stop (AC&gt;=1)</th><th>Exact CMH P</th></tr></thead><tbody><tr><td>PRRC2A</td><td>+2 [72-214] (142 aa, 5 exons)</td><td>64.03 bits (l_MRF 10.86)</td><td>1 / 24 (vs 55 / 301 ctrl)</td><td>0.0019 (psi = 0.056)</td></tr><tr><td>PRRC2B</td><td>+2 [68-226] (158 aa, 5 exons)</td><td>57.44 bits (l_MRF 11.82)</td><td>1 / 25 (vs 67 / 318 ctrl)</td><td>0.0020 (psi = 0.053)</td></tr></tbody></table></div>
+      </section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="II.html">&larr; Konjecture II</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="IV.html">Konjecture IV &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture VIII · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture VIII</span>
+        <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+        <span class="konj-cat">Genetic codes &amp; selenocysteine · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Localized TGA-&gt;Cys / selenocysteine recoding clusters emerge in Chloroflexota, Desulfobacterota, and Planctomycetota</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Three unrelated deep-branching bacterial classes harbor concentrated multi-TGA redox protein clusters where UGA decodes as cysteine or selenocysteine despite standard housekeeping termination.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://github.com/koppikarp/rescode" target="_blank" rel="noopener noreferrer">RESCODE Audit Suite (GitHub)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/konjecture_VIII.gif" alt="Schematic animation for Konjecture VIII" decoding="async"><figcaption>Summary of three bacterial TGA-&gt;Cys clusters led by Chloroflexota GCA_040754215.1 (30.15 bits, missed by Codetta at 8.80 bits).</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>Chloroflexota MAG GCA_040754215.1 (Dehalococcoidia; o__JACPPY01) scores 30.15 bits in RESCODE Layer 1 with 8/12 internal TGA codons aligning to cysteine across 9 distinct gene families (Codetta scores 8.80 bits, below its binary threshold).</p><p>Two additional bacterial MAGs show weaker matching signatures: Desulfobacterota GCA_049699975.1 (o__SM23-61, 14.90 bits, 6/11 across 8 genes) and Planctomycetota GCA_964619955.1 (o__MHYJ01, 13.81 bits, 7/19 across 16 genes).</p><p>Because fewer than 10-16 genes carry internal TGA, these most likely represent specialized selenocysteine (Sec) clusters rather than whole-genome reassignment; testing requires selA-D synthase and SECIS hairpin mapping.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Accession</th><th>Lineage</th><th>RESCODE</th><th>Codetta</th><th>Internal TGA-&gt;C</th></tr></thead><tbody><tr><td>GCA_040754215.1</td><td>Chloroflexota; o__JACPPY01</td><td>30.15 bits</td><td>8.80 (False)</td><td>8/12 (9 genes)</td></tr><tr><td>GCA_049699975.1</td><td>Desulfobacterota; o__SM23-61</td><td>14.90 bits</td><td>10.48 (False)</td><td>6/11 (8 genes)</td></tr><tr><td>GCA_964619955.1</td><td>Planctomycetota; o__MHYJ01</td><td>13.81 bits</td><td>9.40 (False)</td><td>7/19 (16 genes)</td></tr></tbody></table></div>
+      </section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="VII.html">&larr; Konjecture VII</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="IX.html">Konjecture IX &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>
