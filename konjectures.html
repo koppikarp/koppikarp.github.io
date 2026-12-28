@@ -20,157 +20,190 @@
       Tracking what are my initially computational hypotheses through steps of verification. Reach out if you find anything interesting or are interested in collaborating!
     </p>
 
-    <section class="ladder-box" aria-label="Evidence levels">
-      <p class="ladder-title">Verification Levels</p>
-      <div class="ladder-grid">
-        <div class="ladder-item"><span class="lvl-badge lvl-1">Level 1</span><span>Hypothesis (named idea)</span></div>
-        <div class="ladder-item"><span class="lvl-badge lvl-2">Level 2</span><span>Lead (initial computational evidence)</span></div>
-        <div class="ladder-item"><span class="lvl-badge lvl-3">Level 3</span><span>Computationally verified (repo / preprint)</span></div>
-        <div class="ladder-item"><span class="lvl-badge lvl-4">Level 4</span><span>Experimental validation in progress</span></div>
-        <div class="ladder-item"><span class="lvl-badge lvl-5">Level 5</span><span>Experimentally verified (final work)</span></div>
+    <section class="pathway-box" aria-label="Bidirectional verification scale">
+      <div class="pathway-dirs" aria-hidden="true">
+        <span class="dir-against">&larr; Evidence against</span>
+        <span class="dir-origin">Origin</span>
+        <span class="dir-for">Evidence for &rarr;</span>
+      </div>
+      <div class="pathway-track">
+        <div class="pathway-node"><span class="pathway-node-static lvl-m5" title="Level 5− · Experimentally refuted (0)">5−</span><span class="pathway-cap is-empty">Exp. refuted</span></div>
+        <div class="pathway-node"><span class="pathway-node-static lvl-m4" title="Level 4− · Experimental refutation in progress (0)">4−</span><span class="pathway-cap is-empty">Exp. refutation</span></div>
+        <div class="pathway-node"><button type="button" class="pathway-node-btn lvl-m3" data-filter="-3" aria-pressed="false" title="Level 3− · Computationally refuted (2)">3−</button><span class="pathway-cap">Comp. refuted<span class="pathway-count">(2)</span></span></div>
+        <div class="pathway-node"><button type="button" class="pathway-node-btn lvl-m2" data-filter="-2" aria-pressed="false" title="Level 2− · Disfavored lead (1)">2−</button><span class="pathway-cap">Disfavored<span class="pathway-count">(1)</span></span></div>
+        <div class="pathway-node"><span class="pathway-node-static lvl-1" title="Level 1 · Hypothesis (0)">1</span><span class="pathway-cap is-empty">Hypothesis</span></div>
+        <div class="pathway-node"><button type="button" class="pathway-node-btn lvl-p2" data-filter="+2" aria-pressed="false" title="Level 2+ · Computational lead (7)">2+</button><span class="pathway-cap">Comp. lead<span class="pathway-count">(7)</span></span></div>
+        <div class="pathway-node"><button type="button" class="pathway-node-btn lvl-p3" data-filter="+3" aria-pressed="false" title="Level 3+ · Computationally supported (3)">3+</button><span class="pathway-cap">Comp. supported<span class="pathway-count">(3)</span></span></div>
+        <div class="pathway-node"><button type="button" class="pathway-node-btn lvl-p4" data-filter="+4" aria-pressed="false" title="Level 4+ · Experimental validation in progress (2)">4+</button><span class="pathway-cap">Exp. validation<span class="pathway-count">(2)</span></span></div>
+        <div class="pathway-node"><span class="pathway-node-static lvl-p5" title="Level 5+ · Experimentally verified (0)">5+</span><span class="pathway-cap is-empty">Exp. verified</span></div>
+      </div>
+      <div class="pathway-mobile">
+        <div class="pathway-mobile-origin">
+          <span class="lvl-badge lvl-1">1</span>
+          <span>Hypothesis (origin)</span>
+        </div>
+        <div class="pathway-mobile-cols">
+          <div class="pathway-mobile-col">
+            <div class="pathway-mobile-head against">&darr; Evidence against</div>
+          <div class="pathway-mobile-row"><button type="button" class="pathway-node-btn lvl-m2" data-filter="-2" aria-pressed="false" aria-label="Level 2− · Disfavored lead (1)">2−</button><span>Disfavored (1)</span></div>
+          <div class="pathway-mobile-row"><button type="button" class="pathway-node-btn lvl-m3" data-filter="-3" aria-pressed="false" aria-label="Level 3− · Computationally refuted (2)">3−</button><span>Comp. refuted (2)</span></div>
+          <div class="pathway-mobile-row" style="color:#71717a"><span class="pathway-node-static lvl-m4">4−</span><span>Exp. refutation</span></div>
+          <div class="pathway-mobile-row" style="color:#71717a"><span class="pathway-node-static lvl-m5">5−</span><span>Exp. refuted</span></div>
+          </div>
+          <div class="pathway-mobile-col">
+            <div class="pathway-mobile-head for">&darr; Evidence for</div>
+          <div class="pathway-mobile-row"><button type="button" class="pathway-node-btn lvl-p2" data-filter="+2" aria-pressed="false" aria-label="Level 2+ · Computational lead (7)">2+</button><span>Comp. lead (7)</span></div>
+          <div class="pathway-mobile-row"><button type="button" class="pathway-node-btn lvl-p3" data-filter="+3" aria-pressed="false" aria-label="Level 3+ · Computationally supported (3)">3+</button><span>Comp. supported (3)</span></div>
+          <div class="pathway-mobile-row"><button type="button" class="pathway-node-btn lvl-p4" data-filter="+4" aria-pressed="false" aria-label="Level 4+ · Experimental validation in progress (2)">4+</button><span>Exp. validation (2)</span></div>
+          <div class="pathway-mobile-row" style="color:#71717a"><span class="pathway-node-static lvl-p5">5+</span><span>Exp. verified</span></div>
+          </div>
+        </div>
       </div>
     </section>
 
     <div class="filter-bar" role="group" aria-label="Filter konjectures by verification level">
       <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All (15)</button>
-      <button type="button" class="filter-btn" data-filter="4" aria-pressed="false">Level 4 (2)</button>
-      <button type="button" class="filter-btn" data-filter="3" aria-pressed="false">Level 3 (3)</button>
-      <button type="button" class="filter-btn" data-filter="2" aria-pressed="false">Level 2 (7)</button>
-      <button type="button" class="filter-btn" data-filter="1" aria-pressed="false">Level 1 (3)</button>
+      <button type="button" class="filter-btn" data-filter="pos" aria-pressed="false">Supported (12)</button>
+      <button type="button" class="filter-btn" data-filter="neg" aria-pressed="false">Against (3)</button>
+      <button type="button" class="filter-btn" data-filter="+4" aria-pressed="false">4+ (2)</button>
+      <button type="button" class="filter-btn" data-filter="+3" aria-pressed="false">3+ (3)</button>
+      <button type="button" class="filter-btn" data-filter="+2" aria-pressed="false">2+ (7)</button>
+      <button type="button" class="filter-btn" data-filter="-2" aria-pressed="false">2− (1)</button>
+      <button type="button" class="filter-btn" data-filter="-3" aria-pressed="false">3− (2)</button>
       <span class="filter-count" id="filter-count">Showing 15 of 15</span>
     </div>
 
     <ol class="konj-list" id="konj-list">
-      <li class="konj-item" data-level="4">
+      <li class="konj-item" data-level="+4">
         <div class="konj-meta">
           <span class="konj-roman">Konjecture I</span>
-          <span class="lvl-badge lvl-4">Level 4 · Experimental validation in progress</span>
+          <span class="lvl-badge lvl-p4">Level 4+ · Experimental validation in progress</span>
           <span class="konj-cat">Genetic codes &amp; archaea</span>
         </div>
         <a class="konj-title-link" href="konjectures/I.html">Thermoacidophilic archaea (Tardisphaeraceae) reassign arginine codon CGA to a fourth translation stop coupled to concerted aRF1 remodeling</a>
         <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Cellular life with a single omnipotent release factor can cleanly convert a sense amino-acid codon into a primary stop codon, while preserving one autoregulatory CGA inside its own release factor.</p>
       </li>
-      <li class="konj-item" data-level="4">
+      <li class="konj-item" data-level="+4">
         <div class="konj-meta">
           <span class="konj-roman">Konjecture II</span>
-          <span class="lvl-badge lvl-4">Level 4 · Experimental validation in progress</span>
+          <span class="lvl-badge lvl-p4">Level 4+ · Experimental validation in progress</span>
           <span class="konj-cat">Overprinted genes &amp; microbiology</span>
         </div>
         <a class="konj-title-link" href="konjectures/II.html">A pan-prokaryotic and viral +1 overprinted gene family inside C5-cytosine DNA methyltransferases explains split-subunit MTases</a>
         <p class="konj-iftrue"><span class="iftrue-label">If true:</span> An ancient alternative-frame small protein embedded inside full-length prokaryotic and phage C5-MTases forms the evolutionary precursor of heterodimeric split-subunit restriction methyltransferases.</p>
       </li>
-      <li class="konj-item" data-level="3">
+      <li class="konj-item" data-level="+3">
         <div class="konj-meta">
           <span class="konj-roman">Konjecture III</span>
-          <span class="lvl-badge lvl-3">Level 3 · Computationally verified</span>
+          <span class="lvl-badge lvl-p3">Level 3+ · Computationally supported</span>
           <span class="konj-cat">Human dual-coding genes</span>
         </div>
         <a class="konj-title-link" href="konjectures/III.html">Human leaky-scanning regulators PRRC2A and PRRC2B embed a 600-million-year-old +2 dual-coding gene family</a>
         <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Two master regulators of human translation initiation themselves carry an ancient alternative-frame protein that has been conserved under purifying selection for over 600 million years.</p>
       </li>
-      <li class="konj-item" data-level="3">
+      <li class="konj-item" data-level="+3">
         <div class="konj-meta">
           <span class="konj-roman">Konjecture IV</span>
-          <span class="lvl-badge lvl-3">Level 3 · Computationally verified</span>
+          <span class="lvl-badge lvl-p3">Level 3+ · Computationally supported</span>
           <span class="konj-cat">Human protein mechanisms &amp; MD</span>
         </div>
         <a class="konj-title-link" href="konjectures/IV.html">Human actin-remodeling kinases TESK1 and TESK2 are autoinhibited by a &gt;550-Myr C-terminal pseudosubstrate plug</a>
         <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Both human TESK kinases share a conserved 19-residue substrate-cleft lock that physically explains Toshima et al.&#x27;s classical C-terminal activation switch and is targeted by somatic cancer mutations.</p>
       </li>
-      <li class="konj-item" data-level="3">
+      <li class="konj-item" data-level="+3">
         <div class="konj-meta">
           <span class="konj-roman">Konjecture V</span>
-          <span class="lvl-badge lvl-3">Level 3 · Computationally verified</span>
+          <span class="lvl-badge lvl-p3">Level 3+ · Computationally supported</span>
           <span class="konj-cat">Human structural biology &amp; disease</span>
         </div>
         <a class="konj-title-link" href="konjectures/V.html">Human TMEM168 is a 12-TM cytosolic Clan CD pseudoprotease assembling with FAM174A whose C-clasp breaks in Brugada syndrome</a>
         <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Uncharacterized cardiac sudden-death protein TMEM168 is an ancient caspase/legumain/PIGK-fold pseudoprotease whose membrane topology is inverted relative to UniProt and whose Brugada variant p.Arg539Gln unhooks its C-terminal beta-clasp.</p>
       </li>
-      <li class="konj-item" data-level="1">
+      <li class="konj-item" data-level="-3">
         <div class="konj-meta">
           <span class="konj-roman">Konjecture VI</span>
-          <span class="lvl-badge lvl-1">Level 1 · Hypothesis</span>
+          <span class="lvl-badge lvl-m3">Level 3− · Computationally refuted</span>
           <span class="konj-cat">Programmed frameshifting &amp; bacteria</span>
         </div>
         <a class="konj-title-link" href="konjectures/VI.html">Do conserved +1:TGA frameshifts occur outside RF2? (Retracted initial lead after denominator fix)</a>
         <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Unrelated Alphaproteobacteria (o__UBA8317) and Bacillales (f__CAVSKA01) would bypass internal UGA stop codons via conserved +1 ribosomal frameshifts across core cellular genes.</p>
       </li>
-      <li class="konj-item" data-level="2">
+      <li class="konj-item" data-level="+2">
         <div class="konj-meta">
           <span class="konj-roman">Konjecture VII</span>
-          <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+          <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
           <span class="konj-cat">Genetic codes &amp; bacteria</span>
         </div>
         <a class="konj-title-link" href="konjectures/VII.html">Desulfobacterota class c__JAJRXV01 may reassign stop codon UAG to glutamate</a>
         <p class="konj-iftrue"><span class="iftrue-label">If true:</span> TAG-to-glutamate stop recoding extends outside gut Clostridia into phylum Desulfobacterota.</p>
       </li>
-      <li class="konj-item" data-level="2">
+      <li class="konj-item" data-level="+2">
         <div class="konj-meta">
           <span class="konj-roman">Konjecture VIII</span>
-          <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+          <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
           <span class="konj-cat">Genetic codes &amp; selenocysteine</span>
         </div>
         <a class="konj-title-link" href="konjectures/VIII.html">Localized TGA-&gt;Cys / selenocysteine recoding clusters emerge in Chloroflexota, Desulfobacterota, and Planctomycetota</a>
         <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Three unrelated deep-branching bacterial classes harbor concentrated multi-TGA redox protein clusters where UGA decodes as cysteine or selenocysteine despite standard housekeeping termination.</p>
       </li>
-      <li class="konj-item" data-level="2">
+      <li class="konj-item" data-level="+2">
         <div class="konj-meta">
           <span class="konj-roman">Konjecture IX</span>
-          <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+          <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
           <span class="konj-cat">Overprinted genes &amp; phages</span>
         </div>
         <a class="konj-title-link" href="konjectures/IX.html">Cyanophage photosystem II D2 (psbD) genes embed a conserved 114-aa +1 overprinted protein</a>
         <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Marine cyanophages encode an unannotated +1 accessory protein inside their host-acquired core photosynthesis reaction-center gene psbD.</p>
       </li>
-      <li class="konj-item" data-level="2">
+      <li class="konj-item" data-level="+2">
         <div class="konj-meta">
           <span class="konj-roman">Konjecture X</span>
-          <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+          <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
           <span class="konj-cat">Overprinted genes &amp; phages</span>
         </div>
         <a class="konj-title-link" href="konjectures/X.html">Mycobacteriophage L5 gp58 encodes a deeply constrained 58-aa +1 overprinted protein</a>
         <p class="konj-iftrue"><span class="iftrue-label">If true:</span> One of the best-studied temperate mycobacteriophage clusters carries a hidden C-terminal +1 overlapping gene with strong fourfold-degenerate synonymous purifying selection.</p>
       </li>
-      <li class="konj-item" data-level="2">
+      <li class="konj-item" data-level="+2">
         <div class="konj-meta">
           <span class="konj-roman">Konjecture XI</span>
-          <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+          <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
           <span class="konj-cat">Overprinted genes &amp; phages</span>
         </div>
         <a class="konj-title-link" href="konjectures/XI.html">Four conserved alternative-frame phage candidates span T4/P22 structural genes and a phage C5-methyltransferase (M.SinI)</a>
         <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Unannotated overlapping microproteins hide inside phage structural proteins and a phage-encoded Type II C5-cytosine methyltransferase (M.SinI) across diverse tailed phages.</p>
       </li>
-      <li class="konj-item" data-level="1">
+      <li class="konj-item" data-level="-2">
         <div class="konj-meta">
           <span class="konj-roman">Konjecture XII</span>
-          <span class="lvl-badge lvl-1">Level 1 · Hypothesis</span>
+          <span class="lvl-badge lvl-m2">Level 2− · Disfavored lead</span>
           <span class="konj-cat">Overprinted genes &amp; bacteria</span>
         </div>
         <a class="konj-title-link" href="konjectures/XII.html">Bacterial metabolic loci ODB2, MOEA, and NIT1 as hypotheses for same-strand +1 overlapping proteins (demoted after stricter null masking)</a>
         <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Same-strand (+1) dual coding occurs inside conserved housekeeping metabolic enzymes of Bacillus, Escherichia, and Synechocystis free of antisense transcription confounding.</p>
       </li>
-      <li class="konj-item" data-level="2">
+      <li class="konj-item" data-level="+2">
         <div class="konj-meta">
           <span class="konj-roman">Konjecture XIII</span>
-          <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+          <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
           <span class="konj-cat">Human exploratory catalog</span>
         </div>
         <a class="konj-title-link" href="konjectures/XIII.html">24 vertebrate-conserved human sense-frame overlaps (HTR3D, C1orf167, CFAP46, DUSP16, DMPK, FRMPD3, and 18 others; ASXL1 classified as peer-reviewed positive control)</a>
         <p class="konj-iftrue"><span class="iftrue-label">If true:</span> A subset of 24 remaining vertebrate-conserved human sense-frame regions lacking Swiss-Prot homologs translates lineage-specific or weakly constrained microproteins testable via silent base editing.</p>
       </li>
-      <li class="konj-item" data-level="1">
+      <li class="konj-item" data-level="-3">
         <div class="konj-meta">
           <span class="konj-roman">Konjecture XIV</span>
-          <span class="lvl-badge lvl-1">Level 1 · Hypothesis</span>
+          <span class="lvl-badge lvl-m3">Level 3− · Computationally refuted</span>
           <span class="konj-cat">Human structural biology</span>
         </div>
         <a class="konj-title-link" href="konjectures/XIV.html">Human uncharacterized protein C4orf33 is a CBM9-like beta-sandwich (putative dual-site metalloprotein; VAC14 docking negative in AF3)</a>
         <p class="konj-iftrue"><span class="iftrue-label">If true:</span> UPF0462 protein C4orf33 acts as a conserved intracellular CBM9-like beta-sandwich metalloprotein linked to endolysosomal homeostasis (direct PIKfyve-VAC14-FIG4 docking not supported by AlphaFold 3).</p>
       </li>
-      <li class="konj-item" data-level="2">
+      <li class="konj-item" data-level="+2">
         <div class="konj-meta">
           <span class="konj-roman">Konjecture XV</span>
-          <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+          <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
           <span class="konj-cat">Human structural biology &amp; disease</span>
         </div>
         <a class="konj-title-link" href="konjectures/XV.html">The lumenal domain of human cardiomyopathy gene TMEM43 adopts a MUL1-like beta-sandwich fold</a>
@@ -181,21 +214,32 @@
 
   <script>
     (function () {
-      const buttons = document.querySelectorAll('.filter-btn');
+      const controls = document.querySelectorAll('[data-filter]');
       const items = document.querySelectorAll('.konj-item');
       const counter = document.getElementById('filter-count');
       const total = items.length;
-      buttons.forEach(btn => {
+      function applyFilter(target) {
+        controls.forEach(el => {
+          el.setAttribute('aria-pressed', el.getAttribute('data-filter') === target ? 'true' : 'false');
+        });
+        let visible = 0;
+        items.forEach(item => {
+          const lvl = item.getAttribute('data-level');
+          const match =
+            target === 'all' ||
+            (target === 'pos' && lvl.startsWith('+')) ||
+            (target === 'neg' && lvl.startsWith('-')) ||
+            lvl === target;
+          item.hidden = !match;
+          if (match) visible += 1;
+        });
+        counter.textContent = 'Showing ' + visible + ' of ' + total;
+      }
+      controls.forEach(btn => {
         btn.addEventListener('click', () => {
           const target = btn.getAttribute('data-filter');
-          buttons.forEach(b => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
-          let visible = 0;
-          items.forEach(item => {
-            const match = target === 'all' || item.getAttribute('data-level') === target;
-            item.hidden = !match;
-            if (match) visible += 1;
-          });
-          counter.textContent = 'Showing ' + visible + ' of ' + total;
+          const alreadyActive = btn.getAttribute('aria-pressed') === 'true' && target !== 'all';
+          applyFilter(alreadyActive ? 'all' : target);
         });
       });
     })();

@@ -20,7 +20,7 @@
     <article class="detail-article">
       <div class="konj-meta">
         <span class="konj-roman">Konjecture VI</span>
-        <span class="lvl-badge lvl-1">Level 1 · Hypothesis</span>
+        <span class="lvl-badge lvl-m3">Level 3− · Computationally refuted</span>
         <span class="konj-cat">Programmed frameshifting &amp; bacteria · Logged Dec 2026</span>
       </div>
 
@@ -35,7 +35,7 @@
 
       <section class="detail-section">
         <h2>Current Evidence</h2>
-        <p>Demoted to Level 1 (Hypothesis): during a rigorous code audit, we discovered a stop-codon denominator bug in the frameshift scorer. Because canonical stop codons (TAA, TAG, TGA) were excluded from total aligned codon counts, their frameshift rate denominator collapsed to zero, inflating sparse background or RF2 alignment slips at TGA into apparent outliers.</p><p>After restricting the frameshift channel cleanly to the 61 sense codons (while preserving true programmed frameshift signals like TANB77 +1:CGG), both GCA_038131935.1 (o__UBA8317; 91.3% complete) and GCA_963728315.1 (f__CAVSKA01; 98.7% complete) dropped to zero statistical signal.</p><p>The biological question remains open as a hypothesis because f__CAVSKA01 still encodes the canonical RF2 autoregulatory frameshift, and both MAGs carry unannotated translation tables. Direct RNA-seq/Ribo-seq or independent sister assemblies would be needed to test whether any additional +1:TGA junctions are genuine.</p>
+        <p>Demoted to Level 3− (Computationally refuted): during a rigorous code audit, we discovered a stop-codon denominator bug in the frameshift scorer. Because canonical stop codons (TAA, TAG, TGA) were excluded from total aligned codon counts, their frameshift rate denominator collapsed to zero, inflating sparse background or RF2 alignment slips at TGA into apparent outliers.</p><p>After restricting the frameshift channel cleanly to the 61 sense codons (while preserving true programmed frameshift signals like TANB77 +1:CGG), both GCA_038131935.1 (o__UBA8317; 91.3% complete) and GCA_963728315.1 (f__CAVSKA01; 98.7% complete) dropped to zero statistical signal.</p><p>The biological question remains open as a hypothesis because f__CAVSKA01 still encodes the canonical RF2 autoregulatory frameshift, and both MAGs carry unannotated translation tables. Direct RNA-seq/Ribo-seq or independent sister assemblies would be needed to test whether any additional +1:TGA junctions are genuine.</p>
       </section>
 
       <section class="detail-section">
