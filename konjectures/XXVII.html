@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXVII · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXVII</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Symbiont enzymology &amp; carbohydrate metabolism · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Aphid endosymbiont Regiella insecticola E0WTS3 is a CATH-dark GH10 xylanase / Cwp19-like TIM-barrel glycoside hydrolase</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Unannotated protein E0WTS3 in the intracellular aphid symbiont Regiella insecticola encodes a divergent GH10-like glycoside hydrolase or cell-wall remodeling lytic transglycosylase (Cwp19-like).
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/E0WTS3/entry" target="_blank" rel="noopener noreferrer">UniProt E0WTS3</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/E0WTS3" target="_blank" rel="noopener noreferrer">AlphaFold DB</a><a class="resource-pill" href="https://www.rcsb.org/structure/4XV0" target="_blank" rel="noopener noreferrer">RCSB 4XV0 (GH10)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXVII.png" alt="Foldseek matches of E0WTS3 to GH10 xylanases and Cwp19 alongside AFDB pLDDT marking conserved MSA columns." decoding="async"><figcaption>Foldseek -log10(E-value) matches of active, completely dark R. insecticola E0WTS3 (236 aa, CATH []) to 6FHE_A, P07986 xylanase, 5OQ3_A Cwp19 (core = 2.54 A), and 4XV0_A GH10 (all prob = 1.000), plus AFDB pLDDT marking MSA-conserved residues.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>E0WTS3 (UniProtKB active TrEMBL, Candidatus Regiella insecticola LSR1, 236 aa, mean pLDDT = 89.34, zero Pfam domains, zero InterPro entries, and empty CATH-TED annotation []) was initially flagged by 0p-Atlas against a beta-galactosidase-labeled neighbor (A0A1N6FAH6, TM = 0.838, rmsd5 = 1.40 A). Independent Foldseek validation refines that TIM-barrel assignment specifically to GH10 xylanases and Cwp19 lytic transglycosylases — every top 3 hit in both PDB100 and Swiss-Prot hits prob = 0.999-1.000: PDB 6FHE_A (E = 2.84e-4, qCov = 0.83, seqId = 13.3%), 5OQ3_A C. difficile Cwp19 (E = 6.01e-4, qCov = 0.79, core = 2.54 A, TM_q = 0.448), and 4XV0_A T. reesei GH10 xylanase (E = 6.40e-4); Swiss-Prot P07986 (E = 3.44e-4), O60206 (E = 9.98e-4), and Q9HEZ1 (E = 1.28e-3).</p><p>Kabsch superposition against Cwp19 (5OQ3_A) locks three identical active-region residues within 1.6 A: R44-R173 (0.36 A), K45-K174 (1.37 A), and N197-N343 (1.57 A). Across the 24-sequence 0p-Atlas MSA, four positions reach &gt;= 70% conservation: E69 (21/24 = 88%, strong candidate catalytic glutamate/acid), W39 (18/23 = 78%), F109 (18/24 = 75%), and L54 (17/24 = 71%).</p><p>In an intracellular aphid symbiont interacting directly with host plant-sap biology and peptidoglycan homeostasis, STRING links E0WTS3 weakly to metG (0.598), btuF (0.527), and REG_1447 (0.527). Substrate specificity (plant hemicellulose vs symbiont peptidoglycan) awaits biochemical assay. Zero hits appear for E0WTS3 in literature, GitHub, X, or Claude Conjectures.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Foldseek (PDB100 / SProt)</td><td>6FHE_A (2.84e-4), P07986 (3.44e-4), 5OQ3_A Cwp19 (6.01e-4), 4XV0_A GH10 (6.40e-4)</td><td>prob = 0.999-1.000, qCov = 75-83%, seqId = 10.8-13.3%</td></tr><tr><td>Kabsch vs 5OQ3_A (Cwp19)</td><td>core &lt;= 4 A = 2.54 A, TM_q = 0.448</td><td>R44-R173 (0.36 A), K45-K174 (1.37 A), N197-N343 (1.57 A)</td></tr><tr><td>Darkness &amp; MSA (n = 24)</td><td>Pfam = [], InterPro = [], CATH = []</td><td>E69 (21/24 = 88%), W39 (18/23), F109 (18/24), L54 (17/24)</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.rcsb.org/structure/5OQ3" target="_blank" rel="noopener noreferrer">Bradshaw et al. (2018, J. Bacteriol.). Structure of Clostridium difficile Cwp19 (PDB: 5OQ3).</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37156934/" target="_blank" rel="noopener noreferrer">van Kempen et al. (2024, Nat. Biotechnol.). Fast and accurate protein structure search with Foldseek.</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXVI.html">&larr; Konjecture XXVI</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XXVIII.html">Konjecture XXVIII &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

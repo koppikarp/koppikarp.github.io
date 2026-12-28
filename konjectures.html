@@ -31,16 +31,16 @@
         <div class="pathway-node"><span class="pathway-node-static lvl-m4" title="Level 4− · Experimental refutation in progress (0)">4−</span><span class="pathway-cap is-empty">Exp. refutation</span></div>
         <div class="pathway-node"><button type="button" class="pathway-node-btn lvl-m3" data-filter="-3" aria-pressed="false" title="Level 3− · Computationally refuted (2)">3−</button><span class="pathway-cap">Comp. refuted<span class="pathway-count">(2)</span></span></div>
         <div class="pathway-node"><button type="button" class="pathway-node-btn lvl-m2" data-filter="-2" aria-pressed="false" title="Level 2− · Disfavored lead (1)">2−</button><span class="pathway-cap">Disfavored<span class="pathway-count">(1)</span></span></div>
-        <div class="pathway-node"><span class="pathway-node-static lvl-1" title="Level 1 · Hypothesis (0)">1</span><span class="pathway-cap is-empty">Hypothesis</span></div>
-        <div class="pathway-node"><button type="button" class="pathway-node-btn lvl-p2" data-filter="+2" aria-pressed="false" title="Level 2+ · Computational lead (7)">2+</button><span class="pathway-cap">Comp. lead<span class="pathway-count">(7)</span></span></div>
-        <div class="pathway-node"><button type="button" class="pathway-node-btn lvl-p3" data-filter="+3" aria-pressed="false" title="Level 3+ · Computationally supported (3)">3+</button><span class="pathway-cap">Comp. supported<span class="pathway-count">(3)</span></span></div>
+        <div class="pathway-node"><button type="button" class="pathway-node-btn lvl-1" data-filter="1" aria-pressed="false" title="Level 1 · Hypothesis (3)">1</button><span class="pathway-cap">Hypothesis<span class="pathway-count">(3)</span></span></div>
+        <div class="pathway-node"><button type="button" class="pathway-node-btn lvl-p2" data-filter="+2" aria-pressed="false" title="Level 2+ · Computational lead (15)">2+</button><span class="pathway-cap">Comp. lead<span class="pathway-count">(15)</span></span></div>
+        <div class="pathway-node"><button type="button" class="pathway-node-btn lvl-p3" data-filter="+3" aria-pressed="false" title="Level 3+ · Computationally supported (5)">3+</button><span class="pathway-cap">Comp. supported<span class="pathway-count">(5)</span></span></div>
         <div class="pathway-node"><button type="button" class="pathway-node-btn lvl-p4" data-filter="+4" aria-pressed="false" title="Level 4+ · Experimental validation in progress (2)">4+</button><span class="pathway-cap">Exp. validation<span class="pathway-count">(2)</span></span></div>
         <div class="pathway-node"><span class="pathway-node-static lvl-p5" title="Level 5+ · Experimentally verified (0)">5+</span><span class="pathway-cap is-empty">Exp. verified</span></div>
       </div>
       <div class="pathway-mobile">
         <div class="pathway-mobile-origin">
-          <span class="lvl-badge lvl-1">1</span>
-          <span>Hypothesis (origin)</span>
+          <button type="button" class="pathway-node-btn lvl-1" data-filter="1" aria-pressed="false" aria-label="Level 1 · Hypothesis (3)">1</button>
+          <span>Hypothesis (3)</span>
         </div>
         <div class="pathway-mobile-cols">
           <div class="pathway-mobile-col">
@@ -52,8 +52,8 @@
           </div>
           <div class="pathway-mobile-col">
             <div class="pathway-mobile-head for">&darr; Evidence for</div>
-          <div class="pathway-mobile-row"><button type="button" class="pathway-node-btn lvl-p2" data-filter="+2" aria-pressed="false" aria-label="Level 2+ · Computational lead (7)">2+</button><span>Comp. lead (7)</span></div>
-          <div class="pathway-mobile-row"><button type="button" class="pathway-node-btn lvl-p3" data-filter="+3" aria-pressed="false" aria-label="Level 3+ · Computationally supported (3)">3+</button><span>Comp. supported (3)</span></div>
+          <div class="pathway-mobile-row"><button type="button" class="pathway-node-btn lvl-p2" data-filter="+2" aria-pressed="false" aria-label="Level 2+ · Computational lead (15)">2+</button><span>Comp. lead (15)</span></div>
+          <div class="pathway-mobile-row"><button type="button" class="pathway-node-btn lvl-p3" data-filter="+3" aria-pressed="false" aria-label="Level 3+ · Computationally supported (5)">3+</button><span>Comp. supported (5)</span></div>
           <div class="pathway-mobile-row"><button type="button" class="pathway-node-btn lvl-p4" data-filter="+4" aria-pressed="false" aria-label="Level 4+ · Experimental validation in progress (2)">4+</button><span>Exp. validation (2)</span></div>
           <div class="pathway-mobile-row" style="color:#71717a"><span class="pathway-node-static lvl-p5">5+</span><span>Exp. verified</span></div>
           </div>
@@ -62,15 +62,16 @@
     </section>
 
     <div class="filter-bar" role="group" aria-label="Filter konjectures by verification level">
-      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All (15)</button>
-      <button type="button" class="filter-btn" data-filter="pos" aria-pressed="false">Supported (12)</button>
+      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All (28)</button>
+      <button type="button" class="filter-btn" data-filter="pos" aria-pressed="false">Supported (22)</button>
       <button type="button" class="filter-btn" data-filter="neg" aria-pressed="false">Against (3)</button>
       <button type="button" class="filter-btn" data-filter="+4" aria-pressed="false">4+ (2)</button>
-      <button type="button" class="filter-btn" data-filter="+3" aria-pressed="false">3+ (3)</button>
-      <button type="button" class="filter-btn" data-filter="+2" aria-pressed="false">2+ (7)</button>
+      <button type="button" class="filter-btn" data-filter="+3" aria-pressed="false">3+ (5)</button>
+      <button type="button" class="filter-btn" data-filter="+2" aria-pressed="false">2+ (15)</button>
+      <button type="button" class="filter-btn" data-filter="1" aria-pressed="false">1 (3)</button>
       <button type="button" class="filter-btn" data-filter="-2" aria-pressed="false">2− (1)</button>
       <button type="button" class="filter-btn" data-filter="-3" aria-pressed="false">3− (2)</button>
-      <span class="filter-count" id="filter-count">Showing 15 of 15</span>
+      <span class="filter-count" id="filter-count">Showing 28 of 28</span>
     </div>
 
     <ol class="konj-list" id="konj-list">
@@ -208,6 +209,123 @@
         </div>
         <a class="konj-title-link" href="konjectures/XV.html">The lumenal domain of human cardiomyopathy gene TMEM43 adopts a MUL1-like beta-sandwich fold</a>
         <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Arrhythmogenic right ventricular cardiomyopathy (ARVC5) protein TMEM43 (LUMA) shares a hidden structural fold with the intermembrane-space domain of mitochondrial E3 ligase MUL1.</p>
+      </li>
+      <li class="konj-item" data-level="+3">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture XVI</span>
+          <span class="lvl-badge lvl-p3">Level 3+ · Computationally supported</span>
+          <span class="konj-cat">Pathogen structural biology &amp; enzymology</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/XVI.html">Pseudomonas aeruginosa PA5220 is an unrecognized heme-oxygenase-like dimetal oxidase (HDO) with a zero-clash diiron coordination sphere</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Uncharacterized Fur-iron and quorum-sensing-regulated virulence-locus gene PA5220 (adjacent to MFS transporter PA5219) encodes an active non-heme diiron oxidase/oxygenase rather than a generic helical protein.</p>
+      </li>
+      <li class="konj-item" data-level="+2">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture XVII</span>
+          <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+          <span class="konj-cat">Pathogen structural biology &amp; membranes</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/XVII.html">Pseudomonas aeruginosa PA3497 is a divergent OprP-fold 16-stranded beta-barrel porin lacking the canonical phosphate arginine ladder</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Uncharacterized outer-membrane protein PA3497 expands P. aeruginosa&#x27;s OprP/OprO porin fold into a distinct, low-identity anion/metabolite-selective channel rather than a redundant orthophosphate pore.</p>
+      </li>
+      <li class="konj-item" data-level="1">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture XVIII</span>
+          <span class="lvl-badge lvl-1">Level 1 · Hypothesis</span>
+          <span class="konj-cat">Cross-kingdom structural evolution</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/XVIII.html">0p-Atlas family #26 links eukaryotic ERG28 and TP53I11 to bacterial DoxX, DUF4345, and DUF4267 around two invariant packing glycines</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Eukaryotic ER sterol-biosynthesis scaffold ERG28 (PF03694) and stress-inducible TP53I11 (PF14936) share deep membrane-bundle ancestry (or a remarkably specific conserved packing geometry) with bacterial DoxX/DUF4345/DUF4267 membrane proteins.</p>
+      </li>
+      <li class="konj-item" data-level="+3">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture XIX</span>
+          <span class="lvl-badge lvl-p3">Level 3+ · Computationally supported</span>
+          <span class="konj-cat">Archaeal immunity &amp; phage defense</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/XIX.html">Methanoplanus limicola H1Z0U4 (Metlim_2164) is the unannotated archaeal BrxA subunit of a fully confirmed Type I BREX phage-defense operon</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Pfam- and InterPro-dark archaeal protein H1Z0U4 serves as the BrxA DNA-binding/core subunit completing the contiguous Metlim_2157-2164 Type I BREX antiviral island alongside confirmed BrxL, PglZ, BrxX, BrxC, and BrxB.</p>
+      </li>
+      <li class="konj-item" data-level="+2">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture XX</span>
+          <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+          <span class="konj-cat">Dark enzymology &amp; RNA modification</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/XX.html">Tumebacillus permanentifrigoris A0A316DAF0 anchors an unannotated clade of divergent Class I SAM-dependent RNA methyltransferases (RlmI-like)</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> A0A316DAF0 (and related Pfam-dark members of 0p-Atlas family #39195) catalyzes SAM-dependent methylation of RNA or a small/macromolecular substrate via a non-canonical GxGxG-less Rossmann fold.</p>
+      </li>
+      <li class="konj-item" data-level="+2">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture XXI</span>
+          <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+          <span class="konj-cat">Archaeal mobile elements &amp; structural evolution</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/XXI.html">Methanocella arvoryzae Q0W4E9 is a divergent archaeal DDE-superfamily integrase/transposase conserving the catalytic D121 and E157 positions</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Unannotated archaeal protein Q0W4E9 (CATH &#x27;-&#x27;, Pfam-dark, InterPro-dark) belongs to a divergent IS1/retroviral-integrase-fold transposase family retaining two invariant acidic metal-coordinating positions (D34 and E87).</p>
+      </li>
+      <li class="konj-item" data-level="+2">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture XXII</span>
+          <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+          <span class="konj-cat">Pathogen structural biology &amp; defense</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/XXII.html">Staphylococcus aureus I6QWL1 is a standalone UPF0332 / ANT(4&#x27;) C-terminal HEPN-like 4-helix bundle lacking canonical RxxxxH</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Uncharacterized S. aureus protein I6QWL1 encodes a divergent HEPN/UPF0332-superfamily effector or regulatory/adaptor subunit structurally equivalent to the C-terminal helical domain of kanamycin nucleotidyltransferases.</p>
+      </li>
+      <li class="konj-item" data-level="1">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture XXIII</span>
+          <span class="lvl-badge lvl-1">Level 1 · Hypothesis</span>
+          <span class="konj-cat">Metazoan membrane structural evolution</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/XXIII.html">C. elegans K02E7.11 (O17257) is a divergent 4-TM protein matching human MS4A12 and Tspan15 rather than protein kinases</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Uncharacterized nematode integral membrane protein K02E7.11 expands the MS4A/tetraspanin/Rim9 4-TM scaffold repertoire in C. elegans (serving as a membrane organizer or adaptor rather than a cytoplasmic kinase).</p>
+      </li>
+      <li class="konj-item" data-level="+2">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture XXIV</span>
+          <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+          <span class="konj-cat">Archaeal virology &amp; cryptic proviruses</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/XXIV.html">Halobacterium jilantaiense A0A1I0P7I3 is a cryptic VP16-family (P23-77 / SH1 lineage) proviral capsid protein</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Unannotated haloarchaeal gene SAMN04487945_1451 (A0A1I0P7I3) encodes a vertically folded viral major capsid protein inside an integrated or plasmid-borne archaeal provirus related to bacteriophage P23-77.</p>
+      </li>
+      <li class="konj-item" data-level="+2">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture XXV</span>
+          <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+          <span class="konj-cat">Bacterial DNA repair &amp; restriction-modification</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/XXV.html">Acinetobacter qingfengensis BJI46_14385 (A0A1E7R1S0) is a divergent EcoAI/XPB-like RecA motor core carrying unique Walker-A E39/I43 substitutions</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Uncharacterized protein A0A1E7R1S0 encodes a RecA/SF2 helicase motor core partnering with adjacent DNA glycosylase OEY93256.1, whose lineage-specific G39E/T43I substitutions alter or abolish canonical ATP hydrolysis.</p>
+      </li>
+      <li class="konj-item" data-level="+2">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture XXVI</span>
+          <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+          <span class="konj-cat">Archaeal stress response &amp; DNA binding</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/XXVI.html">Halobacterium bonnevillei A0A6B0SRS2 is a divergent archaeal YaaA / UPF0246 (DUF328) peroxide-stress fold</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Unannotated haloarchaeal protein A0A6B0SRS2 extends the YaaA/UPF0246 DNA-binding oxidative-stress &#x27;cantaloupe fold&#x27; into extremophilic Halobacteria, correcting its raw 0p-Atlas neighbor label (DpdA).</p>
+      </li>
+      <li class="konj-item" data-level="+2">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture XXVII</span>
+          <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+          <span class="konj-cat">Symbiont enzymology &amp; carbohydrate metabolism</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/XXVII.html">Aphid endosymbiont Regiella insecticola E0WTS3 is a CATH-dark GH10 xylanase / Cwp19-like TIM-barrel glycoside hydrolase</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Unannotated protein E0WTS3 in the intracellular aphid symbiont Regiella insecticola encodes a divergent GH10-like glycoside hydrolase or cell-wall remodeling lytic transglycosylase (Cwp19-like).</p>
+      </li>
+      <li class="konj-item" data-level="1">
+        <div class="konj-meta">
+          <span class="konj-roman">Konjecture XXVIII</span>
+          <span class="lvl-badge lvl-1">Level 1 · Hypothesis</span>
+          <span class="konj-cat">Fungal cell biology &amp; pseudoenzymes</span>
+        </div>
+        <a class="konj-title-link" href="konjectures/XXVIII.html">Aspergillus A0A401L9W2 and A0A5N6E602 define a conserved P-loop-less hGBP1 / SEY1-like pseudo-GTPase family</a>
+        <p class="konj-iftrue"><span class="iftrue-label">If true:</span> Two Pfam- and InterPro-dark Aspergillus proteins (A0A401L9W2 and A0A5N6E602) represent a fungal family of divergent dynamin/guanylate-binding-protein-like scaffolds lacking canonical GxxxxGKS/T P-loop motifs.</p>
       </li>
     </ol>
   </main>

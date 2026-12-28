@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXVI · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXVI</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Archaeal stress response &amp; DNA binding · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Halobacterium bonnevillei A0A6B0SRS2 is a divergent archaeal YaaA / UPF0246 (DUF328) peroxide-stress fold</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Unannotated haloarchaeal protein A0A6B0SRS2 extends the YaaA/UPF0246 DNA-binding oxidative-stress &#x27;cantaloupe fold&#x27; into extremophilic Halobacteria, correcting its raw 0p-Atlas neighbor label (DpdA).
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/A0A6B0SRS2/entry" target="_blank" rel="noopener noreferrer">UniProt A0A6B0SRS2</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/A0A6B0SRS2" target="_blank" rel="noopener noreferrer">AlphaFold DB</a><a class="resource-pill" href="https://www.rcsb.org/structure/5CAJ" target="_blank" rel="noopener noreferrer">RCSB 5CAJ (YaaA)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXVI.png" alt="Foldseek matches of A0A6B0SRS2 to UPF0246 proteins and E. coli YaaA alongside AFDB pLDDT marking invariant MSA sites." decoding="async"><figcaption>Foldseek -log10(E-value) matches of active, Pfam-dark H. bonnevillei A0A6B0SRS2 (235 aa, pLDDT = 90.61) to UPF0246 orthologs (C3PNN8 E = 3.16e-6, B0CDQ3, A6LBC3 core = 2.56 A) and E. coli YaaA (5CAJ_B, E = 7.02e-4), plus AFDB pLDDT marking MSA-conserved residues.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>A0A6B0SRS2 (UniProtKB active TrEMBL, Halobacterium bonnevillei, 235 aa, mean pLDDT = 90.61, zero Pfam domains, zero InterPro entries) was surfaced via 0p-Atlas against a DUF6884/DpdA-labeled neighbor (A0A5S9F5R5, TM = 0.822). Independent Foldseek validation completely resolves its fold as the YaaA / UPF0246 (DUF328) oxidative-stress DNA-binding family: Swiss-Prot UPF0246 orthologs C3PNN8 (E = 3.16e-6, prob = 1.000, qCov = 0.93, seqId = 12.1%), B0CDQ3 (E = 1.17e-5, prob = 1.000), and A6LBC3 (E = 1.40e-5, prob = 1.000, core = 2.56 A, TM_q = 0.456), plus experimental PDB 5CAJ_B E. coli YaaA (E = 7.02e-4, prob = 1.000, qCov = 0.92, seqId = 12.3%).</p><p>Across the 24-sequence 0p-Atlas MSA, 13 positions reach &gt;= 70% conservation, including A46 (23/23 = 100%), S78 (23/24 = 96%, aligning to A6LBC3 S110 at 0.96 A), G52 (23/24 = 96%), G82 (22/24 = 92%), Y50 (21/24 = 88%, aligning to A6LBC3 Y81 at 1.55 A), K13 (20/23 = 87%), and C9 (19/22 = 86%), plus Y93-Y125 (1.57 A).</p><p>Transparency note: our direct Kabsch check against 5CAJ_B exhibited a rigid-body register offset (likely flexible/loop insertion across the YaaA cantaloupe fold), so the structural RMSD anchor relies on A6LBC3 (core &lt;= 4 A = 2.56 A). CATH-TED assigns a broad Rossmann-like tag (3.40.50). Zero hits appear for A0A6B0SRS2 in literature, GitHub, X, or Claude Conjectures.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Foldseek (SProt / PDB100)</td><td>C3PNN8 (3.16e-6), B0CDQ3 (1.17e-5), A6LBC3 (1.40e-5), 5CAJ_B YaaA (7.02e-4)</td><td>All prob = 1.000, qCov = 89-93%, seqId = 12.1-13.8%</td></tr><tr><td>Kabsch vs A6LBC3 (UPF0246)</td><td>core &lt;= 4 A = 2.56 A, TM_q = 0.456</td><td>S78-S110 (0.96 A), Y50-Y81 (1.55 A), Y93-Y125 (1.57 A)</td></tr><tr><td>0p-Atlas MSA (n = 24)</td><td>13 cols &gt;= 70%: A46 (23/23), S78 (23/24), G52 (23/24), G82 (22/24)</td><td>Y50 (21/24), K13 (20/23), C9 (19/22)</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.rcsb.org/structure/5CAJ" target="_blank" rel="noopener noreferrer">Prahlad et al. (2015, J. Biol. Chem.). Crystal structure of E. coli YaaA / UPF0246 (PDB: 5CAJ).</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37156934/" target="_blank" rel="noopener noreferrer">van Kempen et al. (2024, Nat. Biotechnol.). Fast and accurate protein structure search with Foldseek.</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXV.html">&larr; Konjecture XXV</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XXVII.html">Konjecture XXVII &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

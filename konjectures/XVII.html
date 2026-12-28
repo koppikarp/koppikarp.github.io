@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XVII · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XVII</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Pathogen structural biology &amp; membranes · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Pseudomonas aeruginosa PA3497 is a divergent OprP-fold 16-stranded beta-barrel porin lacking the canonical phosphate arginine ladder</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Uncharacterized outer-membrane protein PA3497 expands P. aeruginosa&#x27;s OprP/OprO porin fold into a distinct, low-identity anion/metabolite-selective channel rather than a redundant orthophosphate pore.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/Q9HYB2/entry" target="_blank" rel="noopener noreferrer">UniProt Q9HYB2</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/Q9HYB2" target="_blank" rel="noopener noreferrer">AlphaFold DB</a><a class="resource-pill" href="https://www.rcsb.org/structure/2O4V" target="_blank" rel="noopener noreferrer">RCSB 2O4V (OprP)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XVII.png" alt="Foldseek matches of PA3497 to OprP porin (2O4V) and AFDB pLDDT profile marking retained basic pore residues." decoding="async"><figcaption>Structural homology of Pfam-dark P. aeruginosa PA3497 (Q9HYB2, 406 aa) to phosphate-selective porin OprP (2O4V_B, core RMSD = 1.52 A, TM_q = 0.613, 310 aa) with only 2/17 OprP arginines conserved (R215/R271 plus R303-&gt;K293).</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>PA3497 (UniProt Q9HYB2, 406 aa, zero Pfam domains, zero PDB structures, AFDB mean pLDDT = 91.3, frac_extended = 0.75) aligns at twilight-zone sequence identity (13.1%) to the 16-stranded phosphate-specific outer-membrane porin OprP (PDB 2O4V_B, Foldseek prob = 1.000, E = 5.42e-12, qCov = 0.916) and uncharacterized Aquifex aeolicus protein aq_1259 (O67300, prob = 1.000, E = 2.55e-12, id = 12.7%).</p><p>Explicit Kabsch superposition against OprP (2O4V_B) covers 310 aligned residues at core RMSD = 1.52 A (TM_q = 0.613, TM_t = 0.606), proving global conservation of the OprP-type trimeric porin barrel. However, PA3497 loses 15 of OprP&#x27;s 17 aligned arginines, retaining only R215-R186 (0.38 A), R271-R280 (0.59 A), R303-K293 (0.52 A), and R369-K387 (2.53 A) — indicating remodeling of the canonical phosphate-selective arginine ladder toward a distinct solute specificity.</p><p>STRING associates PA3497 with uncharacterized partners PA3488 (0.775) and PA3514 (0.742) plus choline/betaine transporter betT1 (0.434). Transparency note: CATH-TED assigns the broad beta-barrel porin tag 2.40.160.10 (47-406), but UniProt, Pfam, literature, GitHub, and X contain zero OprP-fold or arginine-ladder comparison for PA3497 (note: distinct from annotated OprP/OprO at PA3279/PA3280).</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Foldseek (PDB100 / SProt)</td><td>2O4V_B OprP (E = 5.42e-12); O67300 aq_1259 (2.55e-12)</td><td>prob = 1.000, qCov = 91.6%, seqId = 13.1%</td></tr><tr><td>Kabsch vs OprP (2O4V_B)</td><td>310 aa aligned, core RMSD = 1.52 A, TM_q = 0.613, TM_t = 0.606</td><td>Only 2/17 OprP arginines conserved (R215, R271) + R303-&gt;K293</td></tr><tr><td>Context &amp; Darkness</td><td>Pfam = none; 0 PDBs; STRING PA3488 (0.775), PA3514 (0.742), betT1 (0.434)</td><td>Automated CATH-TED 2.40.160.10; substrate transport awaits electrophysiology</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.rcsb.org/structure/2O4V" target="_blank" rel="noopener noreferrer">Moraes et al. (2007, Mol. Microbiol.). An arginine ladder in OprP mediates phosphate-specific transport (PDB: 2O4V).</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37156934/" target="_blank" rel="noopener noreferrer">van Kempen et al. (2024, Nat. Biotechnol.). Fast and accurate protein structure search with Foldseek.</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XVI.html">&larr; Konjecture XVI</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XVIII.html">Konjecture XVIII &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

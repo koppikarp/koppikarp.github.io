@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXIII · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXIII</span>
+        <span class="lvl-badge lvl-1">Level 1 · Hypothesis</span>
+        <span class="konj-cat">Metazoan membrane structural evolution · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">C. elegans K02E7.11 (O17257) is a divergent 4-TM protein matching human MS4A12 and Tspan15 rather than protein kinases</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Uncharacterized nematode integral membrane protein K02E7.11 expands the MS4A/tetraspanin/Rim9 4-TM scaffold repertoire in C. elegans (serving as a membrane organizer or adaptor rather than a cytoplasmic kinase).
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/O17257/entry" target="_blank" rel="noopener noreferrer">UniProt O17257</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/O17257" target="_blank" rel="noopener noreferrer">AlphaFold DB</a><a class="resource-pill" href="https://www.rcsb.org/structure/8ESV" target="_blank" rel="noopener noreferrer">RCSB 8ESV (Tspan15)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXIII.png" alt="Foldseek matches of C. elegans O17257 to human MS4A12 and Tspan15 alongside AFDB pLDDT and hydrophobic TM segments." decoding="async"><figcaption>Foldseek -log10(E-value) matches of active, Pfam-dark C. elegans K02E7.11 (O17257, 136 aa) to human MS4A12 (Q9NXJ0, TM_q = 0.611), Tspan12, Rim9/PalI, and cryo-EM Tspan15 (8ESV_B), alongside AFDB per-residue pLDDT.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>O17257 (C. elegans locus K02E7.11, UniProtKB active TrEMBL, 136 aa, mean pLDDT = 87.29, zero Pfam domains, zero InterPro entries) was initially flagged by 0p-Atlas against a multi-domain protein annotated as &#x27;kinase domain-containing&#x27; (A0A222SPW6). Independent Foldseek validation refutes the kinase label and reveals a consistent 4-transmembrane MS4A/tetraspanin/Rim9 architecture: Swiss-Prot human MS4A12 (Q9NXJ0, E = 0.1195, prob = 0.999, qCov = 0.96, seqId = 17.8%), mouse Tspan12 (Q8BKT6-2, prob = 0.998), fungal pH-sensor Rim9/PalI (Q6CXZ7, prob = 0.993, seqId = 17.1%), C. elegans paralog P34360 (prob = 0.994), and experimental cryo-EM human ADAM10-Tspan15 (PDB 8ESV_B, E = 0.2125, prob = 0.949, qCov = 0.79, seqId = 17.6%).</p><p>Kabsch superposition against human MS4A12 (Q9NXJ0) achieves TM_q = 0.611 and core RMSD = 2.37 A across nearly the full protein, consistent with four densely packed transmembrane helices spanning residues 10-130 (Kyte-Doolittle hydrophobicity &gt;= 1.6 in 19-aa sliding windows). It also carries six cysteines (C15, C73, C98, C115, C118, C124), though it lacks the canonical tetraspanin large extracellular loop.</p><p>Key caveat (why this is logged at Level 1): compact 4-TM helical bundles are prone to convergent structural similarity, E-values are moderate (0.12-0.27), and zero columns in the 24-sequence 0p-Atlas MSA reach &gt;= 70% identity. Establishing true homology versus convergent membrane packing will require HHpred profile-profile testing and subcellular localization/co-IP assays in C. elegans. Transparency note: CATH-TED carries an automated broad tag (1.20.1440), and zero links between K02E7.11/O17257 and MS4A/tetraspanin/Rim9 appear in literature, GitHub, X, or Claude Conjectures.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Foldseek (SProt)</td><td>Q9NXJ0 MS4A12 (E = 0.120, prob = 0.999); Tspan12 (0.998); Rim9 (0.993)</td><td>qCov = 92-96%, seqId = 11.1-17.8%</td></tr><tr><td>Foldseek (PDB100)</td><td>8ESV_B human ADAM10-Tspan15 (E = 0.213, prob = 0.949)</td><td>qCov = 79%, seqId = 17.6%, core = 3.04 A</td></tr><tr><td>Kabsch vs MS4A12</td><td>TM_q = 0.611, core &lt;= 4 A = 2.37 A; 4-TM span (aa 10-130)</td><td>Caveat: 4-TM convergence; 0 MSA cols &gt;= 70% identity</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.rcsb.org/structure/8ESV" target="_blank" rel="noopener noreferrer">Lipper et al. (2023, Nat. Struct. Mol. Biol.). Structure of human ADAM10-Tspan15 complex (PDB: 8ESV).</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37156934/" target="_blank" rel="noopener noreferrer">van Kempen et al. (2024, Nat. Biotechnol.). Fast and accurate protein structure search with Foldseek.</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXII.html">&larr; Konjecture XXII</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XXIV.html">Konjecture XXIV &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

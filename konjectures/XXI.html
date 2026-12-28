@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXI · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXI</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Archaeal mobile elements &amp; structural evolution · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Methanocella arvoryzae Q0W4E9 is a divergent archaeal DDE-superfamily integrase/transposase conserving the catalytic D121 and E157 positions</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Unannotated archaeal protein Q0W4E9 (CATH &#x27;-&#x27;, Pfam-dark, InterPro-dark) belongs to a divergent IS1/retroviral-integrase-fold transposase family retaining two invariant acidic metal-coordinating positions (D34 and E87).
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/Q0W4E9/entry" target="_blank" rel="noopener noreferrer">UniProt Q0W4E9</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/Q0W4E9" target="_blank" rel="noopener noreferrer">AlphaFold DB</a><a class="resource-pill" href="https://www.rcsb.org/structure/1C0M" target="_blank" rel="noopener noreferrer">RCSB 1C0M (RSV Integrase)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXI.png" alt="Foldseek and 0p-Atlas structural matches of Q0W4E9 to integrase/transposase structures and AFDB pLDDT marking invariant D34 and E87." decoding="async"><figcaption>Structural homology of active, completely dark M. arvoryzae Q0W4E9 (160 aa, CATH &#x27;-&#x27;) to RSV two-domain integrase (1C0M_A, core RMSD = 2.26 A) and IS1 transposase (A0A3L7X776, TM_a = 0.786), plus AFDB pLDDT marking MSA-invariant D34 (21/21) and E87 (19/24).</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>Q0W4E9 (UniProtKB active TrEMBL, Methanocella arvoryzae strain MRE50, 160 aa, mean pLDDT = 88.64, zero Pfam domains, zero InterPro entries, and completely unassigned CATH-TED labels &#x27;-&#x27; across both 2-82 and 83-160) aligns reciprocally in 0p-Atlas to IS1 family transposase A0A3L7X776 (141 pairs, rmsd5 = 1.65 A, TM_a = 0.786, TM_b = 0.818, seqId = 29.8%).</p><p>Independent Foldseek searches against PDB100 return integrases/transposases across all top 5 hits, led by RSV two-domain integrase 1C0M_A (prob = 0.872, E = 0.104, qCov = 0.84, seqId = 12.1%) and cryo-EM integrase 7JN3_E (prob = 0.817, E = 0.127, qCov = 0.87). Explicit Kabsch superposition against 1C0M_A aligns 111 pairs (61 core &lt;= 4.0 A) at core RMSD = 2.26 A (TM_q = 0.422, TM_t = 0.331) and locks two canonical retroviral DDE catalytic positions: Q0W4E9 D34 (21/21 = 100% conserved in the 24-seq 0p-Atlas MSA!) aligns to 1C0M D121 (2.45 A), and E87 (19/24 = 79%) aligns to 1C0M E157 (1.11 A), flanked by R7-R95 (2.19 A) and R96-R166 (2.11 A).</p><p>Key catalytic caveat: in this superposition, RSV integrase&#x27;s first acidic triad residue (D64) has no Asp/Glu counterpart within 5.0 A in Q0W4E9 (nearest polar/acidic residues are S33 at 5.65 A and D34 at 5.68 A), indicating either a shifted beta-1 carboxylate or a divergent two-acidic active site. Notice also that Foldseek Swiss-Prot hits are weaker (P75119 E = 0.186, 41% cov, TM_q = 0.22), making the experimental PDB100 integrase fold + 0p-Atlas IS1 match the primary evidence. Zero hits appear in PubMed, bioRxiv, GitHub, X, or Claude Conjectures.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>0p-Atlas Superposition</td><td>A0A3L7X776 (IS1 transposase), 141 pairs, rmsd5 = 1.65 A</td><td>TM_a = 0.786, TM_b = 0.818, seqId = 29.8%</td></tr><tr><td>Foldseek (PDB100)</td><td>1C0M_A RSV integrase (prob = 0.872, E = 0.104); 7JN3_E (0.817)</td><td>core &lt;= 4 A = 2.26 A (61 pairs), qCov = 84-87%</td></tr><tr><td>Active-Site &amp; MSA</td><td>D34 &lt;-&gt; 1C0M D121 (2.45 A, 21/21); E87 &lt;-&gt; E157 (1.11 A, 19/24)</td><td>Caveat: no acidic residue &lt; 5 A at 1C0M D64 position</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.rcsb.org/structure/1C0M" target="_blank" rel="noopener noreferrer">Yang et al. (2000, Nat. Struct. Biol.). Crystal structure of RSV two-domain integrase (PDB: 1C0M).</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37156934/" target="_blank" rel="noopener noreferrer">van Kempen et al. (2024, Nat. Biotechnol.). Fast and accurate protein structure search with Foldseek.</a></li><li><a href="https://doi.org/10.64898/2026.12.03.771265" target="_blank" rel="noopener noreferrer">Boger &amp; Doudna (2026, bioRxiv). 0p-Atlas zero-parameter structural alignments.</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XX.html">&larr; Konjecture XX</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XXII.html">Konjecture XXII &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

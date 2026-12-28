@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXIV · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXIV</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Archaeal virology &amp; cryptic proviruses · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Halobacterium jilantaiense A0A1I0P7I3 is a cryptic VP16-family (P23-77 / SH1 lineage) proviral capsid protein</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Unannotated haloarchaeal gene SAMN04487945_1451 (A0A1I0P7I3) encodes a vertically folded viral major capsid protein inside an integrated or plasmid-borne archaeal provirus related to bacteriophage P23-77.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/A0A1I0P7I3/entry" target="_blank" rel="noopener noreferrer">UniProt A0A1I0P7I3</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/A0A1I0P7I3" target="_blank" rel="noopener noreferrer">AlphaFold DB</a><a class="resource-pill" href="https://www.rcsb.org/structure/3ZN5" target="_blank" rel="noopener noreferrer">RCSB 3ZN5 (VP16)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXIV.png" alt="Foldseek matches of A0A1I0P7I3 to VP16 capsid crystal structures and AFDB pLDDT marking conserved polar/core residues." decoding="async"><figcaption>Foldseek -log10(E-value) matches of active, Pfam-dark H. jilantaiense A0A1I0P7I3 (176 aa, pLDDT = 91.22) to P23-77 VP16 capsid structures (3ZN5_G, 3ZMO_A, 3ZN5_H; prob = 1.000, core = 1.58 A), plus AFDB pLDDT marking aligned identical residues (&lt;1.6 A).</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>A0A1I0P7I3 (UniProtKB active TrEMBL, Halobacterium jilantaiense, 176 aa, mean pLDDT = 91.22, zero Pfam domains, zero InterPro entries) matches crystal structures of VP16 — the single-barrel major capsid protein of thermophilic bacteriophage P23-77 — with extreme specificity across PDB100: 3ZN5_G (E = 3.79e-7, prob = 1.000, qCov = 0.85, seqId = 19.3%), 3ZMO_A (E = 7.15e-7, prob = 1.000, qCov = 0.82, seqId = 20.3%), and 3ZN5_H (E = 2.40e-6, prob = 1.000). Swiss-Prot lacks haloarchaeal VP16 homologs, so its top Swiss-Prot hits are much weaker (Q9WU60 E = 0.024, prob = 0.772).</p><p>Explicit Kabsch superposition against 3ZN5_G yields core RMSD = 1.58 A and TM_q = 0.635, locking eight identical polar/core residues within 1.6 A C-alpha distance: N46-N53 (1.55 A), K61-K60 (0.46 A), D64-D63 (0.24 A), T75-T73 (0.99 A), Y102-Y98 (1.16 A), D112-D108 (0.67 A), R141-R134 (0.64 A), and D144-D137 (1.59 A).</p><p>STRING and NCBI synteny place A0A1I0P7I3 inside a cluster of unannotated hypothetical ORFs (SAMN04487945_1455 / SEW10176.1, 247 aa, STRING = 0.813; SAMN04487945_1457 / SEW10201.1, 98 aa, STRING = 0.773; SAMN04487945_1450 / SEW10098.1, 230 aa, STRING = 0.737), consistent with a cryptic integrated provirus or haloarchaeal plasmid related to the P23-77/SH1 lineage. Transparency note: CATH-TED carries an automated superfamily tag (2.60.120.1180, 25-176); zero MSA columns reach &gt;= 70% identity across 24 0p-Atlas sequences (typical of fast-evolving viral capsids). Zero hits appear for A0A1I0P7I3 in literature, GitHub, X, or Claude Conjectures.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Foldseek (PDB100)</td><td>3ZN5_G VP16 (E = 3.79e-7), 3ZMO_A (7.15e-7), 3ZN5_H (2.40e-6)</td><td>All prob = 1.000, qCov = 82-85%, seqId = 19.3-20.3%</td></tr><tr><td>Kabsch vs 3ZN5_G (VP16)</td><td>core &lt;= 4 A = 1.58 A, TM_q = 0.635</td><td>8 identical residues &lt; 1.6 A (D64 0.24 A, K61 0.46 A, R141 0.64 A)</td></tr><tr><td>Genomic Context</td><td>Adjacent hypotheticals SEW10176.1 (0.813), SEW10201.1 (0.773), SEW10098.1 (0.737)</td><td>Consistent with cryptic P23-77/SH1-like proviral island</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.rcsb.org/structure/3ZN5" target="_blank" rel="noopener noreferrer">Rissanen et al. (2013, Structure). Crystal structure of VP16 from bacteriophage P23-77 (PDB: 3ZN5 / 3ZMO).</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37156934/" target="_blank" rel="noopener noreferrer">van Kempen et al. (2024, Nat. Biotechnol.). Fast and accurate protein structure search with Foldseek.</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXIII.html">&larr; Konjecture XXIII</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XXV.html">Konjecture XXV &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

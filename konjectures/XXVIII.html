@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXVIII · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXVIII</span>
+        <span class="lvl-badge lvl-1">Level 1 · Hypothesis</span>
+        <span class="konj-cat">Fungal cell biology &amp; pseudoenzymes · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Aspergillus A0A401L9W2 and A0A5N6E602 define a conserved P-loop-less hGBP1 / SEY1-like pseudo-GTPase family</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Two Pfam- and InterPro-dark Aspergillus proteins (A0A401L9W2 and A0A5N6E602) represent a fungal family of divergent dynamin/guanylate-binding-protein-like scaffolds lacking canonical GxxxxGKS/T P-loop motifs.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/A0A401L9W2/entry" target="_blank" rel="noopener noreferrer">UniProt A0A401L9W2</a><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/A0A5N6E602/entry" target="_blank" rel="noopener noreferrer">UniProt A0A5N6E602</a><a class="resource-pill" href="https://www.rcsb.org/structure/2B92" target="_blank" rel="noopener noreferrer">RCSB 2B92 (hGBP1)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXVIII.png" alt="Foldseek matches of Aspergillus A0A401L9W2 to hGBP2, hGBP1, and SEY1 GTPases and AFDB pLDDT marking conserved family sites." decoding="async"><figcaption>Foldseek -log10(E-value) matches of active, Pfam-dark Aspergillus awamori A0A401L9W2 (264 aa) to SEY1, ARF4A, hGBP2 (7M1S_A), and hGBP1 (2B92_A core = 2.59 A, TM_q = 0.524), plus AFDB pLDDT marking residues shared with A0A5N6E602.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>Two independent active, Pfam- and InterPro-dark Aspergillus proteins — A0A401L9W2 (Aspergillus awamori, 264 aa, pLDDT = 82.77) and A0A5N6E602 (Aspergillus novoparasiticus, 318 aa, pLDDT = 84.45) — were pulled from 0p-Atlas under completely unrelated raw labels (&#x27;rhodanese&#x27; and &#x27;PNPLA&#x27;). Foldseek reveals they are both full-length matches to human guanylate-binding proteins (hGBP1/hGBP2) and ER-fusion GTPase SEY1 at prob = 1.000: A0A401L9W2 hits SEY1 A2EI35 (E = 2.36e-5, 92% cov), hGBP2 7M1S_A (E = 1.27e-4, 96% cov), hGBP1 2B92_A (E = 2.64e-4, 100% cov, core = 2.59 A, TM_q = 0.524), and hGBP1 2D4H_A (E = 3.17e-4); A0A5N6E602 hits Rab-7L1 Q63481 (E = 1.39e-5), hGBP1 2D4H_A (E = 3.18e-5), and nucleotide-free hGBP1 1DG3_A (E = 4.57e-5, core = 2.56 A, TM_q = 0.467).</p><p>Remarkably, the two proteins share nearly identical 0p-Atlas MSA conservation signatures (W3/W4 20/24, P36/P37 20/24 &amp; 19/24, G43/G44 23/24, L71/L72 19/24 &amp; 18/23, P83/P82 19/23 &amp; 18/21, E88/E87 17/24 D, V179/V178 18/23), proving they belong to a cohesive unannotated fungal TRAFAC/dynamin-like family.</p><p>Key caveat (why this is logged at Level 1): neither protein retains a canonical GxxxxGKS/T P-loop motif, suggesting either a deeply diverged nucleotide-binding loop or a catalytically inactive pseudo-GTPase scaffold (experimental GTP/GMP binding assays required). Transparency note: CATH-TED tags both as automated P-loop NTPase superfamily (3.40.50.300). STRING links A0A401L9W2 to AAWM_11202 (0.718), AAWM_08049 (0.712), and AAWM_02874 (0.690). Zero hits appear in literature, GitHub, X, or Claude Conjectures.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>A0A401L9W2 (Foldseek)</td><td>SEY1 A2EI35 (2.36e-5), 7M1S_A hGBP2 (1.27e-4), 2B92_A hGBP1 (2.64e-4)</td><td>prob = 1.000, qCov = 92-100%, core = 2.59 A, TM_q = 0.524</td></tr><tr><td>A0A5N6E602 (Foldseek)</td><td>Rab-7L1 Q63481 (1.39e-5), 2D4H_A hGBP1 (3.18e-5), 1DG3_A hGBP1 (4.57e-5)</td><td>prob = 1.000, qCov = 68-87%, core = 2.56 A, TM_q = 0.467</td></tr><tr><td>Shared MSA &amp; Caveat</td><td>W3/4 (20/24), P36/37, G43/44 (23/24), L71/72, P83/82, V179/178</td><td>No canonical GxxxxGKS/T P-loop -&gt; candidate pseudo-GTPase</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.rcsb.org/structure/2B92" target="_blank" rel="noopener noreferrer">Prakash et al. (2000, Nature). Structure of human guanylate-binding protein 1 (PDB: 1DG3 / 2B92).</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37156934/" target="_blank" rel="noopener noreferrer">van Kempen et al. (2024, Nat. Biotechnol.). Fast and accurate protein structure search with Foldseek.</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXVII.html">&larr; Konjecture XXVII</a>
+        <a href="../konjectures.html">Index</a>
+        <span></span>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

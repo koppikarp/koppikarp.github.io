@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XVI · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XVI</span>
+        <span class="lvl-badge lvl-p3">Level 3+ · Computationally supported</span>
+        <span class="konj-cat">Pathogen structural biology &amp; enzymology · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Pseudomonas aeruginosa PA5220 is an unrecognized heme-oxygenase-like dimetal oxidase (HDO) with a zero-clash diiron coordination sphere</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Uncharacterized Fur-iron and quorum-sensing-regulated virulence-locus gene PA5220 (adjacent to MFS transporter PA5219) encodes an active non-heme diiron oxidase/oxygenase rather than a generic helical protein.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/Q9HTX0/entry" target="_blank" rel="noopener noreferrer">UniProt Q9HTX0</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/Q9HTX0" target="_blank" rel="noopener noreferrer">AlphaFold DB</a><a class="resource-pill" href="https://www.rcsb.org/structure/6P5Q" target="_blank" rel="noopener noreferrer">RCSB 6P5Q (UndA)</a><a class="resource-pill" href="https://www.rcsb.org/structure/1RCW" target="_blank" rel="noopener noreferrer">RCSB 1RCW (CADD)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XVI.png" alt="Foldseek matches for PA5220 to HDO diiron enzymes and AFDB pLDDT marking zero-clash Fe1/Fe2 donor residues." decoding="async"><figcaption>Foldseek -log10(E-value) matches of P. aeruginosa PA5220 (Q9HTX0, 273 aa, Pfam-dark) to HDO diiron enzymes (BesC, 3OQL, UndA 6P5Q, CADD 1RCW), alongside AFDB pLDDT marking the six side-chain donor residues that cage crystallographic FE_B:302/303 in UndA (6P5Q, core RMSD = 2.04 A, 0 clashes) and FE_C:405/406 in CADD (1RCW, 0 clashes).</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>PA5220 (UniProt Q9HTX0, PA14_69000, 273 aa, zero Pfam domains, zero PDB structures, AFDB mean pLDDT = 94.9) matches the heme-oxygenase-like dimetal oxidase (HDO) superfamily across both PDB100 and Swiss-Prot (Foldseek prob = 1.000, qCov = 0.91-0.99 despite 10.9-14.7% sequence identity): BesC (F8JJ25, E = 1.24e-4; apo PDB 7TWA, E = 8.62e-3), TenA-like 3OQL (E = 3.73e-4), Fe(II)-soaked UndA (6P5Q, E = 1.16e-3), and Chlamydia CADD (Q9PJC9, E = 1.31e-3; O84616, E = 2.99e-3; PDB 1RCW, E = 8.26e-3).</p><p>Deep atomic validation (promoted to Level 3+): iteratively refined Kabsch superposition directly onto two independent Fe-bound HDO crystal structures yields zero non-ligand steric clashes (&lt; 2.0 A) in both active sites. Against Fe-soaked UndA (6P5Q_B, Fe-Fe = 4.64 A, core &lt;= 4 A = 2.04 A, TM_q = 0.627, TM_t = 0.702), PA5220&#x27;s exact side-chain donor atoms cage both irons: FE_B:302 is coordinated by H227:ND1 (1.42 A), E224:OE2 (2.97 A), E180:OE2 (3.18 A), and D116:OD2 (4.60 A); FE_B:303 is coordinated by D116:OD1 (2.07 A), H219:NE2 (2.86 A), H125:ND1 (3.66 A), and E224:OE1 (4.67 A). Against CADD (1RCW_C, Fe-Fe = 3.08 A, core = 2.85 A, 0 clashes), the same six donors cage FE_C:405 (D116:OD1 1.75 A, H219:NE2 3.41 A, H125:ND1 4.04 A, E224:OE1 4.14 A) and FE_C:406 (H227:ND1 1.31 A, E180:OE2 3.47 A, D116:OD2 3.93 A, E224:OE2 4.24 A). Explicit negative control: P. aeruginosa heme oxygenase HemO (1SK7 / Q9HZA5) is completely absent from PA5220&#x27;s top-20 Foldseek PDB100 hits.</p><p>Biologically, published transcriptomics places PA5220 under Fur iron regulation, quorum-sensing control, and cystic-fibrosis clinical-isolate adaptation (STRING: lasB = 0.771, cbpD = 0.760, phzC2 = 0.752), immediately adjacent to confirmed MFS transporter PA5219 (Q9HTX1, 397 aa, PF07690:MFS_1 / IPR011701, STRING = 0.703) — a canonical HDO oxidase/transporter operon. PA5220 also matches the complete linear diiron motif ED-x8-H-x-D-x(45,60)-E-x(35,45)-H-x(3,5)-[ED]-x2-H (note: 0p-Atlas returned n=0 MSA/0 Pseudomonas neighbors in its top-60 slice, so pan-Pseudomonas ortholog conservation and substrate identity await targeted genomic/wet-lab assays). Transparency note: CATH-TED carries an automated superfamily tag (1.20.910.10, 11-272), but UniProt, Pfam, InterPro, literature, GitHub, and X contain zero HDO, diiron, or catalytic-site assignment for PA5220.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Atomic Fe Geometry (6P5Q)</td><td>core = 2.04 A, TM_q = 0.627, TM_t = 0.702, 0 steric clashes</td><td>FE302: H227 1.42, E224 2.97, E180 3.18 A | FE303: D116 2.07, H219 2.86, H125 3.66 A</td></tr><tr><td>Atomic Fe Geometry (1RCW)</td><td>core = 2.85 A, Fe-Fe = 3.08 A, 0 steric clashes</td><td>FE405: D116 1.75, H219 3.41 A | FE406: H227 1.31, E180 3.47 A</td></tr><tr><td>Negative Control &amp; Operon</td><td>HemO (1SK7) absent from top-20 PDB100 hits</td><td>Adjacent PA5219 = PF07690 MFS_1 (397 aa, STRING 0.703); Fur/QS regulon</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.rcsb.org/structure/1RCW" target="_blank" rel="noopener noreferrer">Schwarzenbacher et al. (2004, J. Biol. Chem.). Crystal structure of Chlamydia trachomatis CADD (PDB: 1RCW).</a></li><li><a href="https://www.rcsb.org/structure/6P5Q" target="_blank" rel="noopener noreferrer">Zhang et al. (2019, Biochemistry). Structure of Fe(II)-soaked UndA bound to lauric acid (PDB: 6P5Q).</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37156934/" target="_blank" rel="noopener noreferrer">van Kempen et al. (2024, Nat. Biotechnol.). Fast and accurate protein structure search with Foldseek.</a></li><li><a href="https://doi.org/10.64898/2026.12.03.771265" target="_blank" rel="noopener noreferrer">Boger &amp; Doudna (2026, bioRxiv). A zero-parameter biophysical model outperforms learned protein structural alignments (0p-Atlas).</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XV.html">&larr; Konjecture XV</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XVII.html">Konjecture XVII &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

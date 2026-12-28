@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXII · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXII</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Pathogen structural biology &amp; defense · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Staphylococcus aureus I6QWL1 is a standalone UPF0332 / ANT(4&#x27;) C-terminal HEPN-like 4-helix bundle lacking canonical RxxxxH</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Uncharacterized S. aureus protein I6QWL1 encodes a divergent HEPN/UPF0332-superfamily effector or regulatory/adaptor subunit structurally equivalent to the C-terminal helical domain of kanamycin nucleotidyltransferases.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/I6QWL1/entry" target="_blank" rel="noopener noreferrer">UniProt I6QWL1</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/I6QWL1" target="_blank" rel="noopener noreferrer">AlphaFold DB</a><a class="resource-pill" href="https://www.rcsb.org/structure/3C18" target="_blank" rel="noopener noreferrer">RCSB 3C18 (NTase-like)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXII.png" alt="Foldseek matches of S. aureus I6QWL1 to 3C18, ANT(4&#x27;), and UPF0332 proteins and AFDB pLDDT marking conserved MSA columns." decoding="async"><figcaption>Foldseek -log10(E-value) matches of active, Pfam-dark S. aureus I6QWL1 (158 aa, mean pLDDT = 93.16) to 3C18_C, ANT(4&#x27;) kanamycin nucleotidyltransferases, and UPF0332 proteins (all prob = 1.000), plus AFDB pLDDT marking conserved MSA sites.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>I6QWL1 (UniProtKB active TrEMBL, Staphylococcus aureus strain C2944, 158 aa, AFDB mean pLDDT = 93.16, zero Pfam domains, zero InterPro entries) matches the C-terminal HEPN/UPF0332-like helical domain of aminoglycoside nucleotidyltransferases across all top 5 PDB100 hits and all top 5 Swiss-Prot hits — every single one at Foldseek prob = 1.000: PDB 3C18_C (E = 0.0129, qCov = 0.89, seqId = 13.1%), 6UN8_A (E = 0.0758), 1KAN_B (E = 0.0796), 1KNY_B (E = 0.144), and 6NLT_A (E = 0.193); Swiss-Prot Q04385 (E = 0.0325), putative toxin Q58022/MJ0607 (E = 0.0679), and UPF0332 member Q9X095/TM_1000 (E = 0.0868, core &lt;= 4 A = 2.13 A, TM_q = 0.549). In 0p-Atlas, I6QWL1 also aligns tightly to A0A136L228 (146 pairs, rmsd5 = 1.14 A, TM_a = 0.859).</p><p>Crucial mechanistic distinction: I6QWL1 corresponds strictly to the C-terminal 4-helix-bundle domain (residues 87-218 of 3C18_C; 93-239 of 6UN8_A) and lacks both the N-terminal catalytic nucleotidyltransferase palm domain (and DxD/GxD motifs) and the canonical HEPN RNase motif (RxxxxH). Four positions reach &gt;= 70% conservation across the 24-sequence 0p-Atlas MSA: P30 (18/24 = 75%), D60 (17/24 = 71%), K91 (19/23 = 83%), and P104 (17/21 = 81%).</p><p>This architecture points to either a standalone non-canonical HEPN/UPF0332 effector (potentially acting via a dimerized K91/D60 pocket) or a catalytically inactive regulatory/adaptor subunit paired with a separate NTase/defense partner in S. aureus. Transparency note: CATH-TED assigns the broad 1.20.120 helical-bundle tag (32-156), and no literature, GitHub, X, or Claude Conjectures entry links I6QWL1 to UPF0332, 3C18, or ANT(4&#x27;).</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Foldseek (PDB100)</td><td>3C18_C (E = 0.0129), 6UN8_A (0.0758), 1KAN_B (0.0796), 1KNY_B (0.144)</td><td>All prob = 1.000, qCov = 83-89%, seqId = 5.4-13.1%</td></tr><tr><td>Foldseek (SProt) &amp; 0p-Atlas</td><td>Q04385 (0.0325), Q58022 (0.0679), Q9X095 (0.0868, core 2.13 A, TM_q 0.549)</td><td>0p-Atlas vs A0A136L228: rmsd5 = 1.14 A, TM_a = 0.859</td></tr><tr><td>Architecture &amp; MSA</td><td>Standalone C-term domain; lacks N-term palm &amp; RxxxxH</td><td>Conserved: K91 (19/23), P104 (17/21), P30 (18/24), D60 (17/24)</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.rcsb.org/structure/3C18" target="_blank" rel="noopener noreferrer">RCSB PDB 3C18. Crystal structure of nucleotidyltransferase-like protein from Exiguobacterium sibiricum.</a></li><li><a href="https://www.rcsb.org/structure/1KAN" target="_blank" rel="noopener noreferrer">Sakagami et al. (1999) / RCSB PDB 1KAN. Structure of kanamycin nucleotidyltransferase ANT(4&#x27;).</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37156934/" target="_blank" rel="noopener noreferrer">van Kempen et al. (2024, Nat. Biotechnol.). Fast and accurate protein structure search with Foldseek.</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXI.html">&larr; Konjecture XXI</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XXIII.html">Konjecture XXIII &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XX · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XX</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Dark enzymology &amp; RNA modification · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Tumebacillus permanentifrigoris A0A316DAF0 anchors an unannotated clade of divergent Class I SAM-dependent RNA methyltransferases (RlmI-like)</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> A0A316DAF0 (and related Pfam-dark members of 0p-Atlas family #39195) catalyzes SAM-dependent methylation of RNA or a small/macromolecular substrate via a non-canonical GxGxG-less Rossmann fold.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/A0A316DAF0/entry" target="_blank" rel="noopener noreferrer">UniProt A0A316DAF0</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/A0A316DAF0" target="_blank" rel="noopener noreferrer">AlphaFold DB</a><a class="resource-pill" href="https://www.rcsb.org/structure/1WXW" target="_blank" rel="noopener noreferrer">RCSB 1WXW (Tt1595)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XX.png" alt="Foldseek matches of A0A316DAF0 to RlmI RNA methyltransferases and AFDB pLDDT profile marking aligned conserved residues." decoding="async"><figcaption>Foldseek -log10(E-value) matches of active, Pfam-dark T. permanentifrigoris A0A316DAF0 (264 aa) to RlmI rRNA methyltransferases and SAM-MTase structures (prob = 1.000, seqId = 9.8-12.3%), plus AFDB pLDDT marking Motif IV-region matches against B1JQP6.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>A0A316DAF0 (UniProtKB active TrEMBL, Tumebacillus permanentifrigoris, 264 aa, zero Pfam domains, zero InterPro entries) is the active, dark anchor of 0p-Atlas family #39195 (originally flagged via E. coli A0A1I9X516 aligning to Blastopirellula marina Methyltransf_35 PF20553 / A0A2S8FUM1 at TM_a = 0.890, rmsd5 = 1.78 A, seqId = 30.0%).</p><p>Independent Foldseek queries match A0A316DAF0 across the entire Rossmann Class I SAM-dependent methyltransferase fold with E = 5.39e-8 to 4.89e-7 and prob = 1.000 at twilight-zone identity (9.8-12.3%): Swiss-Prot RlmI rRNA large-subunit methyltransferases B5FEQ2 (E = 5.39e-8), B1JQP6 (E = 6.08e-8, 84% cov), Q482P5 (E = 9.84e-8), and Q59047 (E = 1.25e-7), plus experimental PDB structures 6YXX_E4 (E = 9.64e-8), 1WXW_A Tt1595 (E = 4.61e-7), and 2CWW_A (E = 4.89e-7). Kabsch superposition against B1JQP6 aligns 178 pairs (104 core &lt;= 4.0 A) at core RMSD = 2.70 A (TM_q = 0.467) and maps conserved acidic/aromatic positions including D15-D210, D65-D257, F82-F275, D88-D279, F105-F294, D106-D295, D111-D300, P115-P302, D209-D363, and F228-F391.</p><p>Strikingly, A0A316DAF0 completely lacks a canonical GxGxG Motif I (substituted by M33-G34-L35-P36-G37-P38), explaining how sequence-HMM scanners miss it while 3D structure recovers RlmI-like architecture unambiguously. Transparency note: CATH-TED carries an automated Rossmann SAM-MTase superfamily tag (3.40.50.150, 7-259), and Kabsch against 1WXW_A shows a rigid-body register offset (14 core pairs &lt;= 4.0 A) despite E = 4.61e-7; substrate identity (rRNA vs small molecule) requires biochemical testing. Zero hits appear in PubMed, bioRxiv, GitHub, X, or Claude Conjectures.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Foldseek (SProt / PDB100)</td><td>B5FEQ2/B1JQP6 RlmI (5.39e-8 / 6.08e-8); 6YXX_E4 (9.64e-8); 1WXW_A (4.61e-7)</td><td>All prob = 1.000, qCov = 83-85%, seqId = 9.8-12.3%</td></tr><tr><td>Kabsch vs B1JQP6 (RlmI)</td><td>178 pairs (104 core &lt;= 4 A), core RMSD = 2.70 A, TM_q = 0.467</td><td>F105-D106 &lt;-&gt; F294-D295, D111 &lt;-&gt; D300, D15/D65/D88/D209 aligned</td></tr><tr><td>0p-Atlas Family #39195</td><td>Connects to PF20553 (Methyltransf_35, A0A2S8FUM1)</td><td>TM_a = 0.890, rmsd5 = 1.78 A (via A0A1I9X516); lacks GxGxG motif</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.rcsb.org/structure/1WXW" target="_blank" rel="noopener noreferrer">RCSB PDB 1WXW. Crystal structure of Tt1595, a putative SAM-dependent methyltransferase from T. thermophilus.</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37156934/" target="_blank" rel="noopener noreferrer">van Kempen et al. (2024, Nat. Biotechnol.). Fast and accurate protein structure search with Foldseek.</a></li><li><a href="https://doi.org/10.64898/2026.12.03.771265" target="_blank" rel="noopener noreferrer">Boger &amp; Doudna (2026, bioRxiv). 0p-Atlas zero-parameter structural alignments.</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XIX.html">&larr; Konjecture XIX</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XXI.html">Konjecture XXI &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

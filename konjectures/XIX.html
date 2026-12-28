@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XIX · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XIX</span>
+        <span class="lvl-badge lvl-p3">Level 3+ · Computationally supported</span>
+        <span class="konj-cat">Archaeal immunity &amp; phage defense · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Methanoplanus limicola H1Z0U4 (Metlim_2164) is the unannotated archaeal BrxA subunit of a fully confirmed Type I BREX phage-defense operon</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Pfam- and InterPro-dark archaeal protein H1Z0U4 serves as the BrxA DNA-binding/core subunit completing the contiguous Metlim_2157-2164 Type I BREX antiviral island alongside confirmed BrxL, PglZ, BrxX, BrxC, and BrxB.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/H1Z0U4/entry" target="_blank" rel="noopener noreferrer">UniProt H1Z0U4</a><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/H1Z0U2/entry" target="_blank" rel="noopener noreferrer">UniProt H1Z0U2 (BrxC)</a><a class="resource-pill" href="https://www.rcsb.org/structure/7ZGE" target="_blank" rel="noopener noreferrer">RCSB 7ZGE (BrxA)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XIX.png" alt="Foldseek matches of H1Z0U4 to BREX BrxA structures and AFDB pLDDT marking conserved polar/core residues." decoding="async"><figcaption>Foldseek -log10(E-value) matches of active, Pfam-dark M. limicola H1Z0U4 (Metlim_2164, 273 aa) to crystal structure 7ZGE_B and Swiss-Prot BrxA proteins, alongside AFDB pLDDT marking identical aligned polar residues (&lt;2.0 A to 7ZGE_B).</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>H1Z0U4 (UniProtKB active TrEMBL, Methanoplanus limicola DSM 2279, locus Metlim_2164 / EHQ36237.1, 273 aa, zero Pfam domains, zero InterPro entries) matches the BREX phage-defense subunit BrxA across every top Foldseek PDB100 and Swiss-Prot hit: PDB 7ZGE_B (E = 2.53e-4, prob = 1.000, qCov = 0.74, seqId = 15.5%, core &lt;= 4 A = 2.25 A, TM_t = 0.648), 7ZGE_C (E = 7.70e-4, prob = 1.000), and Swiss-Prot BrxA orthologs P0DUF6 (E = 1.92e-3, core = 2.10 A, TM_t = 0.643), P0DUF0 (E = 4.17e-3), and Q2W5N3 (E = 6.15e-3). Eight identical polar/core residues lock within 2.0 A to 7ZGE_B (E48, E71, N73 [85% MSA], K77 [0.69 A], S79, E155 [0.99 A; 0.35 A to P0DUF6], Y186, K193).</p><p>Decisive operon confirmation (promoted to Level 3+): direct EMBL/UniProt mapping plus Foldseek validation across the entire contiguous 8-gene locus (Metlim_2157-2164) confirms EVERY remaining core component of a textbook Type I BREX phage-defense system — leaving H1Z0U4 (Metlim_2164) as the sole Pfam- and InterPro-dark core subunit: Metlim_2157 (H1Z0T7, 683 aa, BrxL: PF13337/PF20442/PF05362), Metlim_2158 (H1Z0T8, 785 aa, PglZ: PF08665), Metlim_2159 (H1Z0T9, 570 aa, DUF2254: PF10011), Metlim_2160 (H1Z0U0, 343 aa, DUF1016/YhcG: Foldseek P45423 E = 2.30e-26, 2VLD_B E = 3.20e-4), Metlim_2161 (H1Z0U1, 1112 aa, BrxX/PglX: PF07669, Foldseek P0DUF9 BrxX E = 2.76e-45, 8CXU_C E = 1.88e-15), Metlim_2162 (H1Z0U2, 1155 aa, BrxC: IPR047679, Foldseek P0DUF8 BrxC E = 8.30e-38), and Metlim_2163 (H1Z0U3, 182 aa, BrxB: PF08747).</p><p>Breadth &amp; transparency notes: 0p-Atlas also surfaces two additional active Pfam/InterPro-dark bacterial proteins in H1Z0U4&#x27;s neighborhood (A0A841I4M3 Deinobacterium chartae, A0A0N8GSQ1 Levilinea saccharolytica), while showing why automated labels missed H1Z0U4 (an unrelated neighbor A0A133QMB2 carried PF01507:PAPS_reduct). Only N73 reaches 85% conservation across the 24-seq MSA (other polar contacts vary across 11-35%), typical of divergent archaeal BrxA subtypes. CATH-TED tags only C-terminal HTH subdomains (1.10.10) and leaves 30-127 unassigned (&#x27;-&#x27;). Zero hits appear for H1Z0U4 or Metlim_2164 as BrxA in PubMed, bioRxiv, GitHub, X, or Claude Conjectures.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>H1Z0U4 (Metlim_2164)</td><td>7ZGE_B BrxA (2.53e-4, core 2.25 A); P0DUF6 (1.92e-3, core 2.10 A)</td><td>Sole Pfam/InterPro-dark core subunit; N73 85% MSA</td></tr><tr><td>Confirmed BREX Core</td><td>BrxL (H1Z0T7), PglZ (H1Z0T8), BrxB (H1Z0U3, PF08747)</td><td>BrxX (H1Z0U1, E = 2.76e-45), BrxC (H1Z0U2, E = 8.30e-38)</td></tr><tr><td>Accessory Neighbors</td><td>DUF2254 (H1Z0T9, PF10011) &amp; DUF1016/YhcG (H1Z0U0, E = 2.30e-26)</td><td>*Top bars in Panel A capped at -log10(E) = 12 for display</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://pubmed.ncbi.nlm.nih.gov/25452498/" target="_blank" rel="noopener noreferrer">Goldfarb et al. (2015, EMBO J.). BREX is a novel phage resistance system widespread in microbial genomes.</a></li><li><a href="https://www.rcsb.org/structure/7ZGE" target="_blank" rel="noopener noreferrer">RCSB PDB 7ZGE. Crystal structure of BREX phage defence protein BrxA.</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37156934/" target="_blank" rel="noopener noreferrer">van Kempen et al. (2024, Nat. Biotechnol.). Fast and accurate protein structure search with Foldseek.</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XVIII.html">&larr; Konjecture XVIII</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XX.html">Konjecture XX &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

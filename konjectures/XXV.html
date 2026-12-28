@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXV · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXV</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Bacterial DNA repair &amp; restriction-modification · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Acinetobacter qingfengensis BJI46_14385 (A0A1E7R1S0) is a divergent EcoAI/XPB-like RecA motor core carrying unique Walker-A E39/I43 substitutions</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Uncharacterized protein A0A1E7R1S0 encodes a RecA/SF2 helicase motor core partnering with adjacent DNA glycosylase OEY93256.1, whose lineage-specific G39E/T43I substitutions alter or abolish canonical ATP hydrolysis.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/A0A1E7R1S0/entry" target="_blank" rel="noopener noreferrer">UniProt A0A1E7R1S0</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/A0A1E7R1S0" target="_blank" rel="noopener noreferrer">AlphaFold DB</a><a class="resource-pill" href="https://www.rcsb.org/structure/2FZ4" target="_blank" rel="noopener noreferrer">RCSB 2FZ4 (XPB)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXV.png" alt="Foldseek matches of A0A1E7R1S0 to EcoAI, XPB, and MDA5 helicases and AFDB pLDDT marking E39/K42/I43/D129." decoding="async"><figcaption>Foldseek -log10(E-value) matches of active, Pfam-dark A. qingfengensis A0A1E7R1S0 (163 aa) to SF2/Type I RM helicase cores (2FZ4_A XPB, 3B6E_A MDA5, Q07736 EcoAI core = 1.42 A, TM_q = 0.677), plus AFDB pLDDT marking E39/K42/I43 (aligned directly onto GKT in 2FZ4/4CBH/3B6E) and invariant D129.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>A0A1E7R1S0 (UniProtKB active TrEMBL, Acinetobacter qingfengensis, locus BJI46_14385 / OEY93257.1, 163 aa, pLDDT = 85.32, zero Pfam domains, zero InterPro entries) matches the RecA-like ATPase/helicase motor core of Type I restriction-modification enzymes and SF2 helicases at prob = 1.000 across every top hit: PDB 2FZ4_A Archaeoglobus fulgidus XPB (E = 5.57e-5, core = 2.20 A, TM_q = 0.592), 3B6E_A human MDA5 (E = 5.57e-5, core = 2.39 A), and 4CBH_D pestivirus NS3 (E = 6.74e-5, core = 2.31 A); Swiss-Prot EcoAI Q07736 (E = 6.31e-5, core = 1.42 A, TM_q = 0.677), EcoKI P08956 (E = 6.31e-5), and EcoEI Q47281 (E = 1.19e-4).</p><p>Follow-up structural mapping across all three experimental crystal structures confirms exact register alignment of A0A1E7R1S0&#x27;s E39-I40-D41-K42-I43 / D129 directly onto canonical Walker-A/B motifs: G118-S119-G120-K121-T122 / D199 in XPB (2FZ4_A), G229-A230-G231-K232-T233 / D321 in NS3 (4CBH_D), and G332-S333-G334-K335-T336 / D443 in MDA5 (3B6E_A). Both K42 and D129 are 24/24 (100%) invariant across the 0p-Atlas MSA alongside R68-R228 (0.56 A), Y104-Y266 (0.76 A), and Q105-Q267 (1.03 A).</p><p>Why this remains at Level 2+ after falsification testing: inspecting all 24 aligned MSA sequences shows 16/24 carry canonical G:K:T (plus 3/24 -:K:T, 2/24 M:K:T, 1/24 V:K:T, 1/24 T:K:T), whereas ONLY A0A1E7R1S0 (1/24) carries the E39/I43 substitution (WA = EIDKI, WB = LDRI). Thus, while the EcoAI/XPB RecA fold assignment is definitively confirmed, the E39/I43 pseudo-helicase variant is currently single-species/lineage-specific rather than a conserved multi-species clade (and 2FZ4/4CBH/3B6E are apo structures lacking bound ATP/Mg2+). NCBI/STRING place BJI46_14385 between DNA glycosylase OEY93256.1 (STRING = 0.773) and serine protease OEY93258.1 (0.773). Transparency note: automated CATH-TED 3.40.50.300; zero hits in literature, GitHub, X, or Claude Conjectures.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Foldseek &amp; Register</td><td>2FZ4_A XPB (2.20 A), 4CBH_D NS3 (2.31 A), 3B6E_A MDA5 (2.39 A)</td><td>E39-I40-D41-K42-I43 / D129 map exactly onto GxGKT / D in all 3 PDBs</td></tr><tr><td>24-Seq MSA Falsification</td><td>16/24 canonical G:K:T; 1/24 E:K:I (A0A1E7R1S0 only)</td><td>K42 (24/24) &amp; D129 (24/24) invariant; E39/I43 is lineage-specific caveat</td></tr><tr><td>Genomic Context</td><td>Adjacent to DNA glycosylase OEY93256.1 (STRING = 0.773)</td><td>Apo PDBs lack bound ATP/Mg2+; held at Level 2+</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.rcsb.org/structure/2FZ4" target="_blank" rel="noopener noreferrer">Fan et al. (2006, EMBO J.). Crystal structure of Archaeoglobus fulgidus XPB N-terminal domain (PDB: 2FZ4).</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37156934/" target="_blank" rel="noopener noreferrer">van Kempen et al. (2024, Nat. Biotechnol.). Fast and accurate protein structure search with Foldseek.</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXIV.html">&larr; Konjecture XXIV</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XXVI.html">Konjecture XXVI &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

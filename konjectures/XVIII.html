@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XVIII · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XVIII</span>
+        <span class="lvl-badge lvl-1">Level 1 · Hypothesis</span>
+        <span class="konj-cat">Cross-kingdom structural evolution · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">0p-Atlas family #26 links eukaryotic ERG28 and TP53I11 to bacterial DoxX, DUF4345, and DUF4267 around two invariant packing glycines</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Eukaryotic ER sterol-biosynthesis scaffold ERG28 (PF03694) and stress-inducible TP53I11 (PF14936) share deep membrane-bundle ancestry (or a remarkably specific conserved packing geometry) with bacterial DoxX/DUF4345/DUF4267 membrane proteins.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://atlas.0psearch.com" target="_blank" rel="noopener noreferrer">0p-Atlas fam #26</a><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/Q9UKR5/entry" target="_blank" rel="noopener noreferrer">UniProt Q9UKR5 (ERG28)</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/A0A258IPR9" target="_blank" rel="noopener noreferrer">AlphaFold A0A258IPR9</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XVIII.png" alt="0p-Atlas fam=26 structural homology connecting A0A258IPR9 to human ERG28 alongside AFDB pLDDT and conserved G12/G48 columns." decoding="async"><figcaption>Cross-kingdom structural family #26 (244 members, Eukaryota nested within Bacteria) in 0p-Atlas. Representative A0A258IPR9 (131 aa, CATH &#x27;-&#x27;) aligns to human ERG28 (Q9UKR5, core RMSD = 1.94 A, TM_q = 0.550) while conserving G12 (22/24 MSA seqs) and G48 (22/24).</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>In 0p-Atlas, structural family #26 (244 members spanning Bacteria, Archaea, and Eukaryota; flagged Eukaryota nested within Bacteria) clusters five separate sequence families with zero shared Pfam/InterPro annotation: bacterial DUF4345 (PF14248), bacterial DoxX (PF07681), DUF4267, eukaryotic TP53I11 (PF14936, IPR028266), and eukaryotic ERG28 (PF03694, IPR005352). Four of five representatives checked (A0A258IPR9, human ERG28 Q9UKR5, A0A1I7XE86 TP53I11, A0A180EKX5 DUF4345, and A0A838FM66 DUF4267) carry unassigned CATH-TED labels (&#x27;-&#x27;).</p><p>Foldseek connects A0A258IPR9 (131 aa, AFDB mean pLDDT = 94.2) directly to human ERG28 (Q9UKR5, prob = 0.999, cov = 0.90, seqId = 8.0%). Explicit Kabsch superposition aligns 110 C-alpha pairs at core RMSD = 1.94 A (TM_q = 0.550, TM_t = 0.523). Across the 24-sequence 0p-Atlas structural MSA, two helix-packing glycines are nearly invariant: col 13 (G12 in A0A258IPR9, 22/24 G, 2/24 A; 1.66 A to ERG28 G21) and col 47 (G48, 22/24 G; 0.78 A to ERG28 G54).</p><p>Key caveat (why this is logged at Level 1): compact 4-TM helical bundles can arise convergently via glycine-mediated helix packing, and E-values are moderate (0.145). Establishing common ancestry versus convergent membrane packing will require profile-profile HMM comparisons (HHpred) and transmembrane topology/lipid-binding tests across all five families. Zero links between ERG28 and DoxX/DUF4345/DUF4267 appear in PubMed, bioRxiv, GitHub, or X.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>0p-Atlas Family #26</td><td>244 members across Bacteria, Archaea, Eukaryota (nested)</td><td>Unites DUF4345, DoxX, DUF4267, TP53I11, and ERG28</td></tr><tr><td>Kabsch vs Human ERG28</td><td>110 aa aligned, core RMSD = 1.94 A, TM_q = 0.550, TM_t = 0.523</td><td>Foldseek prob = 0.999, E = 0.145, seqId = 8.0%</td></tr><tr><td>Conserved MSA Columns</td><td>col 13 (G12): 22/24 G (ent 0.414); col 47 (G48): 22/24 G (ent 0.497)</td><td>Caveat: convergent 4-TM helix-packing cannot yet be excluded</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://doi.org/10.64898/2026.12.03.771265" target="_blank" rel="noopener noreferrer">Boger &amp; Doudna (2026, bioRxiv). A zero-parameter biophysical model outperforms learned protein structural alignments (0p-Atlas).</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/32047109/" target="_blank" rel="noopener noreferrer">Capell-Hattam et al. (2020, J. Biol. Chem.). Mammalian ERG28 controls cholesterol synthesis.</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37156934/" target="_blank" rel="noopener noreferrer">van Kempen et al. (2024, Nat. Biotechnol.). Fast and accurate protein structure search with Foldseek.</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XVII.html">&larr; Konjecture XVII</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XIX.html">Konjecture XIX &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>
