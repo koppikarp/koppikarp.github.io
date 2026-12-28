@@ -20,27 +20,27 @@
     <article class="detail-article">
       <div class="konj-meta">
         <span class="konj-roman">Konjecture VI</span>
-        <span class="lvl-badge lvl-2">Level 2 · Lead</span>
+        <span class="lvl-badge lvl-1">Level 1 · Hypothesis</span>
         <span class="konj-cat">Programmed frameshifting &amp; bacteria · Logged Dec 2026</span>
       </div>
 
-      <h2 class="detail-h1">Conserved +1:TGA programmed ribosomal frameshifting rescues split genes in two bacterial lineages</h2>
+      <h2 class="detail-h1">Do conserved +1:TGA frameshifts occur outside RF2? (Retracted initial lead after denominator fix)</h2>
 
       <div class="sig-callout">
-        <strong>If true:</strong> Unrelated Alphaproteobacteria (o__UBA8317) and Bacillales (f__CAVSKA01) systematically bypass internal UGA stop codons via conserved +1 ribosomal frameshifts across core cellular genes.
+        <strong>If true:</strong> Unrelated Alphaproteobacteria (o__UBA8317) and Bacillales (f__CAVSKA01) would bypass internal UGA stop codons via conserved +1 ribosomal frameshifts across core cellular genes.
       </div>
 
       <div class="resource-links"><a class="resource-pill" href="https://github.com/koppikarp/rescode" target="_blank" rel="noopener noreferrer">RESCODE Audit Suite (GitHub)</a></div>
-      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_VI.png" alt="MAG quality metrics and amino-acid identities of sampled +1:TGA split loci in UBA8317 and CAVSKA01." decoding="async"><figcaption>Assembly completeness, composition, and Swiss-Prot ortholog amino-acid identities across sampled +1:TGA split genes in GCA_038131935.1 (o__UBA8317) and GCA_963728315.1 (f__CAVSKA01).</figcaption></figure><figure class="konj-figure"><img src="../assets/img/konjectures/konjecture_VI.gif" alt="Schematic animation for Konjecture VI" decoding="async"><figcaption>Schematic of homopolymer-masked +1 ribosomal frameshifting across internal TGA codons to restore full-length coding domains.</figcaption></figure>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_VI.png" alt="MAG quality metrics and sampled TGA junction audit for GCA_038131935.1 (o__UBA8317) and GCA_963728315.1 (f__CAVSKA01)." decoding="async"><figcaption>Assembly completeness and composition of GCA_038131935.1 (o__UBA8317) and GCA_963728315.1 (f__CAVSKA01), retained as an open hypothesis after correcting a stop-codon denominator bug eliminated both statistical calls.</figcaption></figure><figure class="konj-figure"><img src="../assets/img/konjectures/konjecture_VI.gif" alt="Schematic animation for Konjecture VI" decoding="async"><figcaption>Schematic of a putative +1 ribosomal frameshift across an internal TGA codon (open hypothesis; initial genome-wide signal retracted).</figcaption></figure>
 
       <section class="detail-section">
         <h2>Current Evidence</h2>
-        <p>Across 708 representative prokaryotic genomes, two lineages with unannotated NCBI translation tables show 100% conserved +1 frameshift jumps specifically at internal TGA codons after masking homopolymer runs of 4 nt or longer to exclude sequencing indels.</p><p>The Alphaproteobacteria MAG GCA_038131935.1 (o__UBA8317; 91.3% complete) carries 9 +1:TGA events across 8 distinct gene families, including RMLB, SYA, NUOF1, and SECDF. Sampled junctions sit in short 1-2 nt non-homopolymer runs.</p><p>The Bacillota MAG GCA_963728315.1 (f__CAVSKA01; 98.7% complete) carries 7 +1:TGA events across 7 distinct gene families, notably RF2 (the classic autoregulatory release-factor-2 frameshift), YHFW, YEBA, and TRPGD.</p><p>Next steps: expand both lineages to test conservation across independent assemblies, verify raw read support at each TGA junction, and check prfB (RF2) and suppressor tRNAs.</p>
+        <p>Demoted to Level 1 (Hypothesis): during a rigorous code audit, we discovered a stop-codon denominator bug in the frameshift scorer. Because canonical stop codons (TAA, TAG, TGA) were excluded from total aligned codon counts, their frameshift rate denominator collapsed to zero, inflating sparse background or RF2 alignment slips at TGA into apparent outliers.</p><p>After restricting the frameshift channel cleanly to the 61 sense codons (while preserving true programmed frameshift signals like TANB77 +1:CGG), both GCA_038131935.1 (o__UBA8317; 91.3% complete) and GCA_963728315.1 (f__CAVSKA01; 98.7% complete) dropped to zero statistical signal.</p><p>The biological question remains open as a hypothesis because f__CAVSKA01 still encodes the canonical RF2 autoregulatory frameshift, and both MAGs carry unannotated translation tables. Direct RNA-seq/Ribo-seq or independent sister assemblies would be needed to test whether any additional +1:TGA junctions are genuine.</p>
       </section>
 
       <section class="detail-section">
         <h2>Key Data Summary</h2>
-        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Accession</th><th>GTDB Lineage</th><th>Quality (CheckM / N50)</th><th>Split Genes (+1:TGA)</th></tr></thead><tbody><tr><td>GCA_038131935.1</td><td>Alphaproteobacteria; o__UBA8317</td><td>91.3% comp., 1.2% contam. / 85.3 kb</td><td>8/8 distinct genes (RMLB, NUOF1, SYA, SECDF, ...)</td></tr><tr><td>GCA_963728315.1</td><td>Bacilli; f__CAVSKA01</td><td>98.7% comp., 4.2% contam. / 334.0 kb</td><td>7/7 distinct genes (RF2, YHFW, YEBA, TRPGD, ...)</td></tr></tbody></table></div>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Accession</th><th>GTDB Lineage</th><th>Quality (CheckM / N50)</th><th>Updated Audit Status</th></tr></thead><tbody><tr><td>GCA_038131935.1</td><td>Alphaproteobacteria; o__UBA8317</td><td>91.3% comp., 1.2% contam. / 85.3 kb</td><td>Retracted (0 signal after denominator fix)</td></tr><tr><td>GCA_963728315.1</td><td>Bacilli; f__CAVSKA01</td><td>98.7% comp., 4.2% contam. / 334.0 kb</td><td>Retracted (0 signal after denominator fix)</td></tr></tbody></table></div>
       </section>
 
       <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://pubmed.ncbi.nlm.nih.gov/3890165/" target="_blank" rel="noopener noreferrer">Craigen et al. (1985, PNAS). Bacterial peptide chain release factors: conserved primary structure and possible frameshift regulation of release factor 2.</a></li><li><a href="https://doi.org/10.7554/eLife.71402" target="_blank" rel="noopener noreferrer">Shulgina &amp; Eddy (2021, eLife). A computational screen for alternative genetic codes in over 250,000 genomes (Codetta).</a></li></ol></section>
