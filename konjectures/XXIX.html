@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXIX · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXIX</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Cross-domain structural evolution · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Paenibacillus durus A0A089HIA1 (0p-Atlas #101) is an unannotated UPF0225 / YchJ / NTF2-like fold conserving W100 (p = 1.45e-38) and D28 (p = 9.19e-17)</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Active, Pfam- and InterPro-dark A0A089HIA1 extends the NTF2-like UPF0225/YchJ family (linked to bacterial ROS sensing and Rv3472) across a cross-kingdom 111-member structural clade with SH-aLRT = 108/108.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/A0A089HIA1/entry" target="_blank" rel="noopener noreferrer">UniProt A0A089HIA1</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/A0A089HIA1" target="_blank" rel="noopener noreferrer">AlphaFold DB</a><a class="resource-pill" href="https://www.rcsb.org/structure/2CHC" target="_blank" rel="noopener noreferrer">RCSB 2CHC (Rv3472)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXIX.png" alt="Foldseek matches of A0A089HIA1 to NTF2-like PDBs and UPF0225/YchJ Swiss-Prot orthologs alongside AFDB pLDDT marking W100 and D28." decoding="async"><figcaption>Foldseek -log10(E-value) matches of active, Pfam-dark P. durus A0A089HIA1 (106 aa, pLDDT = 90.21, 0p-Atlas #101, SH-aLRT = 108/108) to NTF2-like structures (6W3F_B, 2I9W_A, 3FSD_A, Rv3472 2CHC_A) and UPF0225/YchJ proteins (all prob = 1.000), plus AFDB pLDDT marking statistically enriched sites D28 and W100.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>A0A089HIA1 (UniProtKB active TrEMBL, Paenibacillus durus, 106 aa, AFDB mean pLDDT = 90.21, zero Pfam domains, zero InterPro entries) represents 0p-Atlas cross-domain transfer family #101 (111 members: 100 Bacteria, 4 Archaea, 2 Eukaryota nested within Bacteria; 108/108 = 100% internal branches supported at SH-aLRT).</p><p>Independent Foldseek queries match the NTF2-like / UPF0225 (YchJ) fold across every top 4 hit in both PDB100 and Swiss-Prot — all at prob = 1.000 despite 9.3-14.1% sequence identity: PDB 6W3F_B (E = 7.23e-4), 2I9W_A (E = 1.53e-3), 3FSD_A (E = 3.24e-3), and Mycobacterium tuberculosis Rv3472 2CHC_A (E = 4.58e-3); Swiss-Prot UPF0225 orthologs A4WB99 (E = 1.50e-3, 75 core pairs &lt;= 4 A, core RMSD = 1.99 A, TM_q = 0.627), Q8D8Q7 (E = 2.24e-3, 96% cov), Q4QNR2 (E = 2.24e-3), and YchJ Q8FHX8 (E = 2.24e-3). Notice the family also unites SEC-C, DUF4440, Rv3235, and DUF4864 proteins.</p><p>Formal statistical tests on the 24-sequence 0p-Atlas MSA confirm non-random conservation of two key structurally aligned residues against Swiss-Prot background amino-acid frequencies: W100 (21/24 = 88%, aligning to A4WB99 W122 at 2.23 A) reaches exact binomial p = 1.45e-38, and D28 (17/24 = 71%, aligning to A4WB99 D45 at 1.19 A) reaches exact binomial p = 9.19e-17, alongside aligned hydrophobic/polar anchors V71-V94 (0.42 A), F92-F115 (1.05 A), T22-T39 (1.07 A), and K27-K44 (1.85 A). Honest caveat: one-sided Mann-Whitney U entropy enrichment across the 3 &lt;=2.0 A polar/active columns alone is modest (median 2.77 vs 3.07 bits, p = 0.113), and CATH-TED carries an automated NTF2-like superfamily tag (3.10.450.100, 12-106). Zero hits appear for A0A089HIA1 in PubMed, bioRxiv, GitHub, X, or Claude Conjectures.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Foldseek (PDB100 / SProt)</td><td>6W3F_B (7.23e-4), 2CHC_A Rv3472 (4.58e-3); A4WB99/YchJ (1.50e-3/2.24e-3)</td><td>All prob = 1.000, qCov = 88-96%, core vs A4WB99 = 1.99 A (TM_q = 0.627)</td></tr><tr><td>Binomial Conservation Test</td><td>W100 (21/24, 88%): p = 1.45e-38 | D28 (17/24, 71%): p = 9.19e-17</td><td>vs. UniProt background AA freq; W100-W122 (2.23 A), D28-D45 (1.19 A)</td></tr><tr><td>Tree &amp; Entropy Test</td><td>0p-Atlas #101: 111 members (3 domains), SH-aLRT = 108/108 (100%)</td><td>MW U entropy (n=3/97): med 2.77 vs 3.07 bits, p = 0.113 (caveat)</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://doi.org/10.64898/2026.12.03.771265" target="_blank" rel="noopener noreferrer">Boger &amp; Doudna (2026, bioRxiv). 0p-Atlas zero-parameter structural alignments.</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37156934/" target="_blank" rel="noopener noreferrer">van Kempen et al. (2024, Nat. Biotechnol.). Fast and accurate protein structure search with Foldseek.</a></li><li><a href="https://www.rcsb.org/structure/2CHC" target="_blank" rel="noopener noreferrer">RCSB PDB 2CHC. Structure of Mycobacterium tuberculosis Rv3472 (NTF2-like).</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXVIII.html">&larr; Konjecture XXVIII</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XXX.html">Konjecture XXX &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

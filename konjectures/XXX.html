@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXX · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXX</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Cross-domain structural evolution · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Aciduliprofundum boonei B5IA69 (Aboo_0483, 0p-Atlas #85) anchors a 63-fusion PH/GRAM/Ycf4-like hub conserving I41 (p = 1.93e-19)</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Unannotated marine archaeal protein B5IA69 functions as a conserved PH/Ycf4-like scaffolding domain (adjacent to diphthamide-biosynthesis gene Aboo_0484) inside an ancient 120-member multi-kingdom fusion hub.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/B5IA69/entry" target="_blank" rel="noopener noreferrer">UniProt B5IA69</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/B5IA69" target="_blank" rel="noopener noreferrer">AlphaFold DB</a><a class="resource-pill" href="https://www.rcsb.org/structure/7XTI" target="_blank" rel="noopener noreferrer">RCSB 7XTI (Pol II elong.)</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXX.png" alt="Foldseek matches of B5IA69 to Ycf4, RNA Pol II elongation factor, and FAK FERM alongside AFDB pLDDT marking conserved I41." decoding="async"><figcaption>Foldseek -log10(E-value) matches of active, Pfam-dark A. boonei B5IA69 (97 aa, 0p-Atlas #85, 63 fusions / 47 partner families, SH-aLRT = 117/117) to Ycf4 (Q9TM19, P09362), RNA Pol II elongation factor (7XTI_k), and FAK FERM (6CB0_A), plus AFDB pLDDT marking aligned sites.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>B5IA69 (UniProtKB active TrEMBL, Aciduliprofundum boonei DSM 19572, locus Aboo_0483, 97 aa, mean pLDDT = 87.15, zero Pfam domains, zero InterPro entries) represents 0p-Atlas fusion-hub family #85 (120 members: 83 Bacteria, 8 Archaea, 24 Eukaryota; 63 fusion occurrences across 47 distinct partner families; SH-aLRT = 117/117 = 100% supported internal branches), bridging DUF304, GRAM, bacterial PH, Ydbs-like PH, FACT/SSRP1, and Radixin/FERM domains.</p><p>Independent Foldseek searches recover the PH/Ycf4/FERM fold across both Swiss-Prot (all top 4 prob = 1.000: Ycf4 Q9TM19 E = 9.82e-3, Ycf4 P09362 E = 2.03e-2, core RMSD = 1.86 A, TM_q = 0.567; Ycf4 Q1ACJ2 E = 2.67e-2) and experimental PDB100 (7XTI_k RNA Pol II elongation complex E = 0.092, prob = 0.941, 97% cov; 6CB0_A FAK FERM E = 0.179, prob = 0.981, core = 2.09 A, TM_q = 0.574). Identical residues lock tightly onto both templates: D40-D137 (0.69 A), I41-I138 (0.97 A), G43-G140 (1.31 A), L61-L158 (1.13 A), and I70-I168 (1.27 A) vs P09362; I29-I280 (0.62 A), L61-L318 (0.91 A), and I22-I274 (0.99 A) vs 6CB0_A.</p><p>Statistical test on the 24-sequence 0p-Atlas MSA: core hydrophobic anchor I41 (19/24 = 79%) exceeds UniProt background Ile frequency with exact binomial p = 1.93e-19. STRING links Aboo_0483 tightly to Aboo_0482 (0.773), Aboo_0484 (0.773, putative diphthamide biosynthesis protein), and Aboo_0485 (0.531). Honest caveats: Mann-Whitney entropy on the 3 &lt;=2.0 A polar/active sites is non-significant (p = 0.354), and CATH-TED carries an automated broad PH-domain tag (2.30.29, 3-91). Zero hits appear for B5IA69/Aboo_0483 as Ycf4/FERM/PH in literature, GitHub, X, or Claude Conjectures.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Foldseek (SProt / PDB100)</td><td>Q9TM19/P09362 Ycf4 (9.82e-3/2.03e-2, core 1.86 A); 7XTI_k Pol II (0.092)</td><td>6CB0_A FAK FERM (0.179, prob 0.981, core 2.09 A, TM_q 0.574)</td></tr><tr><td>Binomial &amp; Tree Stats</td><td>I41 (19/24, 79%): p = 1.93e-19 | SH-aLRT = 117/117 (100%)</td><td>63 fusions across 47 partner families; MW U p = 0.354 (caveat)</td></tr><tr><td>Genomic Context</td><td>Aboo_0482 (0.773), Aboo_0484 (0.773, diphthamide), Aboo_0485 (0.531)</td><td>Zero Pfam/InterPro; auto CATH-TED 2.30.29</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://doi.org/10.64898/2026.12.03.771265" target="_blank" rel="noopener noreferrer">Boger &amp; Doudna (2026, bioRxiv). 0p-Atlas zero-parameter structural alignments.</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37156934/" target="_blank" rel="noopener noreferrer">van Kempen et al. (2024, Nat. Biotechnol.). Fast and accurate protein structure search with Foldseek.</a></li><li><a href="https://www.rcsb.org/structure/6CB0" target="_blank" rel="noopener noreferrer">RCSB PDB 6CB0. Crystal structure of the FAK FERM domain.</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXIX.html">&larr; Konjecture XXIX</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XXXI.html">Konjecture XXXI &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXXI · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXXI</span>
+        <span class="lvl-badge lvl-1">Level 1 · Hypothesis</span>
+        <span class="konj-cat">Cross-domain membrane evolution · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Haloarcula argentinensis A0A830FKC6 (0p-Atlas #208, CATH &#x27;-&#x27;) links archaeal MJ1080 to the GT-C (GT39 / TMTC1 / STT3) glycosyltransferase family</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Unannotated haloarchaeal membrane protein A0A830FKC6 and Methanocaldococcus MJ1080 (Q58480) represent divergent archaeal members of the lipid-linked-sugar GT-C transmembrane glycosyltransferase fold.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/A0A830FKC6/entry" target="_blank" rel="noopener noreferrer">UniProt A0A830FKC6</a><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/Q58480/entry" target="_blank" rel="noopener noreferrer">UniProt Q58480 (MJ1080)</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/A0A830FKC6" target="_blank" rel="noopener noreferrer">AlphaFold DB</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXXI.png" alt="Foldseek Swiss-Prot matches of A0A830FKC6 to MJ1080 and OST glycosyltransferases plus AFDB pLDDT marking conserved G69, P76, and P137." decoding="async"><figcaption>Foldseek -log10(E-value) Swiss-Prot matches of active, completely dark H. argentinensis A0A830FKC6 (140 aa, CATH &#x27;-&#x27;, 0p-Atlas #208, SH-aLRT = 61/61) to MJ1080 (Q58480, core = 1.94 A, TM_q = 0.645) and dolichyl-phosphooligosaccharide OSTs, alongside AFDB pLDDT marking P76 (16/23, p = 1.01e-16).</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>A0A830FKC6 (UniProtKB active TrEMBL, Haloarcula argentinensis, 140 aa, mean pLDDT = 80.08, zero Pfam domains, zero InterPro entries, CATH-TED &#x27;-&#x27;) represents 0p-Atlas cross-domain transfer family #208 (64 members: 48 Bacteria, 2 Archaea, 14 Eukaryota nested within Bacteria; SH-aLRT = 61/61 = 100%). Its family members and attached neighbors span the GT-C transmembrane glycosyltransferase superfamily — bacterial GT39/rgta/B/C/D, lipid A-modifying glycosyltransferases, eukaryotic dolichyl-diphosphooligosaccharide transferases, TMTC1, and GPI mannosyltransferase.</p><p>Independent Foldseek Swiss-Prot searches link A0A830FKC6 directly to Methanocaldococcus jannaschii MJ1080 (Q58480, E = 0.0419, prob = 1.000, 93% cov, 16.0% id; Kabsch: 99 core pairs &lt;= 4 A, core RMSD = 1.94 A, TM_q = 0.645, TM_t = 0.665), followed by archaeal dolichyl-phosphooligosaccharide OSTs O29918 (prob = 0.632) and O30195 (prob = 0.382). Statistical test on the 24-sequence 0p-Atlas MSA: aligned proline P76 (16/23 = 70%, matching MJ1080 P78 at 2.35 A) reaches exact binomial p = 1.01e-16, with G69 (14/19) and P137 (15/21) also &gt;= 70% conserved, and identical anchors L25-L23 (1.36 A), F28-F26 (1.58 A), and Y99-Y101 (1.41 A).</p><p>Key caveat (why this is logged at Level 1): Foldseek PDB100 lacks a close experimental hit (top hit 2JOK_A prob = 0.057), and compact multi-TM bundles carry a convergent-packing risk without direct HHpred/catalytic D-x-D motif validation. Zero hits appear linking A0A830FKC6 or MJ1080 to GT39/TMTC1/OST in literature, GitHub, X, or Claude Conjectures.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Foldseek (SProt) &amp; Kabsch</td><td>Q58480 MJ1080 (E = 0.0419, prob = 1.000); O29918 OST (0.632)</td><td>core &lt;= 4 A = 1.94 A (99 pairs), TM_q = 0.645, TM_t = 0.665</td></tr><tr><td>Binomial &amp; Tree Stats</td><td>P76 (16/23, 70%): p = 1.01e-16 | SH-aLRT = 61/61 (100%)</td><td>Unites GT39, rgta, TMTC1, STT3/OST, MJ1080 (CATH &#x27;-&#x27;)</td></tr><tr><td>Caveats</td><td>PDB100 top hit weak (2JOK_A prob = 0.057)</td><td>Multi-TM convergence &amp; missing D-x-D catalytic test -&gt; Level 1</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://doi.org/10.64898/2026.12.03.771265" target="_blank" rel="noopener noreferrer">Boger &amp; Doudna (2026, bioRxiv). 0p-Atlas zero-parameter structural alignments.</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37156934/" target="_blank" rel="noopener noreferrer">van Kempen et al. (2024, Nat. Biotechnol.). Fast and accurate protein structure search with Foldseek.</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXX.html">&larr; Konjecture XXX</a>
+        <a href="../konjectures.html">Index</a>
+        <span></span>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>
