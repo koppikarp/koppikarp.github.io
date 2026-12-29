@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXXIX · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXXIX</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Proteomics · PTM Mechanism · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">LRRC42 concentrates 11 ordered dual SUMO/Ub switches across its LRR solenoid (6O60-like fold)</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> LRRC42 (Q9Y546, epmc=81) may act as a densely PTM-programmable LRR scaffold whose 11 ordered SUMO/Ub switch lysines (led by invariant K127 and K279) tune partner binding and USP7-independent nuclear signaling.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/Q9Y546" target="_blank" rel="noopener noreferrer">UniProt Q9Y546</a><a class="resource-pill" href="https://www.rcsb.org/structure/6O60" target="_blank" rel="noopener noreferrer">PDB 6O60 (FBXL2 LRR)</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/Q9Y546" target="_blank" rel="noopener noreferrer">AlphaFold AF-Q9Y546</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXXIX.png" alt="Two-panel statistical and pLDDT figure for LRRC42 Q9Y546 showing 11 ordered dual SUMO/Ub switches across the LRR solenoid." decoding="async"><figcaption>Panel A: -log10 of Foldseek E-value vs 6O60, 3D clustering p-values, and 11-vertebrate AA-matched conservation. Panel B: AFDB pLDDT highlighting the LRR solenoid (87–284) densely tiled with dual SUMO/Ub switches.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>LRRC42 (Q9Y546, 428 aa, only 2 UniProt MOD_RES entries at 406–407, no FUNCTION comment, Europe PMC=81) ranked #1 across all 1,270 Wave 2A proteins with 19 exact-same-residue dual SUMO/Ub switches — 11 of them sitting inside its high-confidence ordered LRR solenoid (pLDDT 87.2–95.7, Foldseek 6O60 E=5.31e-5 across residues 87–284).</p><p>The ordered modification array is strongly compact in 3D (|i−j|≥6 p=0.0001, 28.19 vs 38.13 Å null over 116 pairs; ordered AA-matched p=0.0002), led by K127 (6 PXDs, 11/11 vertebrates), K209 (Gold Ub 4 PXDs, pLDDT=95.4, 10/11), K279 (Gold Ub 2 PXDs + SUMO, pLDDT=95.7, 11/11), and C-terminal K379 (Gold SUMO 5 PXDs + Gold Ub 3 PXDs, canonical PsiKxDE).</p><p>Prior art check: USP7 deubiquitination and stabilization of LRRC42 in cancer is published (and NOT claimed here), and raw K127 appears in PhosphoSitePlus HTP. Zero literature, X/Twitter, GitHub, or Claude Conjectures entries describe the 11-site ordered LRR dual SUMO/Ub switch array or its 3D clustering (caveat: overall 11-vertebrate conservation p=0.102 NS, pLI=0.0).</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Dual switch load</td><td>19 total SUMO/Ub switches; 11 ordered (pLDDT 87–96)</td><td>Rank #1 of 1,270 Wave 2A proteins</td></tr><tr><td>3D clustering</td><td>28.19 vs 38.13 Å (|i−j|≥6, p=0.0001)</td><td>Ordered AA-matched p=0.0002</td></tr><tr><td>LRR fold</td><td>Foldseek 6O60 (E=5.31e-5, q87–284)</td><td>4Q62 E=6.29e-5; STRING KAT5=0.663</td></tr><tr><td>Top sites</td><td>K127 (6 PXDs, 11/11), K279 (Gold, 11/11), K379 (5/3)</td><td>Only 2 UniProt MOD_RES (406–407)</td></tr><tr><td>Caveat</td><td>Overall conserv. p=0.102 (NS); pLI=0.0</td><td>Excludes known USP7 stabilization</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.uniprot.org/uniprotkb/Q9Y546" target="_blank" rel="noopener noreferrer">UniProt Q9Y546 (LRRC42)</a></li><li><a href="https://www.ebi.ac.uk/proteins/api/proteomics/ptm/Q9Y546" target="_blank" rel="noopener noreferrer">EBI Proteins Proteomics PTM API (Q9Y546)</a></li><li><a href="https://www.rcsb.org/structure/6O60" target="_blank" rel="noopener noreferrer">RCSB PDB 6O60 (GGTase3-FBXL2-SKP1)</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXXVIII.html">&larr; Konjecture XXXVIII</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XL.html">Konjecture XL &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XLII · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XLII</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Proteomics · PTM Mechanism · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">UBFD1 packs 8 ≤10 Å Ub/Ac contacts onto its constrained UBL scaffold, anchored by the 7-PXD K137 Ac/Ub switch</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> UBFD1 (O14562, pLI=0.895) may act as a tunable ubiquitin-chain/NF-κB scaffold whose C-terminal UBL/PH-like fold undergoes competitive acetylation and ubiquitination at K137 within a tightly packed poly-lysine modification patch.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/O14562" target="_blank" rel="noopener noreferrer">UniProt O14562</a><a class="resource-pill" href="https://www.rcsb.org/structure/1V86" target="_blank" rel="noopener noreferrer">PDB 1V86 (mouse UBFD1 UBL)</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/O14562" target="_blank" rel="noopener noreferrer">AlphaFold AF-O14562</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XLII.png" alt="Two-panel statistical and pLDDT figure for UBFD1 O14562 showing the dense 8-contact Ub/Ac patch and K137 Ac/Ub switch." decoding="async"><figcaption>Panel A: -log10 of Foldseek E-value vs 1V86, 3D clustering p-value, 12-vertebrate AA-matched conservation, and gnomAD 1−pLI. Panel B: AFDB pLDDT marking the high-confidence Ub/Ac patch (89–149) and 7-PXD K137 switch.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>UBFD1 (O14562, 309 aa, 0 curated UniProt MOD_RES entries) is a LoF-constrained ubiquitin-like adaptor (gnomAD v4 pLI=0.895, LOEUF=0.554, mis_z=1.55; Foldseek 1V86 E=1.43e-10; STRING MAP2K3=0.780, ECPAS=0.731, PSMD6=0.716).</p><p>Across residues 89–149 (pLDDT 90.2–94.1), UBFD1 carries an exceptionally dense cluster of high-confidence ubiquitination sites — K89 (Silver, 2 PXDs), K96, K100 (Gold, 6 PXDs, q=4.97e-4), K111 (Gold, 4 PXDs), K126 (Gold, 3 PXDs), and K149 (Gold, 6 PXDs) — anchored by the ordered K137 Ac/Ub dual switch (7 PXDs, pLDDT=90.2). Separation-matched 3D clustering is strongly significant (|i−j|≥6 p=0.0001, 30.30 vs 39.28 Å null, 8 pairs ≤10 Å).</p><p>Vertebrate conservation is near-ceiling (94/96=97.9%, though background Lys conservation is 95.2%, giving p=0.159). Prior art audit: quantitative reactivity/DNA-damage proteomics lists individual sites; zero literature, X/Twitter, GitHub, or Claude Conjectures entries describe the 8-contact 3D patch or the K137 Ac/Ub switch mechanism.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>3D contact patch</td><td>30.30 vs 39.28 Å (|i−j|≥6, p=0.0001)</td><td>8 direct Cα pairs ≤10 Å (89–149)</td></tr><tr><td>Dual switch</td><td>K137 Ac/Ub (7 PXDs, pLDDT=90.2)</td><td>K100 &amp; K149 Gold Ub (6 PXDs each)</td></tr><tr><td>Domain &amp; STRING</td><td>1V86 UBL (E=1.43e-10); PSMD6/MAP2K3/ECPAS</td><td>0 UniProt MOD_RES entries</td></tr><tr><td>Constraint &amp; cons.</td><td>pLI=0.895, LOEUF=0.554; 94/96 (97.9%) vert.</td><td>High Lys bg (95.2%) → binom p=0.159</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.uniprot.org/uniprotkb/O14562" target="_blank" rel="noopener noreferrer">UniProt O14562 (UBFD1)</a></li><li><a href="https://www.ebi.ac.uk/proteins/api/proteomics/ptm/O14562" target="_blank" rel="noopener noreferrer">EBI Proteins Proteomics PTM API (O14562)</a></li><li><a href="https://www.rcsb.org/structure/1V86" target="_blank" rel="noopener noreferrer">RCSB PDB 1V86 (mouse UBFD1 UBL)</a></li><li><a href="https://gnomad.broadinstitute.org/gene/UBFD1" target="_blank" rel="noopener noreferrer">gnomAD v4 gene constraint (UBFD1)</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XLI.html">&larr; Konjecture XLI</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XLIII.html">Konjecture XLIII &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

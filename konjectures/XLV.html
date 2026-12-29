@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XLV · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XLV</span>
+        <span class="lvl-badge lvl-1">Level 1 · Hypothesis</span>
+        <span class="konj-cat">Proteomics · PTM Mechanism · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Antiviral ZAP homolog ZC3HAV1L clusters unique-peptide Ub/SUMO switches including a PsiKxDE K199 site</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Uncharacterized RNA-binding ZAP paralog ZC3HAV1L (Q96H79, 6UEJ-like fold) may undergo lineage-specific SUMO/Ub switching at K199 (flanked by conserved K195 Gold Ub) to modulate antiviral RNA recognition or PARP11 crosstalk.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/Q96H79" target="_blank" rel="noopener noreferrer">UniProt Q96H79</a><a class="resource-pill" href="https://www.rcsb.org/structure/6UEJ" target="_blank" rel="noopener noreferrer">PDB 6UEJ (human ZAP-RNA)</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/Q96H79" target="_blank" rel="noopener noreferrer">AlphaFold AF-Q96H79</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XLV.png" alt="Two-panel statistical and pLDDT figure for ZC3HAV1L Q96H79 showing the 14/14 unique-peptide Ub/SUMO cluster around K195/K199/K203." decoding="async"><figcaption>Panel A: -log10 of Foldseek E-value vs 6UEJ, separation-matched and AA-matched 3D clustering, and 12-vertebrate conservation (NS, explaining Level 1). Panel B: AFDB pLDDT marking the C-terminal ZAP-like subdomain (166–252) and key unique-peptide Ub/SUMO sites.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>ZC3HAV1L (Q96H79, 300 aa, 1 UniProt MOD_RES at position 2, no FUNCTION comment, Foldseek 6UEJ E=1.40e-17 across residues 2–245, STRING PARP11=0.887) yields 14/14 unique modified peptides with significant 3D clustering (|i−j|≥6 p=0.0012, 24.56 vs 29.21 Å null, 3 contacts ≤10 Å; ordered AA-matched p=0.0083).</p><p>The centerpiece is a tight K195–K199–K203 cluster (pLDDT 95.9–97.1): K195 (Gold Ub across 3 PXDs, 11/12 vertebrates), K199 (Silver Ub 2 PXDs + Silver SUMO, canonical PsiKxDE motif), and K203 (Silver Ub, inverted SUMO motif).</p><p>Why Level 1: unlike K141/K174/K195/K248 (11–12/12 vertebrates), K199 (1/12) and K203 (2/12) are lineage-specific rather than broadly conserved (overall 58/84=69.0% vs 74.2% bg, p=0.883 NS, pLI=0.0). Zero literature, X/Twitter, GitHub, or Claude Conjectures entries describe the K195/K199/K203 Ub/SUMO switch cluster.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Unique MS</td><td>14/14 unique peptides; 1 UniProt MOD_RES (pos 2)</td><td>K195 Gold Ub (3), K199 Silver Ub(2)/SUMO</td></tr><tr><td>3D clustering</td><td>24.56 vs 29.21 Å (|i−j|≥6, p=0.0012)</td><td>3 direct ≤10 Å contacts; ord. p=0.0083</td></tr><tr><td>ZAP homology</td><td>6UEJ E=1.40e-17 (q2–245); STRING PARP11=0.887</td><td>Human RNA-binding antiviral paralog</td></tr><tr><td>Caveat</td><td>K199 (1/12) &amp; K203 (2/12) lineage-specific</td><td>Overall p=0.883 NS; held at Level 1</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.uniprot.org/uniprotkb/Q96H79" target="_blank" rel="noopener noreferrer">UniProt Q96H79 (ZC3HAV1L)</a></li><li><a href="https://www.ebi.ac.uk/proteins/api/proteomics/ptm/Q96H79" target="_blank" rel="noopener noreferrer">EBI Proteins Proteomics PTM API (Q96H79)</a></li><li><a href="https://www.rcsb.org/structure/6UEJ" target="_blank" rel="noopener noreferrer">RCSB PDB 6UEJ (Human ZAP-RNA)</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XLIV.html">&larr; Konjecture XLIV</a>
+        <a href="../konjectures.html">Index</a>
+        <span></span>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

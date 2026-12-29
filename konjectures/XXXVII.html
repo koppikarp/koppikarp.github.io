@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXXVII · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXXVII</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Proteomics · PTM Mechanism · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">ARMCX5 houses a vertebrate-conserved, 3D-clustered Armadillo Ub/SUMO switch hub anchored by Gold K45</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Uncharacterized X-linked protein ARMCX5 (Q6P1M9, epmc=83) may coordinate mitochondrial/stress adaptor assembly via tightly conserved, competing Ub and SUMO modifications across its ARM repeat scaffold and N-terminal K45/K79 switch pair.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/Q6P1M9" target="_blank" rel="noopener noreferrer">UniProt Q6P1M9</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/Q6P1M9" target="_blank" rel="noopener noreferrer">AlphaFold AF-Q6P1M9</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXXVII.png" alt="Two-panel statistical and pLDDT figure for ARMCX5 Q6P1M9 showing the conserved ARM-repeat Ub/SUMO hub and K45/K79 switches." decoding="async"><figcaption>Panel A: -log10(p) for sequence-separation-matched 3D clustering, ordered AA-matched clustering, and 12-vertebrate conservation. Panel B: AFDB pLDDT marking the Armadillo domain (shaded, 390–558) and key unique-peptide Ub/SUMO sites.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>ARMCX5 (Q6P1M9, 558 aa, 0 curated UniProt MOD_RES entries, no UniProt FUNCTION comment, Europe PMC=83) delivered the strongest vertebrate conservation enrichment in Wave 2A: across 12 vertebrate orthologs, 88/96 (91.7%) of its top modified lysines are conserved vs an 82.3% AA-matched background (one-sided binomial p=0.00734; K314, K443, K461, K484, K530, and K535 are all 12/12 invariant).</p><p>MS evidence is unusually clean (12/14 top sites unique), anchored by two canonical PsiKxDE SUMO/Ub dual switches — K45 (Gold Ub across 4 PXDs + Gold SUMO across 2 PXDs) and K79 (Silver SUMO + Bronze Ub) — plus a Gold K398 Ub site (3 PXDs, pLDDT=93.9) and K443 (pLDDT=94.1) inside the C-terminal Armadillo repeat fold (CATH 1.25.10.10, 390–558).</p><p>Both sequence-separation-matched 3D clustering (33.32 vs 46.67 Å null, p=0.0001) and ordered AA-matched clustering (p=0.0055) are strongly significant, alongside elevated human LoF constraint (gnomAD v4 pLI=0.860, LOEUF=0.634). Prior art audit: raw K45 Ub is listed in iPTMnet; zero literature, X/Twitter, GitHub, or Claude Conjectures entries describe the conserved 3D ARM-repeat hub or dual K45/K79 switch architecture.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Conservation</td><td>88/96 (91.7%) vs 82.3% AA-bg (p=0.00734)</td><td>K314/K443/K461/K484/K530/K535 all 12/12</td></tr><tr><td>3D clustering</td><td>33.32 vs 46.67 Å (|i−j|≥6, p=0.0001)</td><td>Ordered AA-matched p=0.0055</td></tr><tr><td>Dual switches</td><td>K45 Gold Ub (4 PXDs)+Gold SUMO (2); K79 SUMO/Ub</td><td>12/14 unique peptides; 0 UniProt MOD_RES</td></tr><tr><td>Human constraint</td><td>pLI=0.860, LOEUF=0.634, mis_z=1.19</td><td>X-linked locus; hemizygous sensitivity</td></tr><tr><td>Caveat</td><td>K45/K79 lie in low-pLDDT N-term (35)</td><td>Foldseek ARM hits weak (E=0.006–0.022)</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.uniprot.org/uniprotkb/Q6P1M9" target="_blank" rel="noopener noreferrer">UniProt Q6P1M9 (ARMCX5)</a></li><li><a href="https://www.ebi.ac.uk/proteins/api/proteomics/ptm/Q6P1M9" target="_blank" rel="noopener noreferrer">EBI Proteins Proteomics PTM API (Q6P1M9)</a></li><li><a href="https://alphafold.ebi.ac.uk/entry/Q6P1M9" target="_blank" rel="noopener noreferrer">AlphaFold DB AF-Q6P1M9-F1</a></li><li><a href="https://gnomad.broadinstitute.org/gene/ARMCX5" target="_blank" rel="noopener noreferrer">gnomAD v4 gene constraint (ARMCX5)</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXXVI.html">&larr; Konjecture XXXVI</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XXXVIII.html">Konjecture XXXVIII &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

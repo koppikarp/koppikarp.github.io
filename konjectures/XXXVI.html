@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXXVI · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXXVI</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Proteomics · PTM &amp; Structure · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">SWT1 retains an intact SMG6-class PIN catalytic quartet (D393–E429–D485–D510) gated by a 13.7 Å K523 Ub site</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Highly LoF-constrained human SWT1 (Q5T5J6, pLI=1.0) operates as an active nuclear RNA endoribonuclease whose catalytic PIN-domain exit rim is regulated by ubiquitination at K523 within a 3D-clustered Ub/SUMO hub.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/Q5T5J6" target="_blank" rel="noopener noreferrer">UniProt Q5T5J6</a><a class="resource-pill" href="https://www.rcsb.org/structure/2HWX" target="_blank" rel="noopener noreferrer">PDB 2HWX (SMG6 PIN)</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/Q5T5J6" target="_blank" rel="noopener noreferrer">AlphaFold AF-Q5T5J6</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXXVI.png" alt="Two-panel statistical and pLDDT figure for SWT1 Q5T5J6 showing the intact D393-E429-D485-D510 PIN quartet and K523 Ub site." decoding="async"><figcaption>Panel A: -log10 of Foldseek E-value vs 2HWX, separation-matched and AA-matched 3D clustering p-values, and gnomAD 1−pLI. Panel B: AFDB pLDDT marking the PIN domain (shaded, 386–526), catalytic quartet, and K523/K668 Ub sites.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>Wave 2A identified human SWT1 (Q5T5J6, 900 aa, 0 curated UniProt MOD_RES entries, no UniProt FUNCTION comment) as one of the most LoF-constrained uncharacterized RNA-surveillance hits in the proteome (gnomAD v4 pLI=1.0, LOEUF=0.411, mis_z=1.74).</p><p>Foldseek placed SWT1 residues 386–526 onto the human SMG6 PIN endonuclease crystal structure 2HWX (E=2.17e-6, prob=1.0, 26.3% seqId). Kabsch superposition yields core RMSD=1.10 Å over 106/139 Cα atoms and confirms exact preservation of all four metal-coordinating catalytic residues (D1251→D393, WT E1282 [C1282 in mutant 2HWX]→E429, D1353→D485, D1392→D510; all pLDDT 92.6–96.2).</p><p>SWT1&#x27;s uncurated Ub/SUMO sites cluster tightly in 3D (|i−j|≥6 p=0.0001, 29.79 vs 57.43 Å null; ordered AA-matched p=0.0004). Notably, K523 (Silver Ub across 2 PXDs, pLDDT=94.8) sits directly on the C-terminal PIN exit helix just 13.65 Å from catalytic D510 (15.36 Å from the active-site centroid), positioning ubiquitination to sterically gate RNA access or nuclease turnover.</p><p>Caveat &amp; prior art: overall 12-vertebrate site conservation is NS (38/60=63.3% vs 61.5%, p=0.440), though K523 itself is 10/12 conserved. Prior art across PubMed, bioRxiv, X/Twitter, GitHub, and Claude Conjectures shows zero hits describing the exact human D393–E429–D485–D510 quartet mapping or K523 Ub catalytic-rim gating.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>PIN active site</td><td>D393, E429, D485, D510 (exact match to WT SMG6)</td><td>2HWX core RMSD=1.10 Å (106/139 Cα)</td></tr><tr><td>Catalytic-rim Ub</td><td>K523 (Silver, 2 PXDs, pLDDT=94.8, 10/12 vert.)</td><td>13.65 Å from D510; 15.36 Å from centroid</td></tr><tr><td>3D clustering</td><td>29.79 vs 57.43 Å (|i−j|≥6, p=0.0001)</td><td>Ordered AA-matched p=0.0004</td></tr><tr><td>Human constraint</td><td>pLI=1.0, LOEUF=0.411, mis_z=1.74</td><td>0 UniProt MOD_RES; 0 FUNCTION comment</td></tr><tr><td>Caveat</td><td>Overall site conserv. p=0.440 (NS)</td><td>PIN-domain RNA cleavage assay needed</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.uniprot.org/uniprotkb/Q5T5J6" target="_blank" rel="noopener noreferrer">UniProt Q5T5J6 (SWT1)</a></li><li><a href="https://www.rcsb.org/structure/2HWX" target="_blank" rel="noopener noreferrer">RCSB PDB 2HWX (Human SMG6 PIN)</a></li><li><a href="https://www.ebi.ac.uk/proteins/api/proteomics/ptm/Q5T5J6" target="_blank" rel="noopener noreferrer">EBI Proteins Proteomics PTM API (Q5T5J6)</a></li><li><a href="https://gnomad.broadinstitute.org/gene/SWT1" target="_blank" rel="noopener noreferrer">gnomAD v4 gene constraint (SWT1)</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXXV.html">&larr; Konjecture XXXV</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XXXVII.html">Konjecture XXXVII &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

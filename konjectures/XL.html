@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XL · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XL</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Proteomics · PTM Mechanism · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">TTC14 packs an ordered-domain-enriched Ub/SUMO cluster onto its TPR repeat module (K397 invariant dual switch)</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Neurodevelopmental splicing/RNA factor TTC14 (Q96N46) may regulate spliceosomal partner recruitment (ESS2/FRA10AC1/RBM39) through tightly clustered, invariant ubiquitination and K397 SUMO/Ub switching inside its central TPR repeat domain.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/Q96N46" target="_blank" rel="noopener noreferrer">UniProt Q96N46</a><a class="resource-pill" href="https://www.rcsb.org/structure/1NA0" target="_blank" rel="noopener noreferrer">PDB 1NA0 (TPR domain)</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/Q96N46" target="_blank" rel="noopener noreferrer">AlphaFold AF-Q96N46</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XL.png" alt="Two-panel statistical and pLDDT figure for TTC14 Q96N46 showing ordered TPR-repeat enrichment and the invariant K397 SUMO/Ub switch." decoding="async"><figcaption>Panel A: -log10 of Foldseek E-value vs 1NA0, separation-matched and AA-matched 3D clustering, and ordered-domain Fisher enrichment. Panel B: AFDB pLDDT marking the TPR repeat module (shaded, 303–434) and K319–K424 cluster.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>TTC14 (Q96N46, 770 aa, only 1 UniProt MOD_RES at residue 671) displays rare triple statistical significance on its modification layout: ordered-domain enrichment (p=0.00123), ordered AA-matched 3D clustering (p=0.0001), and sequence-separation-matched clustering (|i−j|≥6 p=0.0001, 34.61 vs 51.70 Å null).</p><p>All top uncurated sites sit inside the high-confidence central TPR domain (CATH 1.25.40.10, residues 303–434, pLDDT=94.1; Foldseek 1NA0 E=1.84e-6, 8DTH E=2.61e-5), anchored by a dual K397 SUMO/Ub switch (3 PXDs, pLDDT=91.4, 12/12 vertebrates) flanked by K319 (12/12), K332 (12/12, Silver Ub 2 PXDs), K338 (Gold Ub 2 PXDs), K354 (11/12), K379 (11/12), and K424 (11/12).</p><p>Caveat &amp; prior art: overall 12-vertebrate AA-matched conservation is positive but NS (91/108=84.3% vs 79.7%, p=0.142) and pLI=0.0. While TTC14 missense variants are linked to neurodevelopmental RNA processing, zero literature, X/Twitter, GitHub, or Claude Conjectures entries describe the TPR-confined Ub/SUMO cluster or K397 dual switch.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Ordered enrichment</td><td>p=0.00123 (all uncurated sites)</td><td>Centered on TPR 303–434 (pLDDT=94.1)</td></tr><tr><td>3D clustering</td><td>34.61 vs 51.70 Å (|i−j|≥6, p=0.0001)</td><td>Ordered AA-matched p=0.0001</td></tr><tr><td>K397 dual switch</td><td>SUMO/Ub (3 PXDs, pLDDT=91.4, 12/12 vert.)</td><td>K319/K332/K397 12/12; K354/K379/K424 11/12</td></tr><tr><td>TPR partners</td><td>STRING: ESS2=0.904, FRA10AC1=0.867, RBM39=0.859</td><td>Only 1 UniProt MOD_RES (pos 671)</td></tr><tr><td>Caveat</td><td>Overall conserv. p=0.142 (NS); pLI=0.0</td><td>Neurodev variants vs K397 interface untested</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.uniprot.org/uniprotkb/Q96N46" target="_blank" rel="noopener noreferrer">UniProt Q96N46 (TTC14)</a></li><li><a href="https://www.ebi.ac.uk/proteins/api/proteomics/ptm/Q96N46" target="_blank" rel="noopener noreferrer">EBI Proteins Proteomics PTM API (Q96N46)</a></li><li><a href="https://www.rcsb.org/structure/1NA0" target="_blank" rel="noopener noreferrer">RCSB PDB 1NA0 (TPR domain)</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXXIX.html">&larr; Konjecture XXXIX</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XLI.html">Konjecture XLI &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

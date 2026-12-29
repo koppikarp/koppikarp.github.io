@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XLIII · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XLIII</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Proteomics · Dark Microprotein · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">113-aa dark microprotein NATD1 is MS-verified (20 unique peptides) and preserves a 14/15-conserved GNAT Motif-A P-loop</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Uncharacterized human microprotein NATD1 (Q8N6N6, epmc=38) is a bona fide, expressed YjdJ-class acyl-CoA N-acetyltransferase — likely catalyzing N-terminal or metabolite acylation in association with GID8/CTLH complexes.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/Q8N6N6" target="_blank" rel="noopener noreferrer">UniProt Q8N6N6</a><a class="resource-pill" href="https://www.rcsb.org/structure/2EVN" target="_blank" rel="noopener noreferrer">PDB 2EVN (GNAT)</a><a class="resource-pill" href="https://www.rcsb.org/structure/5I0C" target="_blank" rel="noopener noreferrer">PDB 5I0C (E. coli YjdJ)</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/Q8N6N6" target="_blank" rel="noopener noreferrer">AlphaFold AF-Q8N6N6</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XLIII.png" alt="Two-panel orthogonal evidence and pLDDT figure for 113-aa dark microprotein NATD1 Q8N6N6 showing the conserved R63-G-R-G-I-A GNAT Motif-A P-loop." decoding="async"><figcaption>Panel A: Foldseek E-values vs 2EVN and 5I0C, Motif-A ortholog conservation (-log10 non-conserved fraction), and log10 PeptideAtlas sample count. Panel B: AFDB pLDDT marking the high-confidence GNAT fold (20–108, CATH pLDDT=96.0) and Motif-A pyrophosphate P-loop (R63–A68).</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>Screening 531 dark human microproteins (25–125 aa) via EBI Proteins /nonPtm and /hpp surfaced NATD1 (Q8N6N6, 113 aa, no UniProt FUNCTION comment, 0 MOD_RES, Europe PMC=38) as one of the cleanest MS-verified, tightly folded enzymatic microproteins: 20 unique human peptides detected across 134 samples (mean AFDB pLDDT=88.1; CATH 3.40.630.30 core 20–108 pLDDT=96.0).</p><p>Foldseek superposes NATD1 onto experimental GNAT acyltransferase structures 2EVN (E=1.08e-5, core RMSD=1.65 Å across 80/87 Cα) and E. coli YjdJ 5I0C (E=1.70e-5, core RMSD=2.08 Å across 73/87 Cα). Directly inside the active-site pyrophosphate-binding loop, NATD1 preserves the canonical GNAT Motif-A consensus ([Q/R]-x-x-G-x-[G/A]) as R63-G64-R65-G66-I67-A68 — conserved in 14/15 (93.3%) non-human orthologs.</p><p>STRING links NATD1 to GID8 (0.663, CTLH E3 ligase subunit) and UBE2H (0.476), suggesting possible crosstalk with N-terminal/protein turnover. Prior art audit: while InterPro assigns the broad YjdJ-type GNAT family label (IPR031165), zero literature, X/Twitter, GitHub, or Claude Conjectures entries validate NATD1&#x27;s 1.65 Å GNAT core geometry, 14/15-conserved R63-G-R-G-I-A Motif-A P-loop, or biochemical substrate.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>MS verification</td><td>20 unique peptides across 134 samples</td><td>PeptideAtlas / HPP; epmc=38</td></tr><tr><td>GNAT core fold</td><td>2EVN core RMSD=1.65 Å (80/87 Cα, E=1.1e-5)</td><td>5I0C E=1.7e-5; CATH pLDDT=96.0</td></tr><tr><td>Motif-A P-loop</td><td>R63-G64-R65-G66-I67-A68 ([QR]xxGx[GA])</td><td>Conserved in 14/15 non-human orthologs</td></tr><tr><td>Partners &amp; caveat</td><td>STRING: GID8=0.663, UBE2H=0.476; pLI=0.003</td><td>Substrate (protein vs metabolite) unknown</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.uniprot.org/uniprotkb/Q8N6N6" target="_blank" rel="noopener noreferrer">UniProt Q8N6N6 (NATD1)</a></li><li><a href="https://www.rcsb.org/structure/2EVN" target="_blank" rel="noopener noreferrer">RCSB PDB 2EVN (GNAT acetyltransferase)</a></li><li><a href="https://www.rcsb.org/structure/5I0C" target="_blank" rel="noopener noreferrer">RCSB PDB 5I0C (E. coli YjdJ)</a></li><li><a href="https://alphafold.ebi.ac.uk/entry/Q8N6N6" target="_blank" rel="noopener noreferrer">AlphaFold DB AF-Q8N6N6-F1</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XLII.html">&larr; Konjecture XLII</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XLIV.html">Konjecture XLIV &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

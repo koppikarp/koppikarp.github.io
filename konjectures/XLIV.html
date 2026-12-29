@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XLIV · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XLIV</span>
+        <span class="lvl-badge lvl-1">Level 1 · Hypothesis</span>
+        <span class="konj-cat">Proteomics · PTM Mechanism · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Human HAD hydrolase HDHD2 (3HLT) concentrates 6 ordered ubiquitination sites into a compact 18.8 Å 3D patch</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Uncharacterized phosphatase/hydrolase HDHD2 (Q9H0R4) may use clustered ubiquitination across its cap/core junction (including solvent-exposed K86 and K103) to regulate substrate access or enzyme turnover.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/Q9H0R4" target="_blank" rel="noopener noreferrer">UniProt Q9H0R4</a><a class="resource-pill" href="https://www.rcsb.org/structure/3HLT" target="_blank" rel="noopener noreferrer">PDB 3HLT (human HDHD2)</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/Q9H0R4" target="_blank" rel="noopener noreferrer">AlphaFold AF-Q9H0R4</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XLIV.png" alt="Two-panel statistical and pLDDT figure for HDHD2 Q9H0R4 showing the 18.8 A 6-site ubiquitination cluster on 3HLT." decoding="async"><figcaption>Panel A: -log10(p) showing significant 3D clustering alongside NS ordered enrichment and NS overall conservation (calibrating this lead to Level 1). Panel B: AFDB pLDDT marking the HAD cap subdomain (89–175) and all 6 ordered Ub sites mapped on 3HLT.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>HDHD2 (Q9H0R4, 259 aa, experimental crystal structure 3HLT, only 1 UniProt MOD_RES, no FUNCTION comment) concentrates all 6 high-confidence uncurated ubiquitination sites (K53, K86, K103, K145, K179 Gold 2 PXDs, K182 Silver 2 PXDs; all pLDDT 94.8–96.6) into a compact 3D patch (|i−j|≥6 mean distance 18.84 vs 25.58 Å null, p=0.0012; ordered AA-matched p=0.0156).</p><p>Mapping onto 3HLT separates two solvent-exposed cap-rim lysines (K86: 8 Cα nbrs; K103: 7 Cα nbrs) from four buried/core lysines (K53: 17, K145: 21, K179: 24, K182: 16 nbrs), suggesting K86/K103 as the most plausible intact-fold modification sites while deeper core lysines may mark unfolding/degradation intermediates.</p><p>Why Level 1: overall 12-vertebrate conservation is high in raw counts (63/72=87.5%; K53/K145/K179 12/12) but below the 91.1% AA-matched background (p=0.898 NS), and gnomAD is tolerant (pLI=0.0). Zero literature, X/Twitter, GitHub, or Claude Conjectures entries describe the 3HLT Ub cluster.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>3D clustering</td><td>18.84 vs 25.58 Å (|i−j|≥6, p=0.0012)</td><td>Ordered AA-matched p=0.0156</td></tr><tr><td>3HLT mapping</td><td>Exposed: K86 (8 nbrs), K103 (7 nbrs)</td><td>Buried: K53/K145/K179/K182 (16–24 nbrs)</td></tr><tr><td>Conservation &amp; pLI</td><td>63/72 (87.5%) vs 91.1% bg (p=0.898, NS)</td><td>pLI=0.0; held honestly at Level 1</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.uniprot.org/uniprotkb/Q9H0R4" target="_blank" rel="noopener noreferrer">UniProt Q9H0R4 (HDHD2)</a></li><li><a href="https://www.rcsb.org/structure/3HLT" target="_blank" rel="noopener noreferrer">RCSB PDB 3HLT (Human HDHD2)</a></li><li><a href="https://www.ebi.ac.uk/proteins/api/proteomics/ptm/Q9H0R4" target="_blank" rel="noopener noreferrer">EBI Proteins Proteomics PTM API (Q9H0R4)</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XLIII.html">&larr; Konjecture XLIII</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XLV.html">Konjecture XLV &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

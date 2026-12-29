@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XLI · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XLI</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Proteomics · PTM Mechanism · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">WDR70 packs 8 uncurated dual SUMO/Ub switches inside its missense-constrained WD40 propeller (invariant K403)</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Beyond its known CRL4-WDR70 role in H2B K120 monoubiquitination, WDR70 (Q9NW82) may autoregulate WD40 blade assembly or chromatin docking via 8 competing SUMO/Ub switches centered on K403.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/Q9NW82" target="_blank" rel="noopener noreferrer">UniProt Q9NW82</a><a class="resource-pill" href="https://www.rcsb.org/structure/6ZYM" target="_blank" rel="noopener noreferrer">PDB 6ZYM (WDR70)</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/Q9NW82" target="_blank" rel="noopener noreferrer">AlphaFold AF-Q9NW82</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XLI.png" alt="Two-panel statistical and pLDDT figure for WDR70 Q9NW82 showing 8 ordered dual SUMO/Ub switches inside the WD40 propeller." decoding="async"><figcaption>Panel A: -log10(p) for sequence-separation-matched 3D clustering, gnomAD missense constraint z-score (converted to approximate two-sided p), ordered enrichment, and 12-vertebrate conservation. Panel B: AFDB pLDDT marking the WD40 domain (169–514) and invariant K183/K268/K294/K368/K403 switches.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>WDR70 (Q9NW82, 654 aa; UniProt MOD_RES=[452, 579, 621, 638]) combines strong human missense constraint (gnomAD v4 mis_z=3.17, oe_lof_upper=0.752) with 8 uncurated, ordered dual SUMO/Ub switches packed inside its WD40 beta-propeller (CATH 2.130.10.10, residues 169–514, pLDDT=94.0).</p><p>Across 247 sequence-separated pairs (|i−j|≥6), the ordered modification sites are significantly compact (46.30 vs 50.18 Å null, p=0.0036) with 8 direct ≤10 Å Cα contacts. The anchor site is K403 (Gold Ub across 4 PXDs + Gold SUMO across 2 PXDs, q=0.0, pLDDT=96.2, 12/12 vertebrates), alongside K183, K268 (PsiKxDE), K294, and K368 (all 12/12 invariant).</p><p>Prior art check: CRL4-WDR70&#x27;s role in H2B K120ub and DNA repair — and WDR70 appearing in global SUMO proteomics — are established; zero literature, X/Twitter, GitHub, or Claude Conjectures entries describe the 8-site uncurated WD40 dual SUMO/Ub switch cluster or invariant K403 switching (caveat: baseline WD40 conservation is high at 90.3%, so overall site binomial p=0.496 NS).</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Dual switches</td><td>8 ordered uncurated SUMO/Ub inside WD40 169–514</td><td>UniProt MOD_RES omits all 8 (452–638)</td></tr><tr><td>Anchor K403</td><td>Gold Ub (4 PXDs) + Gold SUMO (2 PXDs), q=0.0</td><td>pLDDT=96.2; 12/12 vertebrates</td></tr><tr><td>3D clustering</td><td>46.30 vs 50.18 Å (|i−j|≥6, p=0.0036)</td><td>8 pairs ≤10 Å inside propeller</td></tr><tr><td>Human constraint</td><td>mis_z=3.17 (approx. p=0.0015)</td><td>Overall site cons. 109/120 (bg 90.3%, NS)</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.uniprot.org/uniprotkb/Q9NW82" target="_blank" rel="noopener noreferrer">UniProt Q9NW82 (WDR70)</a></li><li><a href="https://www.ebi.ac.uk/proteins/api/proteomics/ptm/Q9NW82" target="_blank" rel="noopener noreferrer">EBI Proteins Proteomics PTM API (Q9NW82)</a></li><li><a href="https://www.rcsb.org/structure/6ZYM" target="_blank" rel="noopener noreferrer">RCSB PDB 6ZYM (cryo-EM structure)</a></li><li><a href="https://gnomad.broadinstitute.org/gene/WDR70" target="_blank" rel="noopener noreferrer">gnomAD v4 gene constraint (WDR70)</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XL.html">&larr; Konjecture XL</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XLII.html">Konjecture XLII &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

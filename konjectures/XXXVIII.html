@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXXVIII · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXXVIII</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Proteomics · PTM Mechanism · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">PLEKHO2 pairs an uncurated, invariant C-terminal 14-3-3 motif (S488 RRSAP) with a conserved PH-domain Ub cluster</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> PLEKHO2 (Q8TD55) may toggle between membrane/actin-capping complexes (CAPZB/CAPZA1) and 14-3-3 sequestration via phosphorylation of its C-terminal tail S488 (RRSAP) in coordination with ubiquitination of its PH domain.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/Q8TD55" target="_blank" rel="noopener noreferrer">UniProt Q8TD55</a><a class="resource-pill" href="https://www.rcsb.org/structure/7KK7" target="_blank" rel="noopener noreferrer">PDB 7KK7 (PLEKHA7 PH)</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/Q8TD55" target="_blank" rel="noopener noreferrer">AlphaFold AF-Q8TD55</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXXVIII.png" alt="Two-panel statistical and pLDDT figure for PLEKHO2 Q8TD55 showing the uncurated S488 14-3-3 mode-1 motif and conserved PH-domain Ub cluster." decoding="async"><figcaption>Panel A: -log10(p) across 3D clustering, 12-vertebrate AA-matched conservation, and ordered-domain enrichment. Panel B: AFDB pLDDT highlighting the PH domain (shaded, 18–126), uncurated Ub sites, and invariant C-terminal S488 (RRSAP).</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>PLEKHO2 (Q8TD55, 490 aa; UniProt MOD_RES stops at S468) carries an uncurated, canonical mode-1 14-3-3 binding phosphosite at its extreme C-terminus — S488 (LVTLYRRSAP, PRIDE PEP=1.12e-26, pLDDT=76.6) — that is 12/12 (100%) conserved across vertebrates.</p><p>Upstream, its uncurated Ub sites (K37, K70, K107, K130, K417) cluster tightly in 3D onto the PH domain (Foldseek 7KK7, E=1.26e-8; |i−j|≥6 p=0.0003, 37.07 vs 49.27 Å null; ordered AA-matched p=0.0175). K130 (Silver Ub, 2 PXDs) sits inside a canonical PsiKxDE SUMO/Ub consensus immediately exiting the PH fold.</p><p>Overall 12-vertebrate conservation of these uncurated sites is 87/96 (90.6%) vs an 81.5% AA-matched background (one-sided binomial p=0.0103; K37/K70/S89/K93/K107 11/12, S488 12/12). Prior art audit: while PLEKHO2&#x27;s TNF/RIPK1 signaling context and CAPZB/CAPZA1 edges are known, zero literature, X/Twitter, GitHub, or Claude Conjectures entries describe the uncurated S488 RRSAP 14-3-3 motif or the conserved PH-domain Ub triad.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>14-3-3 motif</td><td>S488 (RRSAP, mode-1, PEP=1.12e-26, 12/12)</td><td>Uncurated (UniProt MOD_RES ends at 468)</td></tr><tr><td>Conservation</td><td>87/96 (90.6%) vs 81.5% AA-bg (p=0.0103)</td><td>K37/K70/S89/K93/K107 11/12; S488 12/12</td></tr><tr><td>3D clustering</td><td>37.07 vs 49.27 Å (|i−j|≥6, p=0.0003)</td><td>Ordered AA-matched p=0.0175</td></tr><tr><td>PH domain</td><td>Foldseek 7KK7 (E=1.26e-8); K130 PsiKxDE Ub</td><td>STRING: CAPZB=0.989, CAPZA1=0.975</td></tr><tr><td>Caveat</td><td>gnomAD tolerant (pLI=0.0001)</td><td>14-3-3 pull-down ± S488A needed</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.uniprot.org/uniprotkb/Q8TD55" target="_blank" rel="noopener noreferrer">UniProt Q8TD55 (PLEKHO2)</a></li><li><a href="https://www.ebi.ac.uk/proteins/api/proteomics/ptm/Q8TD55" target="_blank" rel="noopener noreferrer">EBI Proteins Proteomics PTM API (Q8TD55)</a></li><li><a href="https://www.rcsb.org/structure/7KK7" target="_blank" rel="noopener noreferrer">RCSB PDB 7KK7 (PLEKHA7 PH domain)</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXXVII.html">&larr; Konjecture XXXVII</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XXXIX.html">Konjecture XXXIX &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>
