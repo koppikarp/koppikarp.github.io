@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXXIV · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXXIV</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Proteomics · PTM Mechanism · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Uncharacterized DUF4578 protein C11orf52 houses a 3D-compact dual-Yxx[ILV] phospho-island bridging its two ordered segments</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> C11orf52 (Q96A22, 123 aa) may function as a tiny tyrosine/serine-phosphorylation-gated adaptor whose folded C-terminal half brings two invariant Yxx[ILV] motifs (Y78-A-D-I and Y103-A-T-L) into a compact signaling patch.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/Q96A22" target="_blank" rel="noopener noreferrer">UniProt Q96A22</a><a class="resource-pill" href="https://www.ebi.ac.uk/pride/archive/projects/PXD012174" target="_blank" rel="noopener noreferrer">PRIDE PXD012174</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/Q96A22" target="_blank" rel="noopener noreferrer">AlphaFold AF-Q96A22</a><a class="resource-pill" href="https://www.ebi.ac.uk/interpro/entry/InterPro/IPR028106/" target="_blank" rel="noopener noreferrer">InterPro IPR028106</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXXIV.png" alt="Two-panel statistical and AlphaFold pLDDT figure for C11orf52 Q96A22 showing the 6-site dual-Yxx[ILV] phospho-island." decoding="async"><figcaption>Panel A: -log10(p) across sequence-separation-matched 3D clustering, ordered-residue clustering, ordered-domain Fisher enrichment, and 12-vertebrate AA-matched conservation. Panel B: AFDB pLDDT profile marking the six unique-peptide phosphosites (S74, Y78, S85, T101, Y103, T105) bridging both ordered blocks of DUF4578.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>C11orf52 (Q96A22, 123 aa, DUF4578 / IPR028106, no PDB structure, no CATH domain, no UniProt FUNCTION comment) emerged as the single strongest ordered-domain phosphorylation cluster in Wave 1: six high-confidence, unique-peptide phosphosites (S74, Y78, S85, T101, Y103, T105) are strongly enriched inside its ordered core (4/32 ordered vs 2/91 disordered, Fisher p=0.0392, OR=6.36; phospho-only OR=7.50, p=0.0593).</p><p>All six sites show extreme MS confidence in the Ochoa et al. harmonized human PRIDE phosphoproteome (PXD012174, aggregating 100+ datasets): S74/Y78/S85 on unique peptide SPGLMSEDSNLHYADIQVCSRPHAR (PEP=1.26e-51, loc_prob Y78=0.99998, S74=0.99972, S85=0.86535) and T101/Y103/T105 on HVHLENATEYATLR(FPQATPR) (PEP=6.46e-6 / 2.25e-7, loc_prob Y103=0.99993, T105=0.99779).</p><p>In AlphaFold 3D geometry, the two ordered regions (75–86 and 98–123) fold together into a compact module bringing the two tyrosine motifs (Y78-A-D-I and Y103-A-T-L — dual Yxx[ILV] SH2/LIR-compatible sequences) face-to-face: Y78↔Y103=17.48 Å, Y78↔T105=16.68 Å, S85↔T101=19.12 Å, and S85↔Y103=19.66 Å (Rg=10.9 Å vs 30.2 Å whole protein). Both AA-matched 3D clustering (16.26 vs 37.58 Å null, p=0.0001) and sequence-separation-matched clustering (|i−j| ≥ 6, 22.02 vs 43.01 Å null, p=0.0001) are highly significant.</p><p>Across 12 vertebrate orthologs down to Podarcis muralis and Anas platyrhynchos, overall site conservation reaches 64/72 (88.9%) vs 81.0% AA-matched background (borderline p=0.0533), with Y78 (12/12), T101 (12/12 vs 65.9% Thr background), and Y103 (12/12) completely invariant. Prior art audit: raw individual hits Y78/Y103/T105 appear in PhosphoSitePlus/iPTMnet/HPRD; zero studies across literature, X/Twitter, GitHub, or Claude Conjectures describe the 3D-compact dual-Yxx[ILV] phospho-island, ordered enrichment, or invariant T101/Y78/Y103 triad.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Unique MS peptides</td><td>S74/Y78/S85 (PEP=1.26e-51); T101/Y103/T105 (PEP=2.25e-7)</td><td>PXD012174 (100+ PRIDE datasets merged)</td></tr><tr><td>Localization</td><td>Y78=0.99998, Y103=0.99993, T105=0.99779, S74=0.99972</td><td>All 6 unique human peptides</td></tr><tr><td>Ordered enrichment</td><td>OR=6.36 (p=0.0392); phospho-only OR=7.50 (p=0.0593)</td><td>Bridges ordered 75–86 &amp; 98–123</td></tr><tr><td>3D clustering</td><td>22.02 vs 43.01 Å (|i−j|≥6, p=0.0001)</td><td>Rg 10.9 Å vs 30.2 Å full protein</td></tr><tr><td>Dual motifs</td><td>Y78-A-D-I &amp; Y103-A-T-L (Yxx[ILV] / LIR-like)</td><td>Y78↔Y103=17.48 Å; Y78↔T105=16.68 Å</td></tr><tr><td>Conservation &amp; caveat</td><td>Y78/T101/Y103 12/12; overall p=0.0533; pLI=0.002</td><td>Single umbrella PXD012174 entry</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.uniprot.org/uniprotkb/Q96A22" target="_blank" rel="noopener noreferrer">UniProt Q96A22 (C11orf52)</a></li><li><a href="https://www.ebi.ac.uk/proteins/api/proteomics/ptm/Q96A22" target="_blank" rel="noopener noreferrer">EBI Proteins Proteomics PTM API (Q96A22)</a></li><li><a href="https://www.ebi.ac.uk/pride/archive/projects/PXD012174" target="_blank" rel="noopener noreferrer">PRIDE PXD012174 (Human Phosphoproteome Map)</a></li><li><a href="https://www.ebi.ac.uk/interpro/entry/InterPro/IPR028106/" target="_blank" rel="noopener noreferrer">InterPro IPR028106 (DUF4578)</a></li><li><a href="https://alphafold.ebi.ac.uk/entry/Q96A22" target="_blank" rel="noopener noreferrer">AlphaFold DB AF-Q96A22-F1</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXXIII.html">&larr; Konjecture XXXIII</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XXXV.html">Konjecture XXXV &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

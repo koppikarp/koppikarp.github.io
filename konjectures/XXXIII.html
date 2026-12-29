@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXXIII · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXXIII</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Proteomics · PTM Mechanism · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">C19orf47 harbors a conserved Ub/SUMO triad on the distal outer face of its SAM domain, separate from the polymer interface</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Uncharacterized nuclear protein C19orf47 (Q8N9M1) may use a solvent-exposed K76/K106/K115 Ub/SUMO patch on the outer rim of its SAM fold — plus a K225 dual switch — to gate trans-factor recruitment within nuclear mRNP/THO–NCBP3 assemblies without blocking SAM polymerization.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/Q8N9M1" target="_blank" rel="noopener noreferrer">UniProt Q8N9M1</a><a class="resource-pill" href="https://www.rcsb.org/structure/5KNI" target="_blank" rel="noopener noreferrer">PDB 5KNI (TNKS1 SAM)</a><a class="resource-pill" href="https://www.rcsb.org/structure/3IDW" target="_blank" rel="noopener noreferrer">PDB 3IDW (Sla1 SHD2)</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/Q8N9M1" target="_blank" rel="noopener noreferrer">AlphaFold AF-Q8N9M1</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXXIII.png" alt="Two-panel statistical and AlphaFold pLDDT figure for C19orf47 Q8N9M1 showing the distal SAM domain K76/K106/K115 Ub/SUMO triad and K225 switch." decoding="async"><figcaption>Panel A: -log10(p) for sequence-separation-matched 3D clustering, ordered-residue AA-matched clustering, and 11-vertebrate conservation. Panel B: AFDB pLDDT profile highlighting the N-terminal SAM domain (38–119) hosting the exposed K76/K106/K115 triangle plus downstream S146 and K225 sites.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>C19orf47 (Q8N9M1, 422 aa, SAM + DUF5577, 0 curated UniProt MOD_RES entries, no UniProt FUNCTION comment) shows a strikingly non-random 3D PTM architecture: controlling for sequence separation (|i−j| ≥ 6, 10,000 permutations), its high-confidence modification sites cluster at 40.43 Å vs null 55.45 Å (p=0.0001; ordered subset p=0.0046, Rg 23.4 vs 44.9 Å overall).</p><p>Inside the N-terminal SAM domain (CATH 1.10.150.50, 38–119, pLDDT=90.1), K76 (SUMO, pLDDT=90.1), K106 (Ub, pLDDT=94.8), and K115 (SUMO, pLDDT=80.2) form a solvent-exposed triangle (10–11 Cα neighbors within 10 Å; pairwise Cα distances K76↔K106=11.08 Å, K76↔K115=13.72 Å, K106↔K115=14.16 Å). Downstream sit a dual K225 Ub/SUMO switch (Silver, 2 Ub PXDs + SUMO q=6.8e-4), S146 phospho (PEP=6.57e-15), and K415 Ac/SUMO.</p><p>Mechanism falsification test: superposing C19orf47 SAM (40–115) onto the experimental Tankyrase-1 SAM heptamer (5KNI chain A, core RMSD=2.28 Å over 46 Cα) placed K76, K106, and K115 at 21.71 Å, 13.35 Å, and 25.35 Å from the nearest partner chain — decisively OUTSIDE the canonical Tankyrase ML/EH polymerization interface. This argues against simple steric polymer capping and favors a distal trans-recruitment or E3/ubiquitin-binding surface (STRING: VWA8=0.994, NCBP3=0.872, THOC1=0.810).</p><p>Across 11 vertebrate orthologs down to Salmo trutta and Xenopus tropicalis, modified sites are significantly conserved above AA-matched background (78/88=88.6% vs 80.5%, p=0.0315; K76 11/11, K106 10/11, K115 10/11, K210 11/11, K217 11/11, K225 9/11, S146 9/11). Prior art audit: while OpenCell/BioPlex index NCBP3/THOC1 edges, zero literature, X/Twitter, GitHub, or Claude Conjectures entries describe the distal-SAM Ub/SUMO triad, 5KNI exclusion geometry, or K225 switch.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>3D clustering</td><td>40.43 Å vs 55.45 Å null (|i−j|≥6, p=0.0001)</td><td>Ordered subset p=0.0046; Rg 23.4 vs 44.9 Å</td></tr><tr><td>SAM triad</td><td>K76↔K106=11.1 Å, K76↔K115=13.7 Å, K106↔K115=14.2 Å</td><td>All solvent-exposed (10–11 Cα nbrs)</td></tr><tr><td>5KNI interface test</td><td>Min partner dist: K76=21.7, K106=13.4, K115=25.4 Å</td><td>Core RMSD 2.28 Å (46 Cα); distal face</td></tr><tr><td>Dual switch</td><td>K225 Ub (Silver, 2 PXDs) + SUMO (Silver, q=6.8e-4)</td><td>Plus S146 pS (PEP=6.57e-15), K415 Ac/SUMO</td></tr><tr><td>Conservation</td><td>78/88 (88.6%) vs 80.5% AA-bg (p=0.0315)</td><td>11 vertebrates down to Salmo trutta</td></tr><tr><td>Caveat</td><td>gnomAD tolerant (pLI=0.001, mis_z=0.88)</td><td>Foldseek 3IDW (E=0.013, Sla1 SHD2)</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.uniprot.org/uniprotkb/Q8N9M1" target="_blank" rel="noopener noreferrer">UniProt Q8N9M1 (C19orf47)</a></li><li><a href="https://www.ebi.ac.uk/proteins/api/proteomics/ptm/Q8N9M1" target="_blank" rel="noopener noreferrer">EBI Proteins Proteomics PTM API (Q8N9M1)</a></li><li><a href="https://www.rcsb.org/structure/5KNI" target="_blank" rel="noopener noreferrer">RCSB PDB 5KNI (Tankyrase-1 SAM oligomer)</a></li><li><a href="https://www.rcsb.org/structure/3IDW" target="_blank" rel="noopener noreferrer">RCSB PDB 3IDW (Sla1 SHD2 domain)</a></li><li><a href="https://alphafold.ebi.ac.uk/entry/Q8N9M1" target="_blank" rel="noopener noreferrer">AlphaFold DB AF-Q8N9M1-F1</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXXII.html">&larr; Konjecture XXXII</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XXXIV.html">Konjecture XXXIV &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXXV · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXXV</span>
+        <span class="lvl-badge lvl-1">Level 1 · Hypothesis</span>
+        <span class="konj-cat">Proteomics · PTM Mechanism · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">Coiled-coil DUF4618 protein C20orf96 concentrates Gold SUMO/Ub switches inside a central K173–K268 rod segment</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> Uncharacterized protein C20orf96 (Q9NUD7, 363 aa) may carry a localized regulatory SUMO/Ub hub (anchored by K173 and K237 dual switches) within the middle third of its 230-residue coiled-coil rod.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/Q9NUD7" target="_blank" rel="noopener noreferrer">UniProt Q9NUD7</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/Q9NUD7" target="_blank" rel="noopener noreferrer">AlphaFold AF-Q9NUD7</a><a class="resource-pill" href="https://www.ebi.ac.uk/interpro/entry/InterPro/IPR029236/" target="_blank" rel="noopener noreferrer">InterPro IPR029236</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXXV.png" alt="Two-panel statistical and AlphaFold pLDDT figure for C20orf96 Q9NUD7 showing the central K173-K268 SUMO/Ub coiled-coil band." decoding="async"><figcaption>Panel A: -log10(p) showing significant 3D and 1D Lys-matched span clustering alongside non-significant overall vertebrate conservation (explaining the Level 1 calibration). Panel B: AFDB pLDDT profile marking the single long coiled-coil rod (94–323) and shaded K173–K268 SUMO/Ub band.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>C20orf96 (Q9NUD7, 363 aa, DUF4618 / IPR029236, 0 curated UniProt MOD_RES entries, Europe PMC hitCount=43) contains a 230-residue coiled-coil rod (AFDB pLDDT ≥ 70 across residues 94–323) with zero prior literature linking it to SUMOylation or ubiquitination.</p><p>All 8 high-confidence ordered Lysine modifications fall inside a compact 95-residue central band (K173–K268): K173 (Gold SUMO across 2 PXDs, q=1.3e-3, + Ub, pLDDT=98.6, canonical LKSE motif), K182/K186 (Ub, 12/12 conserved), K200 (Ub 2 PXDs + SUMO), K237 (Gold SUMO 2 PXDs + Silver Ub 2 PXDs, 12/12 conserved), K253 (Gold Ub 2 PXDs), K261 (Ub), and K268 (SUMO Silver). Controlling for exact coiled-coil Lys positions (23 K in 94–323, 20,000 permutations), the 95-aa span is non-random (p=0.0312; mean 1D distance p=0.0598; 3D |i−j|≥6 p=0.0035).</p><p>Why Level 1 (not Level 2+): overall cross-species conservation across 12 vertebrates down to Gallus gallus is NOT significant above AA-matched background (67/96=69.8% vs 66.7%, p=0.297; K253 and K261 are only 4/12 conserved despite K182/K186/K237 being 12/12), human constraint is flat (pLI=0.0), and LKxE motifs inside coiled-coil heptads can occur passively by helical geometry. It warrants a targeted Level 1 test of K173/K237 SUMO/Ub switching.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>Core switches</td><td>K173 (Gold SUMO 2 PXDs + Ub); K237 (Gold SUMO 2 + Silver Ub 2)</td><td>0 UniProt MOD_RES; 0 prior SUMO papers</td></tr><tr><td>1D rod span test</td><td>95 aa span inside 230-aa rod (23 K pool, p=0.0312)</td><td>Mean 1D dist 46.4 aa (p=0.0598, NS)</td></tr><tr><td>3D |i−j|≥6 test</td><td>75.58 Å vs 95.90 Å null (p=0.0035)</td><td>Single rod geometry; Rg 51.1 vs 114.4 Å</td></tr><tr><td>Conservation</td><td>67/96 (69.8%) vs 66.7% AA-bg (p=0.297, NS)</td><td>K182/K186/K237 12/12; K253/K261 4/12</td></tr><tr><td>Caveat</td><td>Coiled-coil heptad LKxE motif inflation; pLI=0.0</td><td>Held honestly at Level 1</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.uniprot.org/uniprotkb/Q9NUD7" target="_blank" rel="noopener noreferrer">UniProt Q9NUD7 (C20orf96)</a></li><li><a href="https://www.ebi.ac.uk/proteins/api/proteomics/ptm/Q9NUD7" target="_blank" rel="noopener noreferrer">EBI Proteins Proteomics PTM API (Q9NUD7)</a></li><li><a href="https://www.ebi.ac.uk/interpro/entry/InterPro/IPR029236/" target="_blank" rel="noopener noreferrer">InterPro IPR029236 (DUF4618)</a></li><li><a href="https://alphafold.ebi.ac.uk/entry/Q9NUD7" target="_blank" rel="noopener noreferrer">AlphaFold DB AF-Q9NUD7-F1</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXXIV.html">&larr; Konjecture XXXIV</a>
+        <a href="../konjectures.html">Index</a>
+        <span></span>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>

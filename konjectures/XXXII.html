@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konjecture XXXII · Koppi Konjectures</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/konjectures.css">
+</head>
+<body>
+  <main class="landing">
+    <header class="konj-header">
+      <h1 class="name">Koppi Konjectures</h1>
+      <nav class="konj-nav" aria-label="Breadcrumb">
+        <a href="../konjectures.html">All Konjectures</a>
+        <a href="../index.html">Home</a>
+      </nav>
+    </header>
+
+    <article class="detail-article">
+      <div class="konj-meta">
+        <span class="konj-roman">Konjecture XXXII</span>
+        <span class="lvl-badge lvl-p2">Level 2+ · Computational lead</span>
+        <span class="konj-cat">Proteomics · PTM Mechanism · Logged Dec 2026</span>
+      </div>
+
+      <h2 class="detail-h1">SPRYD3 carries a tandem-duplicated, invariant AYHADDGK SUMO/Ub switch triad across both SPRY domains</h2>
+
+      <div class="sig-callout">
+        <strong>If true:</strong> SPRYD3 (Q8NCJ5), the newly recognized MYCBP2 E3 ligase adaptor, may be gated by dual-domain SUMO/ubiquitin switching at structurally equivalent K124 and K304 residues — modulating spindle/USP11 complex assembly rather than simple turnover.
+      </div>
+
+      <div class="resource-links"><a class="resource-pill" href="https://www.uniprot.org/uniprotkb/Q8NCJ5" target="_blank" rel="noopener noreferrer">UniProt Q8NCJ5</a><a class="resource-pill" href="https://www.rcsb.org/structure/2YYO" target="_blank" rel="noopener noreferrer">PDB 2YYO</a><a class="resource-pill" href="https://alphafold.ebi.ac.uk/entry/Q8NCJ5" target="_blank" rel="noopener noreferrer">AlphaFold AF-Q8NCJ5</a><a class="resource-pill" href="https://www.ebi.ac.uk/pride/archive/projects/PXD006201" target="_blank" rel="noopener noreferrer">PRIDE PXD006201</a></div>
+      <figure class="konj-figure"><img src="../assets/img/konjectures/fig_XXXII.png" alt="Two-panel statistical and AlphaFold pLDDT figure for SPRYD3 Q8NCJ5 showing tandem K124 and K304 AYHADDGK SUMO/Ub switch sites." decoding="async"><figcaption>Panel A: -log10(p) across sequence-separation-matched 3D clustering (10,000 permutations), 11-vertebrate AA-matched conservation, ordered-domain Fisher test, and gnomAD constraint (-log10(1-pLI)). Panel B: AFDB pLDDT profile marking the conserved SPRY1 (shaded, 44–197) and SPRY2 (219–435) modification sites.</figcaption></figure>
+
+      <section class="detail-section">
+        <h2>Current Evidence</h2>
+        <p>Screening 420 reviewed dark human proteins via the EBI Proteins proteomics API (PTMeXchange + PRIDE) flagged SPRYD3 (Q8NCJ5, 442 aa, 0 curated UniProt MOD_RES entries) for extreme evolutionary constraint (gnomAD v4 pLI=0.9705, LOEUF=0.509, mis_z=3.34) paired with a dense cluster of high-confidence SUMOylation and ubiquitination sites across both tandem SPRY domains (CATH 2.60.120.920).</p><p>Sequence and structural superposition reveal an exact tandem-duplicated motif: AYHADDGK occurs at both K124 (SPRY1, pLDDT=98.3, SUMO Bronze) and K304 (SPRY2, pLDDT=98.2, Ub Silver across 3 PXDs + SUMO Bronze, inverted SUMO motif). Local Kabsch superposition of SPRY1 (116–144) onto SPRY2 (296–324) yields RMSD=0.35 Å with the K124 and K304 Cα atoms overlapping to 0.23 Å. K124 sits directly inside the experimental human SPRY1 crystal structure 2YYO (resseq 86, 17 Cα neighbors within 10 Å — a structured beta-sheet rim rather than a disordered tail).</p><p>Controlling for sequence separation (|i−j| ≥ 6, 10,000 permutations), SPRYD3&#x27;s ordered modification sites are significantly compact in 3D (mean distance 31.85 Å vs null 38.76 Å, p=0.0032; K124↔K138=8.00 Å, K138↔K165=9.49 Å, K304↔K411=11.86 Å, K396↔K411=10.28 Å). Across 11 vertebrate orthologs down to Danio rerio and Salmo salar, K124, K138, K165, K304, and K396 are all 11/11 (100%) conserved; overall site conservation is 101/110 (91.8%) vs an AA-matched background of 84.8% (one-sided binomial p=0.0221).</p><p>Prior art check: SPRYD3&#x27;s role as an alternative MYCBP2 substrate receptor distinct from FBXO45 (mediating non-canonical USP11 Cys318 ubiquitination in mitosis) is established and noted as IPR050618, so that PPI is NOT claimed here. Across PubMed, bioRxiv, PhosphoSitePlus functional annotations, X/Twitter, GitHub, and Claude Conjectures, zero hits describe the tandem-duplicated AYHADDGK K124/K304 SUMO/Ub switch or its 3D-clustered triad.</p>
+      </section>
+
+      <section class="detail-section">
+        <h2>Key Data Summary</h2>
+        <div class="table-scroll"><table class="konj-table"><thead><tr><th>Modality</th><th>Result</th><th>Caveat / Notes</th></tr></thead><tbody><tr><td>MS PTM cluster</td><td>K124 (SUMO), K138 (Ub/SUMO, 2 PXDs), K304 (Ub 3 PXDs/SUMO), K396 (SUMO)</td><td>PTMeXchange/PRIDE; 0 UniProt MOD_RES</td></tr><tr><td>Tandem geometry</td><td>AYHADDGK RMSD=0.35 Å; K124↔K304 Cα=0.23 Å</td><td>2YYO contains K124 (resseq 86, 17 neighbors)</td></tr><tr><td>3D clustering</td><td>31.85 Å vs 38.76 Å null (|i−j|≥6, p=0.0032)</td><td>2 pairs ≤10 Å (K124–K138, K138–K165)</td></tr><tr><td>Conservation</td><td>101/110 (91.8%) vs 84.8% AA-bg (p=0.0221)</td><td>K124/K138/K165/K304/K396 all 11/11</td></tr><tr><td>Human constraint</td><td>pLI=0.9705, LOEUF=0.509, mis_z=3.34</td><td>Strong purifying selection (gnomAD v4)</td></tr><tr><td>Caveat</td><td>K124/K304 are partially packed (17 Cα nbrs)</td><td>Needs mutagenesis (K124R/K304R) ± SUMO2/3</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-section"><h2>References</h2><ol class="konj-refs"><li><a href="https://www.uniprot.org/uniprotkb/Q8NCJ5" target="_blank" rel="noopener noreferrer">UniProt Q8NCJ5 (SPRYD3)</a></li><li><a href="https://www.ebi.ac.uk/proteins/api/proteomics/ptm/Q8NCJ5" target="_blank" rel="noopener noreferrer">EBI Proteins Proteomics PTM API (Q8NCJ5)</a></li><li><a href="https://www.rcsb.org/structure/2YYO" target="_blank" rel="noopener noreferrer">RCSB PDB 2YYO (Human SPRYD3 SPRY1 domain)</a></li><li><a href="https://alphafold.ebi.ac.uk/entry/Q8NCJ5" target="_blank" rel="noopener noreferrer">AlphaFold DB AF-Q8NCJ5-F1</a></li><li><a href="https://gnomad.broadinstitute.org/gene/SPRYD3" target="_blank" rel="noopener noreferrer">gnomAD v4 gene constraint (SPRYD3)</a></li></ol></section>
+
+      <nav class="pager" aria-label="Konjecture navigation">
+        <a href="XXXI.html">&larr; Konjecture XXXI</a>
+        <a href="../konjectures.html">Index</a>
+        <a href="XXXIII.html">Konjecture XXXIII &rarr;</a>
+      </nav>
+    </article>
+  </main>
+  <script src="../assets/js/bg.js"></script>
+</body>
+</html>
